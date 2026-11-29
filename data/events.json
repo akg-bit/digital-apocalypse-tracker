@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-11-29T01:35:44Z",
+ "generated_at": "2026-11-29T09:24:40Z",
  "events": [
+  {
+   "id": "a44f622710cdcfd9",
+   "key": "news:sat-administrator-suspected-cyberattack-2026-11",
+   "category": "cyberattack",
+   "target": "SAT administrator (national government)",
+   "headline": "SAT administrator hit by suspected cyberattack using AI tools",
+   "started_at": "2026-11-29T01:19:00Z",
+   "reported_at": "2026-11-29T01:19:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Reports describe a suspected cyberattack involving sophisticated AI tools; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "SAT administrator hit by suspected cyberattack involving 'sophisticated AI tools' Yahoo",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUmpMMDcyTGdVQXR1V2paa3RPUldJRG0xMEpwalZFMTRTZUVVRFVLMjZnT090NzRMZHlmN1Jrb1h3TUw0ZmpSeDFvdk5WR0w3RGpXLWdMVHd5WUJWWWxUYmpIYjNQSjlMWU52eFRmc3l2UUFYeDRsczNSY21xYU9KVC1FdFl3Wk0yY0s5eU9aQ2h2Z2JoUTI4?oc=5"
+    }
+   ],
+   "updated_at": "2026-11-29T09:24:40Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
   {
    "id": "369d2330dd3d49ed",
    "key": "news:new-mexico-cancer-center-data-breach-2026-11",
@@ -11,7 +43,7 @@
    "reported_at": "2026-11-28T20:24:37Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "A data breach reportedly exposed patients' medical information; the cause is under investigation.",
+   "alleged_cause": "The cause is under investigation; the breach may have exposed patients' medical information.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Data breach exposes New Mexico Cancer Center patients’ medical information Albuquerque Journal",
@@ -20,9 +52,13 @@
     {
      "name": "Albuquerque Journal",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdk5mUGpqSlh1aDZGRVFVc3hwNmZkemJNNjYtUXVucnBCY2pqZGNUN0p4UWFUbW1IUFdGMWRGMzkyZFdzdk1WcDB2MmM4cWFBQnNFcWdRZ1pNT0xFT05EdVItUTZpVlRpU3BRUFlZT3F6T180WUE0cVpmbnFsNkZQVHFSaUJLTEJtaVF2RFdsLUZaaXY2MjNZNkE3dkpIc0ltZi16U3E2dXZPaTRFZURWSkh4QnVZZnky?oc=5"
+    },
+    {
+     "name": "Albuquerque Journal",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSXVHMDRkZEJwMVpHTmNfRE5RVVppTFcxWnNZVWxJOGFKS3BEV1JBZTVmOEhMNmZhZE5WSVkzWmdNbnpkakx0d1U5UXpzRVFNMjBTNXVGOVd0ZmlYUklkQVRwbXJLUXdQZ3VnYVM3YXBUd3JlNkR0MnVJYnFjUkhwYzJwZUNEU2YwVmdhQUtUZG9OZXFIZWx4S21IV3pCMWJNR0w5X3hMTmR1V3hESmRNeEx2b2E0cEdwR0NheksxblI4d2xP?oc=5"
     }
    ],
-   "updated_at": "2026-11-29T01:35:44Z",
+   "updated_at": "2026-11-29T09:24:40Z",
    "scores": {
     "reach": 0,
     "criticality": 3,
@@ -45,7 +81,7 @@
    "ongoing": false,
    "alleged_cause": "The College Board says threat actors gained access to its account registration and financial aid application systems after students reported unauthorized password changes.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
    "detail": "",
    "sources": [
@@ -120,17 +156,49 @@
     {
      "name": "cedarnews.net",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbEdoNHBSMEp4aWdaSGd5VmV0VzQ0TWlnYU5ZQ04tTkloYzROeDhqdEV6bkVWNkNiWGV5MXZZQ1hqX2hCLW4xcy1ydjltYV9ZUXVyWjZVS1ozc0Q2QXh5SF9GOTN6OGtua2J6a0dnOHhmSWN0MWdTYk9ZZTZ1dGtBdVRnblBRaGxoMm50MEFkRk41VlB6Z0pfR3JB?oc=5"
+    },
+    {
+     "name": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XRVV5UjJBZGdvemxBRlZ4VnNDdlBHYnFnRXJYOVBOcE5aczlNakM4QXJsa1JYd3Y0dWl0cHNtaTFpd0dEdEs5WkhyNkEyVFFpYXNMekFaMk9mZnR6alB1SU1qRHhqZGMtNWtCN1JB?oc=5"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFBaTFI0N1lCNXBIeGxkLU9pSXBzQmhVZEVkaVdIbEc3ZFVpR3pDdG9OZzdNVXZteER1di15ZEI2ZE5qVWJwa09OUjREV0pEZVcybnFSRVVKNVVSRTdZT2NVNjNqWEVzRFY5T1A1WWZnRjI4T0EwdkhKWXdXbDhxVGc1ZGxncTFWQ2JhbGk5WVpTcFNva3lMeEdOd0ZzTU5kaEZoN2drbVhMSmtLSDYyMzF4WVBwNTVsWi1GUm5fMjRKajA?oc=5"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZE9ST1FUaXdWeFptbk0wWG5SV1FrT0I3bWR4OGl5aE9GVjB6YWlxU3AxNzJwMDBGT1ZYSFBkR01OanRSRnVfS3lKMGt0T3BfMm9EbHNxOGc4VmdELWtSMjA1cFVDZ0VOT0xYWU1PX0FKWkxOMVQ1R01heWRzeEFJMkdwOVo0bkJKa0Z1S0gwanhQdWlWbjk3emhzbzJwQ2JHQjlkZ3NtbF93REhv0gGyAUFVX3lxTE5KQi1FVHNicTNVOHRUNFRKcWlsRzFEcmZ3Ynk5NzhxYVR5bzNXcERBZ2Q5LWFvd0JTWmc2VVJCd1hiaHNSMHE5cml4bDFKMWRqYjBudDFxZUEzcmZvdkNaZVd5TXI2M3IwUGhFemhzbnY2YXhpalNuRkt4TkxNc3hKQi1SSG5GM3F3VkJfQzZ4TDRHWENnd0FFV0h6ajEtekJfODU5SWZua0p2ekI5QnRGOFE?oc=5"
+    },
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdmJzRzlXSzhFMk9BQkFRdVpLVnhqVW9mLVFXUXBJcGl0b2lxbXFnMkxyY0oyX1BqVm0xUV90SG9ValhiWjZrMXRDODV0MXliSG9sczZ5MDBvWlh0VlNhQ2w3TzFDdHBvcUJmdm9HYTMzS0ZjT3BOaHlPc3hUZWNKWGNB?oc=5"
+    },
+    {
+     "name": "LiveNOW from FOX",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNclZBY1JVV2JWV1MzTWEzYXZLUVFMLWpUeXRpWFA5LWNBUFIyNUc1bWcyLVNUczEyNV9Fc3NYZEN1TVhqMTJXTDhQSG1YbWxTdUpzSndIa0Y4UVZwUER3aFgwRTRwZzRpX0QwWkE1aENxTkwxVnc2QjlxTE9YTkp5WEJOSHFYNnJnbEE0cTdfMFpPYmRlanJrelcybnZqLWNaYUJ5empjMWlhQQ?oc=5"
+    },
+    {
+     "name": "Khaleej Times",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMGM5a0k0U3JCdi1qX0VIeDlobzdwU2ExenBWV1FuM0p6a1hLSTNWX0h4emtLc1M0QWlxMmdTRXhzSGFmLWVRUnJSUnlwYXlGVjZLbkFIemFtUkx3OVFNcUJMVmtYcmQ5ZFp4UHJxX1VvVHZWOGY0OHIxUkJmSEljY0ZIQVZYQ3pHNFlPaWhucU5qZ0NXVjV1eEtB?oc=5"
+    },
+    {
+     "name": "theoptimist.news",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TQWtkUndFOWVZQldDUUtsbXhLanRzVWFqeDMzdWRDME1nVldyWHZ1WWpKY0o3TFlaRjRMaGdNby1ONHBoTmtYYkNUSE1tZnVOYmQ5OHhvbXVPczVXam5SUkxZa0NIaDE4RGp5bFJVZVI0NS10cXFGUWM3YWFaZw?oc=5"
+    },
+    {
+     "name": "Heart 104.9 FM",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZYkFwaGJUNExvWGJ2Mk1WanBSN201NG4zcmFOeEgxa29pRTlnRlNiamVRSDZhaHp4aXFYZy1PRWVweFh2MGNsR1h3WDFmbmY2c0kwQW1yS1dKWDJqTzRqcnRPU0lDWFc0MDVF?oc=5"
     }
    ],
-   "updated_at": "2026-11-29T01:35:44Z",
+   "updated_at": "2026-11-29T09:24:40Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
     "impact": 2,
-    "duration": 1,
+    "duration": 2,
     "coverage": 3
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -176,9 +244,13 @@
     {
      "name": "DataBreaches.net",
      "url": "https://databreaches.net/2026/11/28/korea-posts-mobile-service-hacked-with-personal-data-of-at-least-113000-customers-leaked/"
+    },
+    {
+     "name": "SunOnline International",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5sYTJMcTkzbFZIQzZJd0JNY2VwemZlQ0FUcndsU0Vkc1hPZlJSd3hhLUltLVl0QlJQeHF3R3NKNG1PZEk?oc=5"
     }
    ],
-   "updated_at": "2026-11-28T20:22:40Z",
+   "updated_at": "2026-11-29T09:24:40Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -1096,9 +1168,61 @@
     {
      "name": "weareiowa.com",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVF9PZ0NNZ2w5V2hXdmlmTEUxb3daYUphRHVPd3YwUHBrSnhzOHdlMVFHU2hxcmVfWU5Wajk1cUgyT3FWWkd3emN0cjZqVHhWazhJZFBvTVBKRFB5RlVjYXlOcHQ0dV9UTzZNNmRlR2xLaWN6Mk52VVpvOVZrN2NiMG9acjdaVkZUYUJJa0VjM2Y1aW1pNmJrdi14S0t1dW9VUHAxeWZQMG5EWE5YR2ZQRXRaMUczcTVOTDhDWkJDbTNmc1FaWHZYMHY0TkYyMUFZcUlz?oc=5"
+    },
+    {
+     "name": "Boston 25 News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUpvc3NlZ2JkRTczT0hmc1pheGFyODN4bDhvRzQ5RUJXbEFOckN2X2JyOWNieVZHUG51WXU3Q25vQkswbG1WbFpPczV2VktNWTNwRGZVMjhtYWd0Y2NQQlpXNWlZXzlET1lSb2NxNUVZUlpZYnp1MWY2NWYtd1RfMHdselNWOHcxNUtiRzl4RWp6OGtWSUHSAaoBQVVfeXFMT21Ba3JFVmxwTjkyYmR0TF9jbnBfaUt4bDdSc2NYT3RKZnZfbE9vMU0wMEdhZEdwQ21xVndZak1GUURpOEsxQVZ0RmZJbHhxYzBBSFlENTZTR1NYZFJaLXFHSUVMM1NON2hOMjJJYW1RN1hKSXl1dzZ4QjJnZURIMXFXc0hBRUVoRFc3YTFZT25jeTU0dVV0WFFVczJaNU9DX0FQcVlXVmltY2c?oc=5"
+    },
+    {
+     "name": "FOX4KC.com",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTmhWRG5LeUVDRWk5M2NxQWtMWlVxellRbF9QbUs4ZkRkOEFrUk9LX3dmN2VrWlZNX3llbEZSdzk2RG9iT0V5dVRaWlNPYlJyX0RNQXhjeXdnaXZCQ1ppc2FVYW1fTVBEblFNZlBqdVBvczR3V2JUS3NfNGJFS0tzUE82UmF2UWtnLUtvX2RYTnR4UVNhdmVBRTNIenJzQ0tEYU9ncm16N3lfT1dNeVhQNEJNNmx0a2lKd2N5X05MV0JaWld1MXhDMEFISnN3UDFfakprRtIB2gFBVV95cUxPbEFhbmI0NnY3OFFqT2ZVa0MxRXN3eXQ4WmZTVTZHRExNSjdGUmd5WWlBTm56dWRkako1akVtcmFjNnlaMHE0Z1FrUzA2WnlTSDB0Ql82UjBpM2l2aHlMcDJFMFhHamgtaWZlM3cxS2xZeFhlVkVzSjVHMDZKU3NJME10TW5qdjZxb2w3cXl2a0hjd2pkdlRuWkdnWFpLZEdkVGRsRk9hRUpRYko3MDdnNkhyMWlfeTQ3Z281QS1OYi13S2M5MGJnUzNjNzUwVFY2WVlfRzZaTUkzUQ?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkhTN0dDby1ZQUJ2ajh0cE9FSXF6OGs3b1E1em5LS3FYdXQ5bURMdkN6c3A2dkRsWHA1bFI1eDBNVEhCNklzWG9OVTFCSS1xTFFTQ21SVExLVDBrNElzNmx1UnNOTUpyZDZ5T0dscmdvbHRoMGJUVjJTTVpIRE5HMGZIb2k5OUExYUJVRmg3WTNqZDJF?oc=5"
+    },
+    {
+     "name": "The Manila Times",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUXlkYnduZGhra3NmTjNsZmZVVkgwZW52M1hCLXY0aGJySjVDZTBaTXdncEYxXzQ4MFJLMXFYQVJkOFhBdlo1U3JOSXotMXo4YVBNSzZPN2dqUk5vU1l3bW0tVVhNUzFKQmZnVVdUdjBHdUpPQzMtWkFaaGcxMjVOWVFNYUFkMGdvRE5SRTY0V3AxeDMtWE1jZWVQb01IcnA4eGVGMmpJbV85TFZwMGIzand1UERaUUtWd0JuaVFXWVdaMFdWNnhQdlBNLU50REhLUnpVUk51RXRQYldwRGJ5blFYeG1fbTMxZDhqatIB7AFBVV95cUxQUXlkYnduZGhra3NmTjNsZmZVVkgwZW52M1hCLXY0aGJySjVDZTBaTXdncEYxXzQ4MFJLMXFYQVJkOFhBdlo1U3JOSXotMXo4YVBNSzZPN2dqUk5vU1l3bW0tVVhNUzFKQmZnVVdUdjBHdUpPQzMtWkFaaGcxMjVOWVFNYUFkMGdvRE5SRTY0V3AxeDMtWE1jZWVQb01IcnA4eGVGMmpJbV85TFZwMGIzand1UERaUUtWd0JuaVFXWVdaMFdWNnhQdlBNLU50REhLUnpVUk51RXRQYldwRGJ5blFYeG1fbTMxZDhqag?oc=5"
+    },
+    {
+     "name": "KXLY.com",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd19lVWNMb1VJbXo3M1dLYklDZ3FTMGs3Y2lyWUxaN21OaTZ0Mnc2RWoxd0pnU3RXcm5LQnZvYks5WEZYSUktWW9hamlMUzljeEQ1SlZ3V0d4Qy1oamkxZXhHVnFELVpQMVpRU19qSndZcEZDVXQ1djVjZzdQTUpJbm5WdDdjdTZBTWNZcnhHWEVNcHRnRkZKR19wY3FoREg0ZEF1Nk9mYzk2Y0UxQ2dpYnVkT2lPZjZiUURSUEROZjExZWlJQTZFaERCaWtVdzd4Z3lr?oc=5"
+    },
+    {
+     "name": "TelegraphHerald.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM0tMREd2OWtXam8yb2hRS2Z0MklBNS1ESXFEZTczcFhmcGdhMjJFdVdVQjBvYXRFNTdDVWwydElrWGh0c1ZnYmRaaWVQWFNtOEVnU3JlcU53Q2h1X2tab0ZpSkpkM29tVUJHbE43OV8xbUFKX2VzQWFjS3VpWjJENjZnRTZnekVGRHBUM0JuUFBPYlpRSDhKSg?oc=5"
+    },
+    {
+     "name": "Citizen Digital",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOEFFTHdJZFlmZ2g0a0JoMHFsb3BmNkpabFVheVpmMU5UZUZZNjhicEFzcElwenFBYWx1Z0RHR3JOa29ZMzUxdmhZWmFiSUtvSWd5VlBYc0ZpejZjbHdaNnd4YmxNMWwweTBVZ2E0dUViTlpIUGVBcDVNMDZMendrNGRMS0p3NUtEanQwemcxNUxNRU51ZUd4VDc3U0RIamhJWjlnSWkzTS0?oc=5"
+    },
+    {
+     "name": "www.jordannews.jo",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZUJjNGtzUWE4NG1GUlRBR29mbExBRGl0OEw2ODh1V1VncndRY1R5Y1FnU2xsU0hjM1NUc055VW53MktFbWV4RTZoeHJVM2h2RG5ZVVRLV0JUUE5nTlZhUEhsUFdqWERHZHJCcHNtYTVDYW1LN1N4M01HY29Vc3Jrbl83b2ptNTd6S2JKTXFNY0dwOUYyOWdSa1NEYXZ0dGVHMndONlBMZ2NMY0E?oc=5"
+    },
+    {
+     "name": "Benzinga",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOGxPM2lVenlGYmNVaUZQUzFUQUhhbkx3TG5FZTZSRkZQYVF0cENuamo3REUyUURSRm9IQW9Tb1BEMkFGbnpBZVdkSzVhWmI2QVNQdC1mZkYwa1dTd1lXQkdPeTlXdjFVZS1NRlhteGxnaXo0bGxMVlUxZG1kZEl0bjF6NkNXamxCMkRydmQ5T0x0TDd5UXdhR0xlMlQyTTBVRC0yRTM4TDJnM1VQLWFqYnM2c1ZHQQ?oc=5"
+    },
+    {
+     "name": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1VwYTdORVMwVmxwbjlYMW02NVA4U3JNcDU4RzhjVlBQdFUzVTVmUTY5Ui1sZ0ZmcWlNYmxoOU9RVTIxSXJjWGxFWjBVYUxHeEh5MmV1VnFzeFNyOUxKNGlGb0UwUHo1V3I2YzdXZDR3aE1XWFZzNng4azhjUkRNU0tZeFZCeXF3a2FUUU50NkdNaldiNzRrQVNrcWJRaktMOWpaN1hpRnlST1oxLUxLTVhXS2JaZw?oc=5"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
+    },
+    {
+     "name": "Post and Courier",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU2RmSzMyN2lWakw0bWkxa1ZLMnh3Z1h4bGZmLS1kR3VSbVBwQ2NxWkhWNm9nbGVIdnlIemM3MVA5QkFtWWgxbWc1NVBSWGZaV21Bd3Y1NV9uT2lIWFlsdl9BeVJiQk85Q2tuay1NVzYzM1BzbERnTkl0OTNBaTF2cERCcmx4OU95NUptbkxEMFMzcmxDSU82bzRLU0k2VU1kaDJzZFhFU212Z2JFSkRyZnFXYmZMV2RKOWdPU2s4NW9Md21nakpFdFFRNlM1MldxNllsRW1lbTN6Y1RTYm1DSlV4RVZMYkIwSXpyakRvWF9WdWhZUHF6UVlB?oc=5"
+    },
+    {
+     "name": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdTNEcHhlTGIzM0t3ZGVTWjN1VVB2aUlvUXc4c1JKMlRXU3FEVDY0MFZ3ODVlSXNpbkcwZzJlN0xfMzR5ZVlZWV85d2gwVVB3RThVVlFWQnRqbnNydS1fUUZvLXRSbEtLV2ZjQ0dNcUVpWThfSFVINkFLSk44NVdIemJaRnNmMFBwUVJxYkljOGt2cFlkRHZyTHZfSWU2REJJMjRtMkoyNG5FV0FrVWpoTjlUaUZJaTMxSk53bEJuMi0?oc=5"
     }
    ],
-   "updated_at": "2026-11-29T01:35:44Z",
+   "updated_at": "2026-11-29T09:24:40Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -1464,9 +1588,61 @@
     {
      "name": "联合早报",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM0ZMZDVKVURSdHNsSWlmQnotdjFtRERoRXllLWJtaGdLV1cxYWYzLVVXTkwtM01kYUZacFJiTmRPRlBfcUFlSlZENHoyYnZkNTMyS2xtcUhfZmQwSTBQSTBUM01XRm5uSWNoZ2ZmTGRZWFJnaXVDUnBJNmhxWXB2cXZOMm5uRWF2RHJJcUNuQ2NTY3NFNENENWx4VmZjblV6REdLUzY3c01jdkxXUFVFcjJKc2xtZ0ZXNEZB?oc=5"
+    },
+    {
+     "name": "The Times",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQUVCOW1uVkc2OHF2SWRZRjdXY2FBUFZvVnNxQXNDYUJBYk91bFc2WmRkTVd6MzZsWHBLWmQyMllRcGJjRGpad1dQMmgzUTUwc3lxTGVIdFRkd1hqUldrbTdYb1hHUE5nSWRmN1cyc2xxNFBvSXhBbFdROWJ4RU1vUVBuUmszZjBtM2J6anEtTFJDZnZGTjJFSVJuNHlJa09iS3VCcXBOdzNSRlhl?oc=5"
+    },
+    {
+     "name": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcXA0dmJ2Y0VfekY0eG1nVlZBelZKdkpsWXdOQy1iVFdXOXJBaUJGZF8xSnlxTjBmcDNxZUdya0Nsc1U1QnZzMldOUVNaXzY2Z2VEenB0T2F5TlZ4a3BONEJqN3VlV0R3LTYtV3RBWFBoaHE4a3VLbk5md1Q4OG84MTN0bTd1clBJb0hpSWVzTzhDbXB2cGstaHRB?oc=5"
+    },
+    {
+     "name": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSlJ0aHIzOE52aURVZU5XQVJ2b1BxVHpRcGI2QkxCd1ZsWmZZUGVfc1NuNUZISEFlWnJIVGdlSzlxQnp5X1RHejNidFBETEVCdTVvckJrU29kRkc4dUtvYTVKNWx0VzIwa2NsWXMybU5QWHlqZ2dFdk5nU2pkZnUyd3JjM19nV3ExTXpsQnZCM01hZWpYTjRtLUJhVVloWU90WGZhSFNlS2ZaWVlvMUlmdzZXTEtaNDdUNGhpZWctZ2U4b015dldwaEl3ZHZRVzN2LW9yRTVzMVJSbjJWVHdRWDBRck9zWUxxek1oRUV5NVoydG4wN0lhOFdB?oc=5"
+    },
+    {
+     "name": "Islington Gazette",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMkNndVVKRDFzX3BuU3hRWjFSZEJ5dHJwRUhnNjZZUXhXb1F4RHRPbWZrWFB5cVhxcU1oYWFfbE1seVBVanV1anB6SmlYOWhYaEpXc1NpbExzSnBvQmQzOUdQOHpHOS1QcHozdHVEYlAzemJ2RmpOamM4RndJcUdsUFZlaFhwWGxPM0NNejhUV3dtRzZEUTFIUmx4eDhvclpp?oc=5"
+    },
+    {
+     "name": "The Manila Times",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcmQ4elZoRkR3VElocHdoOTctNFJSc05KNU1nTlpGdHNZVS1lZ21Pa0QyMW1PTlNIa0ZaMXRkSU0wbUFCcGhrRHkyNWZrUnFvZTVpRmYzMlhjcEJFUEFLZWNPM3ZpckR2MFd6bmZlTXJUSl9GejcwaTVoaFd3ejNmRURtdDBBOUVRSi1ONlVPbVVzbURuT2oyek1fODJ1RW9TMjV1V2xQQkVvamhjVjFyMw?oc=5"
+    },
+    {
+     "name": "KWQC",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS2k3X2Z3bE5qeUdoaExNMjRPWVh0S3dFQTFzODF3SmFGUDVwMlFjaHBaeXdCRGlXdE95bVF1Z2dxN3Z3b2E0c1EzQVBCUnNNUzcwN3dCU2tGcUhVQmxoSG9MRjVILXBoNDRlNTdfd0FJenZLdkJnLS1UWFNoSFZmRmxVN1JlZFhIUlNwSjF3R0tVdk1wNHJoUFN3Uk5oZE04R1F5WlhPajVDQVlzYVZJ?oc=5"
+    },
+    {
+     "name": "Kiripost",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaFVnZEphbmNLdk9leUNkMnhvT1NMZjNOZ1pFQ2FvVmd4c1g2OFdtNk9SdkJDRktfRnZ1c080Z3dMcDJ0dGtKVWF3Nm5yZTFpSmdwYW5pT0U1RjN3MTVSbkNIOXlHdXNWOERrMU9pdkRxUDVkeGlrblROZ2dKLW1XOHBHSm5nT1poN0g4Z3dyNVlhdk5VRXQ0bzZuUjAyNGRUb2xNVWhOT0FjdnZzY1E?oc=5"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMEp5bW9pMnBmcTRUY19PRE1EUW9UVllrWU1lUDBPd04zVG1ENXNyUzFjQ0w5VmtWdTJwQWdiazFtSy1mS1RNNkc2VFA0bE81TzFYWGJJUHJ6LU11cGtxMk9LanI5bHpRWTRMSGJOQnQ3UW5LVXhUamJNUE5JME5FWVFOanFGbFF5WmtzYUpVNlZYSXQ2NTZUYmZWUm5Qa2ltc1FDeVE4TGtkY2JoYnV4UGRPWkdoZVUzc1Axa083d9IBxAFBVV95cUxNNUwwbVZDc0VWamxHNFRndVVBVzZPNFZpQjdYdTlWbWFyV0hWUjhSS2hlbjNmUDdUX2ZNR2xTXzhCUXdVUG5mUUxRZWVCdnRtTkNTRmxJalQ5ZHpIcWY5VFJ1OEFIWE9MemhCZTM2N1lXSnpPVnhDSUQwZW9JdWtsRGJnU3NaS2x3NzNxbEdOTXpxZGNUc1F2OUFOTGJjZDhJSEN4SXh1UjFlYkFySWVfdVdUM0hPQ1FiS2d6V3NsNjRoclQ3?oc=5"
+    },
+    {
+     "name": "Inshorts",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPM1Y0a2ZPMXZmNXdtdWdGYTNtUFUzRHFNSmRIYTIwZzRkcjFOajdENGo3WnJ0UGJLYlZhajVlOEpCTVNzV2t3aEs0UlpoSkxDZTU5ZTZ5a1czWVRYMmJONjVpZzU4YTg4MFVpaExVTkNBcnFndGJsVW5xbmFyVFdXa1R2UndFTEVmXzJpa3FpZUh6SHps?oc=5"
+    },
+    {
+     "name": "1News.az",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMGdod1p4R2tsWmJPV05ad1RxTWl5ZkpmSFI1WmNrLUJicEtUNGNuNVNTeldoYmxTTE5CRENtS0lJSktrQWxybmpwUTN4eDg2Yi03X1JkWWZQVHBiaG1YdFpUV01KUTBsdU13amJmVnVYajhDWU9wSkJVblNrNUpRb01LNXBqSUZ0YzhibzFCVF9DZkV2NWVQa1dhTi1jQQ?oc=5"
+    },
+    {
+     "name": "Metro.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPamlmbmlBT2dhUi1tUjFxVXFDRFc2a1pRTGZNV05RMms4RW05ZkhVOVhNeGYyTm9kclNHd3ZCdE1BUGdmWGJvV1JMUFVHdHhYSGI1SU80WDA0US1SVktHMTRqQnZDeC1aN2tGRk5leURFVV9ycGVadzloeF9LZEZPWGIxbktWWExYWi0xNEtxM1FHQmvSAZgBQVVfeXFMTXVDUjhWQ1BmcURKeDNqNUxpdm85UkVLVy1tNFEyNnZhR3NaTGRJSXB6eG0zSWstSEZFUzRqQ2NlcnhLY2lsR0tfbk4xYjVFTTJjbFVLSjVsNTZwUng1UDBsSDFlWFNkdUVudHFQWHRsMHAxN0xlOF83ZmtTTUpEb3dDUk9JSXVibEhiVXJYVVlyZXcxQkw1NWc?oc=5"
+    },
+    {
+     "name": "LBC",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81WVZPeVRKTldyZmxDN0ppM0ZsWjhYaGZDVUpqXzZoNHRXbjg0SUx0ZFJNLWlhb0tuQUVKOTdaMzhUZHpXeExncENOcW1FRjdyN0hQdlRXdVRzbmlrWXJyb2htLXlRRXN2czBINDFzN2xKTXNrUXJnM3c3cFVWOTA?oc=5"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWDVTWmhxYkZRRVdfbGNESFQzdmxZN09wU05XSTZqMFVUZFJtc1ZQeG9IeENhRFBxYVRrMUVhTlI5TWZua2diWUllR01KeWYzOG1oSEFSOWhLLWVSNFFDaGlsUU9tT1A0djItRFdRcl8yR3J1SFdzQzhkZEdFcTNhUzFVYU1meGwtRFo3cTJRZHBESDYxdWc?oc=5"
     }
    ],
-   "updated_at": "2026-11-29T01:35:44Z",
+   "updated_at": "2026-11-29T09:24:40Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -2495,7 +2671,7 @@
    "reported_at": "2026-11-25T10:06:05Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Over 100 Belgian municipalities are reportedly exposed to a cyberattack; the cause is under investigation.",
+   "alleged_cause": "Reports say the data breach affects Belgian municipalities; the cause is under investigation.",
    "attributed_to": null,
    "severity": 4,
    "summary": "Belgian municipalities hit by data breach affecting 1.2M people Anadolu Ajansı",
@@ -2508,9 +2684,13 @@
     {
      "name": "The Brussels Times",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ3NsdnNIcHAwUlFxYjlJZ2ZabkktbnRJTVNIVEpMR2lOSS1oaTgyd29vNmJDbTdCdkFrbVh4bGRsYzJGVFFJQkxSbEFDVE8wSVpJSEp0RGsyejNyaEg0R3l4eGk5ODJ4R2w5ZmRzbHJ1LWpoYjhFTTNIOWI0VnhlWmVWMlZoOTdHQlJWNE9kdGxEM1dwRzhPTlFuVko?oc=5"
+    },
+    {
+     "name": "The Brussels Times",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUzVfODNoSzdhTzcwcW9YVVRaU09IT1NXaE01cEd1U19mRjFVbm5GNU5UcWdiSlhVVVFtdWNNbUI4SlhuYXFQRHp6ZWVyNGJsVk1vT01hLXUtbjNfb2dNVUpOODFZZmIwTmxiUzNJZzBmb0JNdWg0OS05S2prVlMwVE5FRzQ0cU1xcGJINlBpQ3RidXY0bWt5RTVaYjg3RVU5c2dWeS15alBQX1lSV0x5dzFyZndFNUNydW9lOGd0SW9nMDg?oc=5"
     }
    ],
-   "updated_at": "2026-11-29T01:35:44Z",
+   "updated_at": "2026-11-29T09:24:40Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -2692,17 +2872,21 @@
     {
      "name": "Federal News Network",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHY0a1FET0JHekw5TW82cFFTQkNfMGNPYU9oQ3EtMEFsYmVQQWRRbW02NTJKSEtrVG5PVUp4ZXhnOWNqVkxza3RkbmlMdWpBcE8wWjJBNklPSWNvaWlTdW9WWU5VSzcxU21YTWhySTNuc2E4dXpjZkVIUzdkRE5zWi0yaE1mTXZLT3N0NkJzMUJES3lkV2RRdlRDTEN0M3ptNHZmMHlOMWlUUGFfa3haa2R3?oc=5"
+    },
+    {
+     "name": "varindia",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdU42OVJkVmxLU2UzZmM2RE9xT21lLS1yX2kycjRrWmpWUl9oY2M2XzNCV3dNSG9UNWRrdlkySXRLWHR3cmlfaVozb25KWlZwTGQ0OFIyVEFoemZTeHM2VVRobE1DeVQ5dVpVajRkaDJBeUN3cldPSFFCRWVhT2R2c1o1ZzIwckx3Y0JOQklsOEFiRGR3d244aVk4M3hLbDZGN2xPQg?oc=5"
     }
    ],
-   "updated_at": "2026-11-27T12:46:20Z",
+   "updated_at": "2026-11-29T09:24:40Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 2,
-    "duration": 1,
+    "duration": 2,
     "coverage": 3
    },
-   "score_total": 10,
+   "score_total": 11,
    "severity_note": ""
   },
   {
@@ -16589,7 +16773,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-11-29T01:35:44Z",
+   "updated_at": "2026-11-29T09:24:40Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -16622,7 +16806,7 @@
      "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
     }
    ],
-   "updated_at": "2026-11-29T01:35:44Z",
+   "updated_at": "2026-11-29T09:24:40Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -16657,7 +16841,7 @@
      "url": "https://status.cloud.google.com/incidents/mSFVt6PiP557bjRyYsut"
     }
    ],
-   "updated_at": "2026-11-29T01:35:44Z",
+   "updated_at": "2026-11-29T09:24:40Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
