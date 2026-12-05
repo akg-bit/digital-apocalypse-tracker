@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T04:41:57Z",
+ "generated_at": "2026-12-05T13:52:46Z",
  "events": [
   {
    "id": "ed557698facc5259",
@@ -7,7 +7,7 @@
    "category": "cyberattack",
    "target": "US federal agencies",
    "headline": "China-linked hackers reportedly breach US agencies using AI tool",
-   "started_at": "2026-12-04T23:58:03Z",
+   "started_at": "2026-12-04T00:00:00Z",
    "reported_at": "2026-12-04T23:58:03Z",
    "resolved_at": null,
    "ongoing": false,
@@ -60,17 +60,81 @@
     {
      "name": "The Hindu",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdmpSTnpqQzd2cUJQTE85c3EyUWx0WEo0YVhiTGtnZTlpam5VNGxHWng4bjcwMHVMZjQtbUh2SnJTajVWTklVSVQxUmZHUF9YQ29uZlpicjEzZjg1d3lKWWpTSDRNQ25wUTg1QU41ZU1XNGIxZ1Z3dXlqRFRqUTM4TG5scGZKOTJxbVNkVlV6TGkwVHJxXzhSeXVCREtBNlF0Y3hwU1c5Rk13ZzFYZUZ6R3kwcVgyXzhudGhVVzctN1h6YjFCMllUelI1ZGNqaVHSAdYBQVVfeXFMTk5pcV82Zl9KMXBkMzF4WlZGeGFBV2JpVnB4WjdtZzNxZnRmV3poZWt2TjFyVFo0N1NQanlvcVlSSHhnSVVNZWlZS0xydFRTZ0Nlc2N6VFFCVUluUDlwNHV5VV9JZWQ1eDdoZ1Rjc3lUbHFwdklhemM5MDhZdW5IRF9VRU9TQ2NMYkozVDVtRlNaSUlPanNRb2hJMzZ6cUJpSWNuRXdVSV9zVVJQVG14SXFmUVhoX19adDNiRnY1Q194VGxCaFpxM3dCYkNIVzNtbWJSQ0lBdw?oc=5"
+    },
+    {
+     "name": "US Muslims",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORU9xeUZueUtFSjgyNEZDLTV3bkNMdEdGZnNMTTVjam4wdUtidTZNWXF0eWlkZW5jZmdIZjhRYi13U1RiQVViTm5vN013LWlxLWNBeEVBdVBhZXlDMkhhcEs4TVJab3J0S2FXcHlpRXdyQUxHdmYxUkpFRzVUU2tMeTZuR1J3X0t0VUozTGpEX2tUTWlNSVVueHdqRmZQbDVHRF9sQThobmMtVzFnRUpCYdIBwAFBVV95cUxPWGV5b2piTkQzcllWVVhCTElMa3lqSDNDZm5oenAtSGEwdlNyUURHaDRnazNacHloTlBfVE4tbEF0MXlEMEdfWGFfclIyWjJ3ZExjRTRHbDJhc3RNZ3VQNWc2aE9CaEQ5S2tYUmFHLWRSZFpsWU1UeGtaU0pvRGt6NXVkeENtX1JkeFZXU2liVUduVGJKN3MwWXlPMjRmYkdkZE5NR2c4ajU0bVJIT01yN05hNHk3eXdkMWVBaFlmR28?oc=5"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTzNaTUttRVZBRE9rcks0UGp4MDROOHdmVzBqMUU0X29mNmhKSlpGQkpWUG41Mlp1bkFBb190YjZOZzRoWWVqZjd5NFNjbmNVUGxjcXlWTUdEX3pwZUJ0Qy1JTThOLW9mVjVlWjRhSzV5aWdYRTNiN2puRTBqOXZiR1N5TFU0aW1XUmhEV2hxWmtuLU1wNm9yUC16Uk9scjhMVUllMmtYNFJOOWk0Q2fSAbMBQVVfeXFMTXY0Wk5YUTdlaS1nOTUzOGEtLUtXQVlrZ3lSZ0RkOW5vbllURUtJZmpwdWcxYmE3WEVqeEhfU2xFeVZfV3JqRFVueWlBRDg2dFBEaFVtN0sxSVp2VEU3WXdIZEh1R0RjN3E5Q2RjVUZ5dlp3MkNUbGlOWThObXF5ZXNmSWd1clpRSEM2ckRxajZTblNqeUx0eE1VWWMyUS1reXY0NEw2c3ZfRjQ3VlRtWXVxOFE?oc=5"
+    },
+    {
+     "name": "The Japan Times",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTM4WDdMenJPVElNMHk4N2ZNVnM4STlnV0ZtcFM5Y2VLU2o1NTllaDhhRFhLSjBqRWp0V3pGNzlfUzUyWVRJQXRHeXhCNzE2MXVjNThLb3BpTkVubUhUTTlDcURRMElFSmc2c3BnTE5oTDJtdkZkTmVsMnNyY2R3WG5HODZGY1cxM2poMHZCc1Y?oc=5"
+    },
+    {
+     "name": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ0QzVnpIRlhsbDNpaW8xQ1Q0czJiQVlnNHhfR3JGNTM1bk1wNHlWNnBZLXQtR0s4b1dUUDBLMWhqRWlTN0ZKNTl4SHBNOXhlanpVMVVkUFhQV19ZR3JEdExTbkpQLVZiRTBPZUx0eVo2cEhvS2QtMHRiTDFXbXl6ZDJ4MUlUMXdGblVVZ2Q1SzlkenotS1Y0NDl5cXh1S1dfQk1oODFqUkYwcHVzdFkwaGE0XzdpMENpRkpBaVRya1hsOTc5V2JmbWQwbmpaVUZTQVcyV1k2M3cyQlFScGhyWnNFUzZDMlV3N1RB0gHwAUFVX3lxTE11WkFUa2w1SzdoMlF4UTBaTi1NZ19YVjFHR2VJNlZHQk9uZ1Mwb0pVbHNpdnpQbmhPa2R6cUpoWEtMamU1cDhSRUU4aUZTWGdOZWs2dG92R3RSVnNORG10NG1nOGRyemZOMXJNeTFGRGRiRl9qNWNfTjBObzJJQXBkaHJVUWg3WTd2aHV6NzRYTEVxNnVuSm5HdTM3WWMxZDBzcXVVa0hhT01YWER4UldSdUxlcHA5NnZFTDl2Rk9yZmZWVkZxdU1INlBySUhQOUwtdWFoZUhPSWpEemhRbEk4ZDJiNFVMRkMzaXM5Qm5fNg?oc=5"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYTh5WW1SU1FmTGpxckFTX1piUkgyUU1jQmhUVEd6akItVWgxeU01SW5rdkladVpZVGlsRGJfU2dOaC1icHlVdU1hY0hNR2doWDYzR0tIQ2lyeWdKbnZUUW95andqTGUyalY1QVNtbUZhSVY4M0twczFyRU5USEl3QjBOaVFPNmRNZi11RlAtMzU2RFFwVjBBeFRkb1gyY2h3bG9lb3ZzeUtTb21NS1psbmVFUU0waWJ20gHLAUFVX3lxTE9zbF9lVTNxZXFLOU9KYXdncnctaXRlcnYxWkREY0JmbVY3QXNOdmhnckRkMXg0Q3JhVEo0Sk1wZDN1LWdWUHhMNEJSM3NValRMalRDTWRHVjY1SV8tQzlPMGVyek9MUTFSYV9ibnc2Ukdwd1otQXVUc2l4alRESlJWa1ZQYjg1TDh3QUkxOTNQcnE5eWhTdkMxdkFvSVBnV0dUc1hzZ1U0YmFwcnVsVlQ5aDZXWVlUZ3FpTDkzS1ltanFLVUZlZVdmNEJN?oc=5"
+    },
+    {
+     "name": "The Times of Israel",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTktvU29tbW1iLXYzbnV4TU11WmQteHJhX0tpcjVvRjQ3SWF6alNTZHFOTENDMVVlMHVBVlFMYm1IbHBoRDJoa2hLWW5lWHV1QkRMN0lLYnI2akZxYV9pZG5Rb3pwd2J3RFVVZmJYRFlpSWRmZUhtNXM4YnRzRFE5VFVWcUpaWVBjS2dySEdvLVgxVDJwSHM4OVdpMzN3RWVYWUl4OGRvNkNKUnZPeWdISlEzVTJhR2Vl0gG4AUFVX3lxTE1OS29Tb21tbWItdjNudXhNTXVaZC14cmFfS2lyNW9GNDdJYXpqU1NkcU5MQ0MxVWUwdUFWUUxibUhscGhEMmhraEtZbmVYdXVCREw3SUticjZqRnFhX2lkblFvenB3YndEVVVmYlhEWWlJZGZlSG01czhidHNEUTlUVVZxSlpZUGNLZ3JIR28tWDFUMnBIczg5V2kzM3dFZVhZSXg4ZG82Q0pSdk95Z0hKUTNVMmFHZWU?oc=5"
+    },
+    {
+     "name": "BusinessToday Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUlIZnROTm8yUE1WdmdIQmFMR05SYU90WmJLcjJ1bnZ3Q3hjWktaUzlRLTBjcDhEUGhvZXNIU3BIelpTeHhJX1p5amR4d0U4Q3pCbHpvVXJGZnF5VkxrcDR1ckhZeElmSXZESGJCNkhTeExHNnF0TWxBX2puZXdBT2dFbFo1anF4MUlSUDJXdFpsVVJNbGVCMW4zRllDRXFWeHppRGhfWVdlLVBGMlFfMXpKalFoUXAtbkcxWQ?oc=5"
+    },
+    {
+     "name": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0V1X2dwRXo3RllCdjZlcUkxTVlXbXpTNVdlVjB2U0dNVHpXMjZCcDhWMUhDWm5ValVqUGQ5bWFfQUFUM2VnYmxRTEFLRlRjVzQ5dUloZFYtSmdpUC1QQ3cwN21CcnFBZDEyeUw5eUNqak84N3NneDUtWm9SV3d2Sk8wcmxGb0pDM0Z4cWJJSWJBY0dROTh1TzRqdW5HcnVZUWFlTm5TTFNVLXNiZklRTG5SOA?oc=5"
+    },
+    {
+     "name": "Free Press Kashmir",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnVvLXZyWHVUZ2xPYjF5NUYxM0NLVW12My1RZmtHd0xqZG4zbGVnSXpTRTktdUt3T0dSMG43SFdqRTFHUDhnOXhVMV9jX1FnQTV6U1N2UVctR05pRFlleHExRk5GQktOdnluQ1R0QUhkdUtJbTRXdlF5VVpKZ1JRYXNJZFZ5dThVSDdtWk5WVUs5YzFqSWk3VFJDUmUza1BpZm9IcmVieVlBQnhpNFhfVElQTWPSAbQBQVVfeXFMTVJ1by12clh1VGdsT2IxeTVGMTNDS1VtdjMtUWZrR3dMamRuM2xlZ0l6U0U5LXVLd09HUjBuN0hXakUxR1A4Zzl4VTFfY19RZ0E1elNTdlFXLUdOaURZZXhxMUZORkJLTnZ5bkNUdEFIZHVLSW00V3ZReVVaSmdSUWFzSWRWeXU4VUg3bVpOVlVLOWMxaklpN1RSQ1JlM2tQaWZvSHJlYnlZQUJ4aTRYX1RJUE1j?oc=5"
+    },
+    {
+     "name": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVdzNDkxb3dpNXFvWFJ6VUFrQlhqbEY4eU8taVZ3MldpUC1DRHcwVVBfcGNuRU4xMTZMMmQwU0RsZmgtd21sVUlObjlJRjc5RGNvY2l4WXF6RE9jUkRWMUkyLUNGMjNldjBKY1JiS2l4YXViQ2hBZkpkcTUxQ2dGQWkyZFY1cUduNGZyRmEtZmFUSWprTzVrNGF4V3Fmdm5jM0NB?oc=5"
+    },
+    {
+     "name": "ForkLog",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeTNPc2VtZTZmOVpXNmtScFlLc240ZWtHcnJhZ3RTUFJ1ZkJ0VkRMMElJSHQ2eXVuX004TmE3dmdGUktwdE41SzRKendOUjZiMHM5dXZ0T2VybEFyekFKRXJFMDZjM2pXaXA3dmZhS1M0ZU1kM3V1MTNvTjVNN2R0bGN2VWhqeFRNZ29r?oc=5"
+    },
+    {
+     "name": "News.com.au",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOU0tcjNxUGNZaGRHWEpDVmd2cnE4TGM4TnljcUdVanhIdlhPdFFPX2s3X013VE04bmNfZVBZMUt2cnN1a0FQQkFCVHk5eG0xMm9ORHNoVUtYMmZrbllya2pfODJLZ2pLSEM5ckJaZXBvMDhXZWppZGNIT1hMcE9tb180NVlFdnkwazNMVWxzSVVzX2ZPZjh4UDhhUjVpdkNQQU85QUNKM0tTREtBS0dIMkszUU1LWmVZeVdiYmtwN085ZmZrZUhwSWVHNVhtck1tMjduT3MxSkR3OE1kczFadFBnSi1FMXNrMG5hcHV3TDnSAfYBQVVfeXFMTlJ4WndueXpOQnd2V0cyOTY3ZW9SNGRCYncyQXgxXzlPNTU3UENRUmVYaDZYMzduNTl3UkhLUUNZM2tmaVM2TTVfdXczd1V0U3R3N19FX0lYTmFsN1NXSTdvNHdqTEhabldBd3FZekF0S3BBdVhJUWlpY1RRaEtmY2NEcm16SXRDby1iRF9VYWVTVC1oZXNpWmY5bGN5cy1KNGY3Z01CSlgxZ3oxb0RjLXp1blVrQTRodm5wTGltTW0tZEREYjQ4VXFFYWU4cUcxcE1HSVViLW9ibGYyNmN2NWVtejA0Ty1kRmxzQkhKZVBQSEoydnFn?oc=5"
+    },
+    {
+     "name": "Devdiscourse",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM2w2YXZORVJuUHZrRHZTaWxkdlkta05wM0FISllkV0oyck5rY0tqOGJ6NjBVZlpDc21GZExLWHB0NnhjMGFxYVhJSGVjRTlqYXBYM2JJdjVWTzNEUjg0VjNZOVZleEJBck9RN0VuZzdSd0VuaHd0U0loYjNHdWZnX0MzRXl5MDdMY0NrOVdiZFVOamZUSDRodE9laUNNUUhYYVRMSkxvMlNGM1VVRnhiVk5zMlVtQkJ3TEhBa3lZcnBEM2JJMmUyc1gwcW9tdnJmaDBJ0gHTAUFVX3lxTFAzbDZhdk5FUm5QdmtEdlNpbGR2WS1rTnAzQUhKWWRXSjJyTmtjS2o4Yno2MFVmWkNzbUZkTEtYcHQ2eGMwYXFhWElIZWNFOWphcFgzYkl2NVZPM0RSODRWM1k5VmV4QkFyT1E3RW5nN1J3RW5od3RTSWhiM0d1ZmdfQzNFeXkwN0xjQ2s5V2JkVU5qZlRINGh0T2VpQ01RSFhhVExKTG8yU0YzVVVGeGJWTnMyVW1CQndMSEFreVlycEQzYkkyZTJzWDBxb212cmZoMEk?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5"
+    },
+    {
+     "name": "联合早报",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSHJkc3JlaG5SRldXSmxmYkk0d0xqVXdsdDNrRmhlZnFRSnNGZjFYUGU5VzVWS3FUNGI2MlBIMlhaMFBDaDdDY0YwN0pYUEZDXzZILVBxOURmZFQyaUpHYWNocW1pZ0xVVlJLZ2MwR2JWdXctU0xsTUxMd3FOX1dMZ3Qwa2ZnemNGcXljWGViZHRPbjFRM1R2TDY1eWsyTHZ0a2VBZUd1X0hZUEdwM3VpUFFmbFBSMEdvVWIxOGM5RFBwQQ?oc=5"
+    },
+    {
+     "name": "Michael West Media",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnpPSTBiMEppZk91TXpYclNCOWpJSEo1cGlTU1R0LUhhWE5kZE9fNzl0WjBVZEc5c0JucGJCTUwyRzFqRVNEMmNaWF8wczZUWnVpZnV5SVVUZG8zaWkwc1VwclVPUzYxS0VsMXZCRndPSUN2LW51SWR0RHZBRDM3T1lVRkRzSTZS?oc=5"
     }
    ],
-   "updated_at": "2026-12-05T04:41:57Z",
+   "updated_at": "2026-12-05T13:52:46Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
-    "impact": 1,
+    "impact": 2,
     "duration": 1,
     "coverage": 3
    },
-   "score_total": 10,
+   "score_total": 11,
    "severity_note": ""
   },
   {
@@ -223,13 +287,13 @@
    "category": "outage",
    "target": "US aviation (nationwide FAA ground stop)",
    "headline": "Nationwide FAA ground stop disrupts Utah and BYU football travel",
-   "started_at": "2026-12-04T11:34:42Z",
+   "started_at": "2026-12-03T17:00:02Z",
    "reported_at": "2026-12-04T11:34:42Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The FAA issued a nationwide ground stop for all airports; the cause is under investigation.",
+   "alleged_cause": "Transportation Secretary Duffy is expected to explain the cause of the nationwide ground stop to Senators; the cause is currently unconfirmed.",
    "attributed_to": null,
-   "severity": 4,
+   "severity": 5,
    "summary": "Utah, BYU football games face travel disruptions from nationwide FAA ground stop KUTV",
    "detail": "",
    "sources": [
@@ -240,17 +304,49 @@
     {
      "name": "WTVC",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUzhYMk1KYXFyNTJhNXVGQnZoQVh3UnFsU1hIcjR5dHlSdWdjQ0Uzb2hTZ1ZwVi1PeGNxdEJTYTRhVGdzTThhTnRyczlEdFh5SG5laTBuR0tCQnVqdGtPall1Y1h0TlRrN1ltcXBjb1JpWEJ2YU50LXV1dTBBSWpIVTBBaG56dDJPZ1hCS1VPY1JHY0lENzdQellfMHRoU0Fydk82MDNxVmFBWXdLamxseGhvMF9sU0toTGtyaTNKTXN6TWY0YmhBS3RkUElJVmF2TlBxamRGQ2s?oc=5"
+    },
+    {
+     "name": "walls 102",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS1F6Xzl0MGJuME9tMmZUekYzb2RLYmtTNUZXSHhxdHpkQzJJeU1md3dkSXZpWDkxcDZneXFNaERWSU9vVTZMN2w4c1o2QVhyV05KYnhhX1RCdm1sZkdSSWVtQXNMQXQyeDd1aEFjb0tXTkNmZjNHVldhQzhqbEE5MC1pRXNfUU1HZWpHM1I4cFhuUEIzU2lFSFFiSHFWWkx6TG1NaUlZZi1QTlRpVXZoTGx5VFhNbmZXa1FMcFhWbTNLUEZa?oc=5"
+    },
+    {
+     "name": "KVNU News Talk",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdXVmSnhkOHdFYzEyUnFoRVdkbU00a2ZIYVhKVDc1MEVMSkpQVmFFOThBS0phazVVT3JiS2ltTVVyekQtd19CMHpVcldFY0RIbDBQVU5nQmoyamllbTRNUkJyZ1ZGY3h1TjlKeFVQbl9ud21sYm1hYTVlaVVJalFlZUJIUk1IUXRDR1hlaktFY3JhbjA4ZEJfdXY5X1Q0dGo5b2hUd2pWREtzZUVhRHFob0YzajZpUUdBNGVIeDdhMGVKdDl4dXFGNEIzRzlmUVRIYkNN?oc=5"
+    },
+    {
+     "name": "KUTV",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTzd5V2FNazQwajRqZm5Wa2lPbE9lMW9QcnVJRnVIQzdSOHFqMHY5U0VGcmZlMWdObTJhbndpTTNYb0dRV3g3N3VaU1V6MnRRbGg1c2F6VUdnMG9tVFVSS1c4T0NMQ2lWd2RXYmJfekJlODFsS24tVjlWV19yYzJGM0NIb0V3NjVmRy1wQzRRVUczZDJZVkMtRWd5akF3a1NSeGtyYVNTZnl6RHcxYkR5QnFiNEFzVnd6SjFYNmxsVWhHazZHMnh3?oc=5"
+    },
+    {
+     "name": "KUTV",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObm8tdjNzcXotSndkTFBjWU00Z1lLaVhnd0RkX1Nib1hxYTdVYS1PNWwzRGhCbFM3b1VNaHQyTkhPSUtobWN1cVBiRHdJaXRMN3cwNzBuLXRyc3hiaXhvZ2tKRVZVbHBTNjFIUS1nbXh6SVVWWndlVVN4WUtpWmRBeE9TRjRZMmRLaVZKLVVEV21qS3VmbzNpdmVnU3VibDB5TWtUTzJJRzB6VU5KMTVaenlXT1U0SVpldXNYQzFndEg0dWdjelBxbw?oc=5"
+    },
+    {
+     "name": "KUTV",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQV9jdXNYOXJQSUdlTmlrUFR4bGx6eW02Z3l3eUV3REk0SV9ISUtyeWZ1dkVFemJMbjA5dW1kcVg0RkQ0aUZYN3R0LUNTaVB1Q3dDT3lUU1ZzWG5GaFdHRk9acXZTWVJ3bU9Wd1dCalphamZMMVdsdFJwQkV3bDlKT0FQX04yZG41T3oxSWhkYXBpVVJkQk1wUkNha2dDTi1aeDM0R1plTWJ6MGs1cFliQ1hOcHU3MUVBMl9UcjNmNmtXcEJ1SEE?oc=5"
+    },
+    {
+     "name": "WTVC",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVXNRNHhlNG9LM3JEWXlKVkx2ektXdjZwNjdFYU5QZGtJVE9MQWUyRmNhblgzTUtta1RibThJbzZFTkUwZmhLUkYzcUNkRmdtMnlobWtJOUM5U1RNcnhwc2hKTEhXVUxhRHFkVDlfZTE2aC01OWpRakNIcC1jSHlQdHBuMTZyWms4OEhMTnFWWlI4Vml6WVFuYlZZQUVrSDNoZG8yRk83ZU54RUNxd0ZWSFZwcURRQlJVYUlvQU04RnBRSmtpbWZWbw?oc=5"
+    },
+    {
+     "name": "WTVC",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPemZQaXZJQmNmNGRmQl9jU3ViWldRMVFNTkd5Y3JwQ1B0MVBzWlB1UVB4ZmdGVzJ4WDJKWVdLamRSTkVwenVwTUdWS1h5WTdhdEFJNmdZekVHZU9mQWZPVGR1SzVoVlVQTTRhNmVMQnVMSE5kM05jbzhjMUI0c2RaRHBFb3lCUFFoal9oVjNFbkhlWnY1X1N5RjJxSGJ2X0Y2bTFvZXNNSFdNamlJZVh4emlfcnk4YU9qbnVzcGRXMlRkOTEteUxvRQ?oc=5"
+    },
+    {
+     "name": "https://travelhost.com/",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTU1R3FsQVdrZnV0anQ3djJwNk83Q0VMOEREMTZ1UzhYZ1dXRnJFTnR4Umhzem5aTzVKMi1oamZ1Z25oMTA5eFBxbGVmNng2SnM0UzhiVXh5QmFiekFaUDItOVJHMjRyMDlhMU01OXZpaGwtMmZyWkpkU19WQzJER0QzeFpVbm5KYVFGZVdpQTFVTzNLZERhRTdsZmRnQk1XbXVjenB6OA?oc=5"
     }
    ],
-   "updated_at": "2026-12-05T04:41:57Z",
+   "updated_at": "2026-12-05T13:52:46Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
     "impact": 3,
-    "duration": 1,
-    "coverage": 1
+    "duration": 2,
+    "coverage": 2
    },
-   "score_total": 11,
+   "score_total": 13,
    "severity_note": ""
   },
   {
@@ -968,9 +1064,13 @@
     {
      "name": "CBS News",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONjVWd1psUFZINC0xQXNFX1hCcGs4UFdSdVdaQnkzdU11UXVldDQ3bE5lXzZjMWVObkprUFdrbVNGVkhsN3lOM0IyT0tqcmlxSVVTZ2JfRVJVQTJBQlBTbWRNUVhLSWVmQmotWVJhUjVtRkNfYlNRX2t2akEtR1VzZjNPNG94SjhlTFM1VU40Zw?oc=5"
+    },
+    {
+     "name": "La Voce di New York",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdGFQNnZ3cjhKRy1VNlRUZHpaWGc1TWtMQVN2YTBPU1gxazJRUlJhNXo1X3REYW12MUc2M1ZVVVBaSDFBclRYYzFydEFjOENNR3RHaTdWNUwzUURXa1NKWDNwcjhVaGRZZGplYmVHNnVvOF9kZXZ3Vk9Eb2N6enRXTW00LWhkZlhwR3ZrVzRaYllkMXREVEs4WjJ1Umk3dUk?oc=5"
     }
    ],
-   "updated_at": "2026-12-05T04:41:57Z",
+   "updated_at": "2026-12-05T13:52:46Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -1163,7 +1263,7 @@
    "reported_at": "2026-12-03T09:42:26Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The cause of the Delta Air Lines IT outage is under investigation.",
+   "alleged_cause": "Delta reports a technology outage that delayed early flights; the cause is under investigation.",
    "attributed_to": null,
    "severity": 4,
    "summary": "Delta flights delayed due to IT outage Atlanta News First",
@@ -1180,9 +1280,13 @@
     {
      "name": "The Economic Times",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSElWSGtBVTNkV3gtRmRNdHRZeGVnMDFzZkxCNDdUN3d4ZWNxX3Z3dXRRanBsS056bTU2cFBIRnFwWGhtQWx6amRWRUFmVXhiUmRMY1VhbGNHTjlMWjYwclVnZWxvM3A3SkVFSE5kcFh4d3lsek5ydWRXSnhKc2NIb0o1WjhCUU5xVThTMDJyWndIelhTeTRmZVBVbWxFUEV2QXdmdXVVSXl2bTI2M05jZ2xCaUtZaldmYXRTREpqZlhvSlptYVV4MkdGWDQ3NlJfWUdFRFhKbWhMNFXSAdQBQVVfeXFMT2hPZjhfWERHU0FMOWJlZ3NaXzNxU3hMTW5TaFpaSG5ZTzdXcGZzeHJfc0pTTmhrVkpUbTI1dlFOVGxUalBxZjJTMUVDNkk2SHJlenI4SDI3Vy1RVFlQQUVWemhQTFVneHhHTHhKaEJ0bnBNRjdpNFRmRHZyRWpYNlpLaENzRTZtUThFSjhYczFtelYyQmJrcnVMT1ozREhKcHVDQWFfZ2hhWm1BdFVDeFJJakxmek92YnEzY2p1Rl90a1VqZnFjcmwzenhTbTNzRjA1WUM?oc=5"
+    },
+    {
+     "name": "Jang",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORDZ5eFdEdmlKOVRFT2FGeTVUYU1QQ2k3TmprTEUxYUhZbEswSWwwcktCU2pocV9xWS0tWWFtZ1VMTks1a2JQMmtVZlJvUWhMTW1zNFlkWF8wZlMxSDVxM3hLc1Vpa2ZVTkswVXBEWEo3WVNUT3dJT2VmeHJtOXFpMFNjcUd3azk0Tm10T3I4WlI5d1JTaVdkaURjYzV6ZTRaeXFNN3otaGQ2Rmst?oc=5"
     }
    ],
-   "updated_at": "2026-12-04T23:29:46Z",
+   "updated_at": "2026-12-05T13:52:46Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -1331,9 +1435,9 @@
    "reported_at": "2026-12-03T04:18:27Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The agency reports a widespread IT outage affecting its systems; the cause is under investigation.",
+   "alleged_cause": "Cause is under investigation; the agency has not detailed the attack, and reports say it threatens data-centre permitting.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Texas environmental agency provides few details on IT outage Denton Record-Chronicle",
    "detail": "",
    "sources": [
@@ -1364,17 +1468,29 @@
     {
      "name": "KFDM",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZIc2VmTS0yS0E5QTk4RzczT2VocXZlcjlNRnItZjg5OWd6RDZCZzhEYmZkLVJFZnRNcjZCZUp0QVJSTGNWNWtDc0VvSWVqY20yaFlSalEwSXNxS1ZpZnd4N1c2TGo3SUFoaDVnNXJSMHBudVQwZ29CSC1jOFRlMDR6WHNKZmM?oc=5"
+    },
+    {
+     "name": "KFDM",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOUl3Sk9rVjNqN2JJLWxsemFzMXVoYm0wSkZUcUZHTXpkZ2w0eTlFM21mWjFBcEtzSGZzekRraGczR1pTM252RThNZFNRLXk5a1UwR21pM2ZSdzNHRlNVcFRkY1VRYzhtSlAwSW5OVzFXVjAyMl9aUmRxaWFhMkV1R3R2WGcwMTZKNXQxLVJVbw?oc=5"
+    },
+    {
+     "name": "cedarnews.net",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSk0zSVp2dzlGTWg1bW56S005M1V4VUJrMXU5c29NRHdVMWk2Zzgtb2VYTkhSVU83cUxYRkpsb2ZXVDlVckRrbnpZSjdlQ3o4UXRPNk5meWtKanZRV1ZpTUdtWDhrU041dGR5SkdTUVJrNGNQYWVoTG1YYlJ6aHRYSzkyZEV4V2Z0V3BNTTlEUzZoUnE3MEE?oc=5"
+    },
+    {
+     "name": "Dealroom",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQR1pJUVI2ekhBY1NUODAyUjdsb3pHY2JDUFBPOVBkemFlbm44dU83WmEzOW9iQWlRVTJzdFhOZTB6dmw2T1dyNmt2OWtDUkxteXFib3BXTXFHTG5yWHVwUkxVTkNOSzNyR3FNMDNoS25wZXJMUG1yS1hwdzQzaGNKSktrOEJfeEUya2xITExWVkx1U1k2V1Z0RkNobVpsY1A5dER1XzB0UllpeGkzMUo0TFdOWFpVcFE1eHMwVGZwandOd1B2bkJlWHJZcXJtR1VsQ3dsQ2ozUFdJanRlc2M2Q2o2MEFyVmoxTm5tc1RtWlpXQWVkSVhaa0llOE1NbmtjLUxyWldZSmZMSFMz?oc=5"
     }
    ],
-   "updated_at": "2026-12-05T04:41:57Z",
+   "updated_at": "2026-12-05T13:52:46Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
-    "impact": 1,
+    "impact": 2,
     "duration": 1,
     "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -2376,9 +2492,13 @@
     {
      "name": "ktnv.com",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeVVsalRZSmM0b3JDVmxDWjctSnlTVnlLVG9xbzg4ekN4WXVvdEVweVI4SWVyU2ZqaGk5WEVlN2ZwYjRWUEE2VEJmY3oxLWdDQW8yYXF5S3llVVkwVXA2eEl4cVBSeVZYYlF3cFQxYkR6M3BtaTVYWHF2MVIwTmdzaGJwZXFRbm04aUNLc0h3VlFiTXdGcHFFUTY3aUF3T0YyREIyX1lWLVJoS25rWFdKRzV4MA?oc=5"
+    },
+    {
+     "name": "CTV News",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTDV2dE4zbWhsODVNVG5pMDlBNEVHc21rZXpjc3BOV2ZHSS00dnZaM3hZM2pKaVFRSkN3bDRPN0FwSEdHN1pfSkNLVm1UaFVQelhFbHJIVk1jbEUyVVhLU3JtS1QydWczSEJlWTZEWks2TXhBLVFqRWtqTXpveGQxbEwtbVVsaVpkTXBmUTQySjFsVTdSMGNqcFRpQVdqZWJMN2F6ZjlWWkQwZzIzX3NaUW1lNTdvdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-03T11:45:53Z",
+   "updated_at": "2026-12-05T13:52:46Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -2872,9 +2992,13 @@
     {
      "name": "Law360",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fdm95cmtEZWZ4dVJNOXJnc3RZZDZ5X2RYb2ZBYV9ud3RuZHFyNjhONUNfVjd6RHpzZHpmNkdoQ0M1RG9tellZZHVDYUUtSWppajJQaVZ30gFWQVVfeXFMTl92b3lya0RlZnh1Uk05cmdzdFlkNnlfZFhvZkFhX253dG5kcXI2OE41Q19WN3pEenNkemY2R2hDQzVEb216WVlkdUNhRS1JamlqMlBpVnc?oc=5"
+    },
+    {
+     "name": "Law360",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOVNpT1hCZzRDUl9CX0V6YmlzVWRxSUhuRkZkMzh6eHhrTkZ4N0JVVXdxTHpaUVg3dEhrY3o5by04SmFaQVplZ3JQVU5iWVViSWpzODRVczhsS251UWJUOWs1dDlrazZKeXg0Qi0xMjJBcmNKZkJfYzRrQjNMZTN2aUlSTlQyTktHellLcDdhUEZhRXNHOGtvWTVJNjllVWJBS0RPaW9WVnM5Rms4Q0huMm9pSFA5OG9mU0VjNNIBXkFVX3lxTFA4SlJnVVkxY0dPck9OUzVwZW9ETlhtQXUxN1pYQnFDMlQ5X2VmR2FDSlRkU2RsMkFVRE83UUJXU1Z4R3dld0hoV3hHcjVJVnNJc0tlN1AtaG04UnBFQkE?oc=5"
     }
    ],
-   "updated_at": "2026-12-05T04:41:57Z",
+   "updated_at": "2026-12-05T13:52:46Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -3656,9 +3780,13 @@
     {
      "name": "Fox News",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14R0dCdnJhZlB4dWprMTYxSzJvUk9mZGt3enNjVnBRai0zVlphcDl2Z2xFZTdwY1N0Q3ZBYTlsLXd3c19xT2V0SnEtQ19PNzNheVFaWnVOeFhqTWpWd3ZSNHY1TDl0TTRYS0tmV1c0b3pCU3RtWEJhQlZaQkdUd9IBgwFBVV95cUxPNE9BaXN0VnFsbEdDOWlYVkZpdjljdEF1VXZlTmtuRlNpQy1BZWpia0pjeUxfeXpYVk5oektBMW9xYnBkWDcxR0RwdUppVDdmTUZKRHlQVG8zQ1BmdGU1bkRPQ0lHY0hDV2tmbGhQbWNEVVY5bXUtNzU1MWQzdzE5RlZuNA?oc=5"
+    },
+    {
+     "name": "The Foothill Dragon Press",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vbzJaOXJ5VXNEQUhwQW44RUcwUkZFWVVGWi1oZnZheWZhZVIyTldzWHkwUFVITkN4LXhsQk05UjNRSWVtbTRzZENvWGRJZE9BNzAtM1NkQmVzSUJjaDFEMm5nQV9jUQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-03T11:45:53Z",
+   "updated_at": "2026-12-05T13:52:46Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -10028,9 +10156,13 @@
     {
      "name": "Yahoo",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX1ZfanppR2I4dDNyZF9CU2oxN3dKYlMwOEhwSF95OXBreDM5WVlxQ2RreVRGcnNXM01yVFNIUTQxZ2JpRzZrYW55UUdnbGwtS2htYzdKdmlSbVYxbi1QRkYtS29Yc2RBdkl1ZmJ2dUdLaUtEV19JNEEta1FOVmlWNEpGWFd1VmR6RUhtTGhtS0MzVTQ?oc=5"
+    },
+    {
+     "name": "Digg",
+     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5JT2RoZ3RLWjZzUVZRakQ4OFA2dmNna1JOcHdDaDloM29BcGliSnJlb3Q0UHlJWkdDc2xDNDQ1NUVwVXZh?oc=5"
     }
    ],
-   "updated_at": "2026-12-05T04:41:57Z",
+   "updated_at": "2026-12-05T13:52:46Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -21897,7 +22029,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-05T04:41:57Z",
+   "updated_at": "2026-12-05T13:52:46Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -21930,7 +22062,7 @@
      "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
     }
    ],
-   "updated_at": "2026-12-05T04:41:57Z",
+   "updated_at": "2026-12-05T13:52:46Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -21965,7 +22097,7 @@
      "url": "https://status.cloud.google.com/incidents/mSFVt6PiP557bjRyYsut"
     }
    ],
-   "updated_at": "2026-12-05T04:41:57Z",
+   "updated_at": "2026-12-05T13:52:46Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
