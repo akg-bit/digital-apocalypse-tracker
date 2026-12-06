@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-06T02:51:40Z",
+ "generated_at": "2026-12-06T11:09:11Z",
  "rules_version": 5,
  "classifier": "claude",
  "model": "claude-haiku-5-5",
  "event_count": 203,
- "new_news_matched": 18,
+ "new_news_matched": 0,
  "publish_min_severity": 3,
  "threat": {
-  "score": 85.8,
+  "score": 67.4,
   "level": 3,
   "label": "HIGH"
  },
@@ -16,157 +16,157 @@
    "ok": true,
    "error": null,
    "items": 15,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "The Record": {
    "ok": true,
    "error": null,
    "items": 5,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "The Hacker News": {
    "ok": true,
    "error": null,
    "items": 50,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Krebs on Security": {
    "ok": true,
    "error": null,
    "items": 10,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "SecurityWeek": {
    "ok": true,
    "error": null,
    "items": 10,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "DataBreaches.net": {
    "ok": true,
    "error": null,
    "items": 10,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "The Register Security": {
    "ok": true,
    "error": null,
    "items": 50,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "CISA Advisories": {
    "ok": true,
    "error": null,
    "items": 30,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Google News: cyberattacks": {
-   "ok": true,
-   "error": null,
-   "items": 100,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "items": 0,
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Google News: outages": {
-   "ok": true,
-   "error": null,
-   "items": 55,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "items": 0,
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "FAA airport status": {
    "ok": true,
    "error": null,
    "items": 0,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "AWS": {
    "ok": true,
    "error": null,
    "items": 0,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Google Cloud": {
    "ok": true,
    "error": null,
    "items": 2,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Slack": {
    "ok": true,
    "error": null,
    "items": 2,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "GitHub": {
    "ok": true,
    "error": null,
    "items": 17,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Cloudflare": {
    "ok": true,
    "error": null,
    "items": 4,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Discord": {
    "ok": true,
    "error": null,
    "items": 3,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Reddit": {
    "ok": true,
    "error": null,
    "items": 0,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "OpenAI": {
    "ok": true,
    "error": null,
    "items": 4,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Anthropic": {
    "ok": true,
    "error": null,
    "items": 20,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Zoom": {
    "ok": true,
    "error": null,
    "items": 0,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Twilio": {
    "ok": true,
    "error": null,
    "items": 0,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "DigitalOcean": {
    "ok": true,
    "error": null,
    "items": 1,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Vercel": {
    "ok": true,
    "error": null,
    "items": 4,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Shopify": {
    "ok": true,
    "error": null,
    "items": 1,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   },
   "Dropbox": {
    "ok": true,
    "error": null,
    "items": 3,
-   "checked_at": "2026-12-06T02:51:40Z"
+   "checked_at": "2026-12-06T11:09:11Z"
   }
  }
 }
