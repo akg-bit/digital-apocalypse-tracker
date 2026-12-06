@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T21:51:14Z",
+ "generated_at": "2026-12-06T02:51:40Z",
  "events": [
   {
    "id": "7afd9f7de43b8c32",
@@ -7,13 +7,13 @@
    "category": "cyberattack",
    "target": "Greece tax authority website",
    "headline": "Greece tax site temporarily taken offline over cyber-attack",
-   "started_at": "2026-12-05T20:16:36Z",
+   "started_at": "2026-12-05T18:23:18Z",
    "reported_at": "2026-12-05T20:16:36Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Authorities describe the outage as a cyber-attack; details are under investigation.",
+   "alleged_cause": "Greece suspended its online tax website after a cyberattack; possible North Korean involvement is under investigation.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Greece tax site temporarily taken offline over cyber-attack BBC",
    "detail": "",
    "sources": [
@@ -24,17 +24,21 @@
     {
      "name": "BBC",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnpmVXBGaWlsakdHd25hOUtxekJTQl9tdFp1a2ZIQ0ZqbDV3T2E1MlBJM1RMUkMxbXhFaVg1S3J5UVJFTmdsVDZ4UXNrSERpQVJSbDZiX05JeVJZMEllN1FOM0IxZ3VpdlgtMGdlekZ1QUpCRGJPOTM4eE9qQV8yUzljN1F5QQ?oc=5"
+    },
+    {
+     "name": "صوت الإمارات",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa0FPLW53RUsxZzFPR3Y1aHJLUWljNEpjMmdNUVIxWDdaUnlrVHlVd0dMU0lmRGdTRFFENWZYWkhXX2pTb19IdTgzOFZoSkV5ZVRCS3RXajlWMW9OLU81am9TZC1mbTJiOVlCYWhJZE5SdzlrYW13Qk5fVjJjUTYyVW5LYkpHcHJzd0paaU1zcjd0bzJVc3NwWW8xUVRlOWU5S2F3cnFBN0N0SjBzZGFDUlo0MnJhMXFvU21YWmpCWW1IdldtN3ltSFZ6bTd2RlRDYk1GUmJEcVRmdnZQSFMtZ0pGb09HZzVyZjJJS0ptWQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-05T21:51:14Z",
+   "updated_at": "2026-12-06T02:51:40Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
     "impact": 2,
-    "duration": 0,
+    "duration": 1,
     "coverage": 1
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -268,9 +272,45 @@
     {
      "name": "Digg",
      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBSc3JWeDQ1clJ5aHp5VFV0Yk5ZZzJRa3RQUkRyZlFyVjU4bVdlU3g0WDBnc1pBaUF6Zk1sVFhpbVV5MG0t?oc=5"
+    },
+    {
+     "name": "WJLA",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdE9hQW1rZ0o5OE9PalpSNmZBZlk3YVBaMVVoVjlOMlp1eHctcW1jUzk1Yk5UR2cyTDBsX2F0OWdiN0VNTmp5SEZsWnpUdmJNYUxVdXc2enBfZ2g1OGZUM0xQbVRNdUIzNGZXMGJaaEo5c2JlcFJ2MFR5d2RYNWZFWU1ZQy00OE9iZGxUVE1sTkw3WHBOLWM4dzZ0SVQwOVYxaF9tVXhtcXBjTTBZVmRmM3JR?oc=5"
+    },
+    {
+     "name": "Fox 28",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZmw5Mmp3cHNsb2V4TXd1TktERS11M25DSnZNYndhVERxdDg3cU9ObGtXbWlxR3hkQ3UzVzU1WVpORjhKQm9BeDNsd1BjTU1zamhpRHlaVkdybTdhYlJXMzNLeTBOWklISjk4aGl5SS1QRlQ2ZDRlQkhFWmROWkllVFRmelJJX3h2aVJqTVFyckgzbDU5aTZlVjNXOUpGMzJxam0yZks3Yk9XRFpRZy15dmdDYWZVYjR0ZlJ3VnctYmY?oc=5"
+    },
+    {
+     "name": "Free Press Kashmir",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbjFZanh4dVJrMDBDVTJ0Y1EzRUR1MWs1dUQtTEVmMmw2aUpzemh0SG9uYnZ4LXVzUEREM2tQZW5HeWd4VWhtRi1NQTdybWtUMnhmUEJoZkVvYkxacmlPUFlGcmdjcjA5bTgtNEhTeUZ3Q1FyVEVBLVlYSGZFbG1VU3g2TEFENWJ4QmdNOVVCTG85eS00RWxva2V6dXhKRFRYU05ZdGhaNVpXOVBLMWhn0gG0AUFVX3lxTE1SdW8tdnJYdVRnbE9iMXk1RjEzQ0tVbXYzLVFma0d3TGpkbjNsZWdJelNFOS11S3dPR1IwbjdIV2pFMUdQOGc5eFUxX2NfUWdBNXpTU3ZRVy1HTmlEWWV4cTFGTkZCS052eW5DVHRBSGR1S0ltNFd2UXlVWkpnUlFhc0lkVnl1OFVIN21aTlZVSzljMWpJaTdUUkNSZTNrUGlmb0hyZWJ5WUFCeGk0WF9USVBNYw?oc=5"
+    },
+    {
+     "name": "KOKI FOX 23",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTRWNFVOOVlwSXF5LUxobUN4SDBWZ3JnM1RlOHUwazR1RjU5ZDYwbzZzYnZvUWpvNndEdHFPdTl2UlVhbTl0eXQ3MS1lZlQtbjBTOFQ1cnJReEtGNGR6bmVnZ3l3OEtZaHJWR0xwOGJEenYyRWNmQ2xDMmhKYjYzbTA2emlocmVPTWdLMGZKQlB6TV8yVGJONmJsdHhnZlRXWTJwSDBWWVNYNkFIN3VrY3pSRQ?oc=5"
+    },
+    {
+     "name": "The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmxlQkRFaDBraHpvdjFsbzVLTVRSRUVuTElHNU5kcFZFT1dSZndFQVg3LVZjMW5nLWNoQWlxSFFwWjZGTzV6b09vZlh1Vy1JR2dnSzZrLWt5S1k5NlliR3hBWjZiYlRpVlFCZDV2aTNCcVV6eUI1T0gwak85YU1jb2REcE12amJqbUFCNHBUZGtKWEpBVmJoVTBPRTBoNVpkQmtObEh1TjdJU3g0R3BfSA?oc=5"
+    },
+    {
+     "name": "GV Wire",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNFg4SWdzWWVHM0ZRUl9sZnZ1QzI3eGRHRnkyODZJQ0pVYlM3TXVMcm02SC1WMF9kLURLVXRTanF5NnhfSGw1LWxubXRMblU4Y3NhY0E2LS1MY2hkN1lJLXJOdUZ2bUo0ZkZhT2xIejJJX2lIUkhwYTl6M0V4SmFiZkZ4YjBHUnFFbkQya3pkc3VfX05uQmdRRUMtLWk2UFhGRWgyMVpCbDg?oc=5"
+    },
+    {
+     "name": "Daily Voice Of Asia",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNG01azRuVUxGbDMtV1VxajBScHlROUwyRkJqeDlPWFRKVDUwUDFKSmxrMGhxMk92NmtQMFZhbEdHQW1FeTJKVFJQcEY4c2l6TjAzalF2My1GbGlXanlfbnBIalUwZzgzb0gzbC03ZzZZbm1XdDNIcEdOdXFzdnhGWFFvdkdxa0VuMk5ranUybDNwaUVEMkNBUTFrNk1oNDlVd0xkMEZB?oc=5"
+    },
+    {
+     "name": "GMA Network",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUUxDb2RGaG1MbnZSWWt5QWhkNDlwVUh2M0pVRHd0SHBsUWJTOVV1VjRKbHlYdTlFTXRFVExDd3h1Q1ZWQ0NYRmhZX0dDUFF3eC1Cak5qbGRMLVd5bVk3cVd2UWZFVGhsZlllaXZJWGR3Z3QzaTZDOUZVZENFaDBwbHF5S2RxcHJ1ZmVHWXZBSUtGMGZILUdGX3pCTDVPRmpNcFdZMVpNc3ltOENnUGZKNUVuR3JjZFRhWW03WEUwS0pidnBXdFdmWGpyTVg3UjZlSGxkOXoyaWxUZ9IB2gFBVV95cUxNUUxDb2RGaG1MbnZSWWt5QWhkNDlwVUh2M0pVRHd0SHBsUWJTOVV1VjRKbHlYdTlFTXRFVExDd3h1Q1ZWQ0NYRmhZX0dDUFF3eC1Cak5qbGRMLVd5bVk3cVd2UWZFVGhsZlllaXZJWGR3Z3QzaTZDOUZVZENFaDBwbHF5S2RxcHJ1ZmVHWXZBSUtGMGZILUdGX3pCTDVPRmpNcFdZMVpNc3ltOENnUGZKNUVuR3JjZFRhWW03WEUwS0pidnBXdFdmWGpyTVg3UjZlSGxkOXoyaWxUZw?oc=5"
+    },
+    {
+     "name": "The Union Star",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEpHSTBzQnVhTzZsRncyVG5OemJSeUtBRHNMTmxtRnlqMnBMVnZ5ZjNySHAzaHNTVEtyczFtbFltR0gzNkx6dzZHdmIzcjVtMFdkQ0Q5bm5RNi1kWXE3S0dhN2pURjNIYjVHeTVWTFBrN1F4ZGhKTDBxQmQ5eUdYWTg5SUhuckljelVvVkNnODhJaFlRWVctdEpfTTFPYjJQbU5HU1BMVTVoV1RLYUZDTmFCQjlJMkNCQWJMU1JONU51V0VBWEVsc2ptNUl2Y2hMVkgzZG53?oc=5"
     }
    ],
-   "updated_at": "2026-12-05T21:51:14Z",
+   "updated_at": "2026-12-06T02:51:40Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -1260,9 +1300,25 @@
     {
      "name": "Modern Ghana",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RS20wNUJIU1RRa3NWdWhBemhwdjFSTk1xM1A5SHh2NnJwUHVoam1oNmlBLTd6a1o4bmFONmF2RmZJVEdCejVKVUYwNnBjZjFUTzRkVVZGUW5rYnItUGhB0gFcQVVfeXFMT3ROd3VyVEN0NWhUY25ud09aMmEySlFrN3BRVGVFWTNwR3pPOF9FdG1oOXR4ZDc1RGVFd25ONUhwbTdUU3FRdzRQc1pDeFMwXzdSQklvLXlkQTlXZ3U?oc=5"
+    },
+    {
+     "name": "CyberGuy",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xY3g1c2tieGhtOG5yLWxpeFgxQ1VYM2IwdXBjQUEwRDlRWC1EcVc4VlNiZUdaUWVZQUsxM3JkSHB2OXdVcHBnekRVakJPVUFxcDVqcVJ4aUNPUktRaUhRYWdrMEZNUktkOVRneTFR?oc=5"
+    },
+    {
+     "name": "X",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uSW01MVBxQnBzZTVwV0FKdlZqZ1dXZ3BCX3c3NG1WUG9hWXc5aGt1T1loWXNBOE8zR0N0eXBhdWUySXBZOUR4Zk5QYnFoLUZiUlFaX0pNQTNXb0xmZ1J2TXNFUkZicTllc0FZNA?oc=5"
+    },
+    {
+     "name": "TechGig",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaWJ4ZUJLaXpHQ1dad3lSM1VrUExxSXItc0F1eFVScjRfbEhUMUl6Tmp0dnI4THJhVEpHR0t3c3BKTjVpMU01OEVjM2FzZV81TkZ4VjQwYjJXMzlEQVg0VV9iRUk3U29pWFdCSHJpeExWWERqWW9lQjcwblU2blJSLVJsREpZM1N1Y19aMkxlU2NualZXRHpOOTFQMUgxMXdlMGxPUGJycFlCZWh6SlExXzJ4MkQ4aDVUQ0UyRWU3b9IBvwFBVV95cUxPaWJ4ZUJLaXpHQ1dad3lSM1VrUExxSXItc0F1eFVScjRfbEhUMUl6Tmp0dnI4THJhVEpHR0t3c3BKTjVpMU01OEVjM2FzZV81TkZ4VjQwYjJXMzlEQVg0VV9iRUk3U29pWFdCSHJpeExWWERqWW9lQjcwblU2blJSLVJsREpZM1N1Y19aMkxlU2NualZXRHpOOTFQMUgxMXdlMGxPUGJycFlCZWh6SlExXzJ4MkQ4aDVUQ0UyRWU3bw?oc=5"
+    },
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekVIVEFJRm5yaXdsQlVPeWZORHJlbTFRV3VUZ094SEpjcFh5TUU3UGs3ZThZaEp0RTV4ak1aZ1ZtYktnMl9yS2tfaHIxWElvVmxqUGFpMl9DNnNWdl9HT2trU255NmE0b1duU2NSTEI0bzFDMkF3VWpITXB2MEVKc2dvQjl6aW9lalQ3V1RFcDlVY1k?oc=5"
     }
    ],
-   "updated_at": "2026-12-05T21:51:14Z",
+   "updated_at": "2026-12-06T02:51:40Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -1740,9 +1796,13 @@
     {
      "name": "DataBreaches.net",
      "url": "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/"
     }
    ],
-   "updated_at": "2026-12-03T11:45:53Z",
+   "updated_at": "2026-12-06T02:51:40Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -2744,9 +2804,13 @@
     {
      "name": "WestCentralOnline",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX3pJVE9GdlRqdThFcVBtaG9ZZnJfcmpCNnB1WnRLamhxTGhwYkpkbzNPdUNBOFg4UmplTUIwNjFBUDB3c0M0d1pzQnhjSHNPXzNXNlpJYzFNcE9YVUZDbnZoLUNycWxoSmFUQXBRZzBtcDlGSk9XSDd5X0NXQ1hPRmpwVl9nQ0RlSklSUDQydWZxSWZqUXg3QmFTSTFvY0ViZnRtMkV5enFuNW9BaU5PNUd2Qng1VnMwOVFybktwcm9wY2hmeVZfRmdn?oc=5"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzZ1FwejJNbldySHMzUUVnOHNQdlZPZHdhVkRrMV9GWEp4Z3dDWXQzUm9wdFVrR0ZWMkF5aVAzbGJxN1E5bXlZOXFVRHBIWjVJUE9RcVQ1ZmZnZ2NsLXlWVDVIZE9iNXVCV2ZuUXFuY1U4cFI3Z1Z1OA?oc=5"
     }
    ],
-   "updated_at": "2026-12-05T21:51:14Z",
+   "updated_at": "2026-12-06T02:51:40Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -22297,7 +22361,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-05T21:51:14Z",
+   "updated_at": "2026-12-06T02:51:40Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -22330,7 +22394,7 @@
      "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
     }
    ],
-   "updated_at": "2026-12-05T21:51:14Z",
+   "updated_at": "2026-12-06T02:51:40Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -22365,7 +22429,7 @@
      "url": "https://status.cloud.google.com/incidents/mSFVt6PiP557bjRyYsut"
     }
    ],
-   "updated_at": "2026-12-05T21:51:14Z",
+   "updated_at": "2026-12-06T02:51:40Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
