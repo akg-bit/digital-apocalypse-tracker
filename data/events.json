@@ -1,17 +1,317 @@
 {
- "generated_at": "2026-12-09T06:50:15Z",
+ "generated_at": "2026-12-09T21:50:34Z",
  "events": [
+  {
+   "id": "1090ec7f06486e8f",
+   "key": "news:brown-university-health-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "Brown University Health",
+   "headline": "Brown University Health data breach affects some patients",
+   "started_at": "2026-12-09T18:05:38Z",
+   "reported_at": "2026-12-09T18:05:38Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Data breach affecting 15,411 individuals; cause not stated in the listing.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Data breach affects some Brown University Health patients WPRI.com",
+   "detail": "",
+   "sources": [
+    {
+     "name": "WPRI.com",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON1JLQkN5Tk5RRjA4b0xLbzFuY1Y2XzFtekxDdnRlbUxJc0REWUduSUNubkNDS3VxUDFYS3l3Qm85S0tGSE45M2ZVdUh4WVl6OVFFNmtxZC1tWnQwelViX0ZTRWJNRE5kMU9TUUg3NUJIaUgzSzdneHBRYnR3NXBBZDM1TWU3WnN6RzdoUnFLUkc2aTVsazlhMkUzbXRObmw4STNMN1dqLTVVQdIBrwFBVV95cUxOU0QxVU5FLUZBUm83Y3FRS3VIR3lsTmt6cFQ2R1E0VnJfdUlxbWJLRnkyZFBGaGpLVjlOVlJBdWZ0T1RMT3Q5akhibUhQVTdyaFNrVUVrRGYwLUxWUU1KeF9LQWhXNXJUdXpPUFZuUkVZckIwd21XV1hjSTVWYzh4U2ZmUWxjb0Y2eUZhNEFPOHhKOFFCVUpKbHgyV2loYmdDVmhaMnVLTk9GNVVSS0tz?oc=5"
+    },
+    {
+     "name": "Claim Depot",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MMG5PVDRDWkVDdEQxMjhyRElUUWZORXUwVWtOdHJKY2xLZXc3ZG9wVTNGZU11cXp4MkxudG01Uk5Cd2FDMS0yZW8wcHFRMnFILThWTWJRc2dHeDVHMTdnMll6LUxSUHdfeFNCaEZrRENxWUgwOXc?oc=5"
+    },
+    {
+     "name": "Claim Depot",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRW5yd2dhSURUWEt6a2xHMi0tSFZ4M3dLUmEtXzN5WjlkTU16Q1lpd3E4a1RjdXFpQmI3YmE2MlpnNi1UNG4wc1JHREVoM0VzdzJCVlJ1aFNWVmtxb200OFZVWVJWRGZGZTJQaFJSd0hBU0hQOVRQZ3YwaThIeS1nQnpvRU1Edw?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-09T21:50:34Z",
+   "scores": {
+    "reach": 0,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "b191449e133356a3",
+   "key": "news:insight-cu-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "Insight CU",
+   "headline": "Insight CU data breach affects more than 67,000 individuals",
+   "started_at": "2026-12-09T17:11:11Z",
+   "reported_at": "2026-12-09T17:11:11Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The article does not state how the breach occurred; under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Data Breach Involving Insight CU Affects More Than 67,000 Individuals CUToday",
+   "detail": "",
+   "sources": [
+    {
+     "name": "CUToday",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeFhib2s3RU5sb05pdnB1N3dPVGk4QVVfQ1V4SFBIOGhDSVFhTzAxemo4N1Uzb2Q2V2h5dXNQSTB5ME5HbzFXVnZYdEk4WkJHTWJmMTI0NEE5OHpQZk1pdTZxUHZEZE9wX25jSHJRNUtQcEc3ZjgySEFzT1ZIdkgzb3pKYm9GdGdxTUNkTWg5ejd5bG9Ic1F5WjhCeThGMlhYdWFLNGNBR0lEUQ?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-09T21:50:34Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "d8e8328c575a3f06",
+   "key": "news:hargreaves-lansdown-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Hargreaves Lansdown",
+   "headline": "Hargreaves Lansdown hit by suspected cyberattack, client data exposed",
+   "started_at": "2026-12-09T15:54:38Z",
+   "reported_at": "2026-12-09T15:54:38Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The company says intruders stole client personal and account data; reports suggest its AI chatbot was targeted, which is unconfirmed.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Hargreaves Lansdown hit by suspected cyber attack, client data reportedly exposed Crypto Briefing",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16TFMtSTRKc1dZbU9kLXhnQmxfeG42OXl5TGYtaDZINmh3TzZKN0k4NEF3Mm9Jbk9YLXpLT3JvSmYzemVMOHhZdU4xWXRsOHlDTUN1d3NLZ2FLMWRsMXRMMllVeFpzcnlpMk9DaU92VEVGNlNwRmlxWmZB?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1psc3RzcHk4VmxRWmRoSDAxWjM1S01VaVl0d1o5SWtGM2h5S1d1MWtNMk1iRDBjS184WFFaSHJ5V1BDanM0RkNRcFFGaUdYSF9aSEpIR25XV05UUU5kRFI2ZlU3ZHVISkJ5aVBxX2VLWElwd2c0NXlxRWNzUGVoejN1ZU16RGxzWUIwWEMxLXFtbkdrUHRkY2UzOWd1UnlFUGJpamVPY1Q2TXdIRDJCV3pn?oc=5"
+    },
+    {
+     "name": "The Register Security",
+     "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"
+    },
+    {
+     "name": "Finextra Research",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcUo5SWYxbG1oTHJFUERRS3RoZGMwd1pkSXZtTnpJVVhNUjBYVTFpcF92RW1KSEdVd0I1cWhZMlFROElRREVGTzlwUW1Lbk9DOTN1VTNyUmxLN3dwcVRDTXlUNFU5ejc5T3pUWFJsRjFmTDVfSVNVT0xiRkRwaU84QmhSb2VKaXg5U3RESkkwYzdyNlJOb3V2eU5Hd2hHb2c5?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVFjbElEckdJRG12SXJoUEJWVVB1V0RvbjhoT1lTR0tqdlpOZHpPaWp1cDF0aUJMbmxteDVBek5PeENZVm5xQS1CcmNHRlRWZ2V4YTlBSzdjRTF3ZGVzckItOWwwVlNPMFNQRUZIYW4tbFkxYXhxRDZLck1iRkpVQm1jVFlpUl9MMGR2Zmg5QmZzY1hpUzI3ZUtBUFlnR2RXRl9Z?oc=5"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnVNdkRRQXpFemEtbkVEMWt2RkcyUFFydTFNaDh6SjYyOE9kalFFakY2SlllS3VpNTNidXowNy1NdkxJWFprRzRFNUt3TTVtMm43ZXNYWTh4R0V5VjJ6bV9ySVBqX2xmSmhfSnNZLVBBSktuQVZZZFp6aUdPNlpIMkJkbU1yZ1gtYjc4dUFPS3FfYmc2UGZ5dWpB?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hdC0wMFZiLVhLcmE2TndiN2lPSVQwaTlVaGR4ZWFXc2t1eTJ4UFdhREVZWXR3SDJoT2tpbUl6X0VaRXkxcWlZR01NSWh0aDdsMGFsaGtPMmIyNFE?oc=5"
+    },
+    {
+     "name": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV0IweTJySks0SC1vcEE5eUNxNDdYRHNRN21XVV90WHN3bTBtNWViM3E1cjY5dUlJOG5GZ3BFNUU1SzhqalYyQmhwUU50LUhtM19lYmtobkZlcTdOZmZXZWRZT1d6aHhHNy11c1dPR0dOa3ZXZHBYR2l1S1pQeU9fR2xXRDY1bkpJd0Zncnc1WUhSZV91S042UnV5cFFzTEk?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-09T21:50:34Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "e22a5cc9b66d5ffd",
+   "key": "news:amadeus-it-outage-asia-flights-2026-12",
+   "category": "outage",
+   "target": "Amadeus IT; airlines and flights across Asia",
+   "headline": "Amadeus IT outage disrupts flights across Asia",
+   "started_at": "2026-12-09T13:40:52Z",
+   "reported_at": "2026-12-09T13:40:52Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The cause of the Amadeus IT outage is under investigation.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "Amadeus IT outage disrupts flights across Asia on December 9 https://www.thetraveler.org/",
+   "detail": "",
+   "sources": [
+    {
+     "name": "https://www.thetraveler.org/",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbV9IZmo5MmcwVVAwcUVjYzZGcVJ3QkNrQUowWXVSLXhLWkxsRl9OcDZLLUl1V2dndmhqbTgyNFdud1NQU1A1TXJRRWY0V2doaVplR2p5emQ1N2VKeWc3YmpSYlhDcTc2c0JEdG1MdVpIZzZDNVZXaVdWaXRDYTNtbW9hdDdsQzB5TEdSOFd2bkYxd2s?oc=5"
+    },
+    {
+     "name": "https://www.thetraveler.org/",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1BucU1XWkZQcmt4LUF1TTZ1Zmc2UmNkcGx3dHFtNEMwX3JIcVFhaFluRDAtVEs4cXJVWjN0bmRkeXM3YzAzd3FJTENJeXAzOWNwME01SGNMaUp1N09rWjQtanlsbVBOSGNfbml0ZTc1WjBSSWh2RGYxQ1d3V2RNQXFlMDFSVVowTzAxVGRoYW5oQQ?oc=5"
+    },
+    {
+     "name": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUkhSVTA1eHdKTEIxRE9BRGctOC01R1lvb1BNSTA2aElNWFI4NXl3NEU4ZXBYVjFTbno5SXFDd2ZyNF9tWThibkpMYkRNQnhIVzlNaTF4RGpYeFNRVTdzaG9jdHdxRFVVS3JRNEQybnM2ZjRUalVqRXFvT1ozTDNMTUZJNkE0VGJV?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-09T21:50:34Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
+  {
+   "id": "7edaf3b4093f15e1",
+   "key": "news:munich-re-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Munich Re Group",
+   "headline": "Cyberattacks hit several Munich Re Group companies worldwide",
+   "started_at": "2026-12-01T00:00:00Z",
+   "reported_at": "2026-12-09T10:54:02Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The company is still recovering from a cyberattack; the attack method has not been detailed in the article.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityWeek .",
+   "detail": "",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"
+    },
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVW1GRGVWamtEbEUzc1ZPdzhJMzV6RUNiRG5XRm8wNEFqdlIwc1JfSEdIODBabHNfN0MzaUQxTHY3Y1FHXzZja21ST3R0a1l3TzFBck9vTm9CYVBILWNRS3psdW5qbmJjb0s4d0tGcTBrZzNhLXlzRTNsUWZoV21ZMm5RQjNHWjhadUNPS3AxbXNaMzVnaWgtdWZRXzMyZzh0VC1YeA?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-09T21:50:34Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 3,
+    "coverage": 1
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "9703b864f6a60220",
+   "key": "news:japan-airports-it-outage-2026-12",
+   "category": "outage",
+   "target": "Japanese airports",
+   "headline": "Nationwide IT outage disrupts check-in at over 50 Japanese airports",
+   "started_at": "2026-12-09T10:10:49Z",
+   "reported_at": "2026-12-09T10:10:49Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A global IT outage disrupted flights in Japan and Hong Kong; cause under investigation.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "Nationwide IT outage disrupts check‑in at more than 50 Japanese airports https://www.thetraveler.org/",
+   "detail": "",
+   "sources": [
+    {
+     "name": "https://www.thetraveler.org/",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZFZ4cVVRV2J0NzhxYlA0M2txb05OOUtpb05VbkxDNEQtT3oyZTBGa3NUQWhrYXNsaFJZc0VvY0JqOThlYUQ1aFNOSVl5czI0QzM2S0Q2N1ZzVGdvWFVZemJqLUF0UGdPb2tFRmtZbXYtTWE2SjJ1allabGJRUzM1ajRCN0ZCVzNQQ09QQ0kzOWwzNWp0VGI0MnVKR3lkRG1WcEx3?oc=5"
+    },
+    {
+     "name": "Business Travel News Europe",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjB0SmJCYngxTXNPTk1xTWV5QzctWHplQ25YUVhJeGl6OXdyOUJtbXVWendmZWVVUUF0b3FlSFpweUNxeEVNRVlSbjNiR3NMUktNckhENkI0UUZjUUpYazJIOWNsU0lHcFFZU2VwMk83Q1JBQ2JwTC1iUFBkcUJvcVdXeXdxcTlMdmUzbk9RVzZ0dmlhdUY0SDRTMA?oc=5"
+    },
+    {
+     "name": "CairoScene",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmo1YkVVaEpqdEdma3FZeDR6TS1mMXl0X1pSbG5tdnpDc1VHcjNFYXpBRWo3UmQ2ekxDTV9va29YQVYwTTJPM1ZpWXkyVUxlcEEtdGdfMnRaYXJLYnV5M3BXYWFhUUdqcV9OUEQyQXZPWDEyT2JWbFg3Q2d3ei02NnFNay1LUVBWSElBNWIzOERVU2lGWUk5RW5sYw?oc=5"
+    },
+    {
+     "name": "https://www.thetraveler.org/",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRnZidm5hRlZkYjZxMWtaM1JyQmh3TnBTQ19mTUJObjJZSVI2TWxKaWlrYmdPZE9CMEFVYk9NbTd3QzRUMVE5Umx2bWVfRGQ2VlZNUUU4SDJQLVJaeWZuSmhxRkhMUEpQdHAtZm9XUGI5ZnlTSy1jcThMWmxqdGhISmFESFVycDdTQWU0WFNiQk5jWnhlc2c?oc=5"
+    },
+    {
+     "name": "https://www.thetraveler.org/",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYWw0VTViWXYyT2VjSm9KalhpbFZxZ2RpbUxzc3pRb0diRGFqZHpvckNoNTBxVU04NHIzNEpaVEpHWWJnb2FQVXgxdU5fNkVBeDQ0MmwyRXdtWng5aXpKVWZXVVh6WnZhSC1PTUJjZmFGM2NERUpIM3BRUDJWT2NmWkRCLVJScEVrWVpoNGhB?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-09T21:50:34Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 10,
+   "severity_note": ""
+  },
+  {
+   "id": "9d97cf8358c48ee0",
+   "key": "news:nab-nationwide-outage-2026-12",
+   "category": "outage",
+   "target": "NAB (National Australia Bank)",
+   "headline": "NAB experiences nationwide outage",
+   "started_at": "2026-12-09T08:09:09Z",
+   "reported_at": "2026-12-09T08:09:09Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The cause has not been stated; the cyberattack disrupted the bank's online services and is under investigation.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "NAB experiences nationwide outage Nine.com.au",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Nine.com.au",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZnFGV1kwV2JSTGxpT3VpUDFzX2d6azNhc1NMem50MFdCOXRIRS12TGNoSEJEN1plSUVZTW15dmVvOFVudmhGa0I3QnBXbmRtS3lYRzZEa3hsX25nV25CWUFHQktZQ3NGcWhSaVBkMWFVcS1COURZTXoxR3hFRWZOSndBRnA2UGJXaDhscmE0SkFLcmtyRlVDbnptUlFuTy1Fb2NpeEFpbEM?oc=5"
+    },
+    {
+     "name": "The Age",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeVliQUNjSDB4MTRiZ2dKVEhuY0MyLUNta0NlaWw3WHZmZy1YOXQxWGZYV2E2YVZBMG1mamVzSWgxM1VyQzZxS0I4dkgwTmRIckhqRDBYV2RkWUdqYXBNazdsOGs5TkFLdWE4MDdxQVhjbGtFbDk0OHhTbFF4Ri1CVmhRSUVGcFdpZGJ2SG1HWWlLWjQ?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUtYLUUxajZRWmZYSlRRcHUyd0tXbXpTUEQwSFJFc2FjRVFWZUdBd1NsNmNYYVhjQWxfQ2YyT3A4d3JKNUowd2lGUHhXNTM1ODZ1ZHF0UW9QQS1jUnpzZzZJUjliV0dWd3FXNXMyREtvNTJaWi1TckV3bWIzTkdzU0lSMmt4ajk5UUVZekdMVF9GZmtjeVQ4cFBtMUdxR3JYMm9uSVlyZU1sS2hhMEVxTWJLS0pOZUlKdXJ6YVlQRFpsRXZaaXplMXpRdw?oc=5"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUy1ROFVEWlBkcVE1SlQ0c3ZpUjF5czRxSUY5S3pKRlZYUGhKTGNxQXBSYlhlZ2ZxbGdKZy1vR09hM0tPam9CaGxtR3l0NEF6VWhCelVseXBOUjU4YVZ6RkhxdmMxanZvRG9hcVA3UmUyNU9MQlRyazc1RFdqM3AwUlhqMWlSMlhIay0wUEdxRDJaenA1Sy1TYXNZRVM1c2M2QXhaazJNOFZkNzQ?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-09T21:50:34Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
   {
    "id": "7574352cf77ae628",
    "key": "news:waianae-coast-health-center-cyberattack-2026-12",
    "category": "cyberattack",
    "target": "Waianae Coast Comprehensive Health Center (Hawaii)",
    "headline": "Cyberattack disrupts services at Waianae Coast Health Center, Hawaii",
-   "started_at": "2026-12-09T06:30:00Z",
+   "started_at": "2026-12-09T00:00:00Z",
    "reported_at": "2026-12-09T06:30:00Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "A cyberattack disrupted the health center's services; the cause is under investigation.",
+   "alleged_cause": "The health center reports a cyber incident that took down its phone and computer systems; the cause is under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Cyberattack disrupts services at Waianae Coast Comprehensive Health Center Hawaii News Now",
@@ -20,9 +320,13 @@
     {
      "name": "Hawaii News Now",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR2Z4LTBBYlRYV0phSzlGckNESGtGcU1Wczk3UGhvZ1ZoT255SmNUbjVfTk03ejFPQS1GMGt6LVlILXV5N3NoTndYZVBJblQwd0l1MGVFSjAyR2RrdmdJWlVEU2FObGdSaG0ydUFDYkpMN2dKVndBUWQzQWFDT2RlektZNlBCbVI3cFNLc044T1lJR0ROcWY4VXZiRlpDY2tkbkltNXZidG51OVVNazZobk84VQ?oc=5"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/09/cyber-incident-blocks-new-prescriptions-at-waianae-coast-comprehensive-health-center-in-hawaii/"
     }
    ],
-   "updated_at": "2026-12-09T06:50:15Z",
+   "updated_at": "2026-12-09T21:50:34Z",
    "scores": {
     "reach": 0,
     "criticality": 3,
@@ -39,13 +343,13 @@
    "category": "outage",
    "target": "Apple and Cloudflare",
    "headline": "Apple and Cloudflare outage hits Apple Pay, Music and App Store",
-   "started_at": "2026-12-09T05:03:45Z",
+   "started_at": "2026-12-09T02:23:00Z",
    "reported_at": "2026-12-09T05:03:45Z",
    "resolved_at": null,
    "ongoing": false,
    "alleged_cause": "Apple says it is investigating the cause of the global service outage; no cause has been confirmed.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Apple, Cloudflare face widespread outage; Apple Pay, Music, App Store among services affected ET Now",
    "detail": "",
    "sources": [
@@ -56,17 +360,29 @@
     {
      "name": "The Hans India",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWE5QR1hsVW80RmxzNEhvSFMxZkZFbU8xMjdjUnlWeVNaVDNJNVdVY0dERnlXWktMR1k5TTdOMTYwcWxJak0wSHNhNHFiaWpSajY5YWlybzZkdlZUdDNDeVZLRG1kQUVjcG9iTmh3Z05JNk4yeElyQUVqMHFQcHliOS1xS1Z1S0FFNGNZUDZpMTR3OVRpMWYyZVJ4X3lGZF93MXJLdUln0gGrAUFVX3lxTE9kVF9Hem92RkM0cHBoaGNDbXF2czctVVByeEdIdmNaZ00wU1FMYmM5T2cxbXFDMWg1NXJJdTZaV0NERjF3LXJ3NjJ2RnJCU3JiTDNVTVRBTGhVRkdseHUxbm15RG1JQV9UczVsMzBvYjUwV0FBOEw4eldadlZwajJ2MEtDeXBKcGVkS3JzaHA1cEwtb0k0c3EtbjNvVHpucmZfMUszSENyY29Icw?oc=5"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMkFqRDNMcmF4NFVZa1Z5bTRwTThqRUZxWnpfVEFWNlpiTjRyY0dNNFdDNW5GZW9rMi12TFhBcmVtZ0NOLUZ5eWs3ZVdlNXd4RnJxWVRIVGNRTV9Ga1BLYmVXR2lPUjBqRi0zdlFXcFdyMGNOUkVTWFhTdGtaWE16aTBsRDlWcEdtMmFFTVFMVk9KV084RHRXNXdyR2tXVTJjWTVwZWxJRQ?oc=5"
+    },
+    {
+     "name": "The Uttam Hindu",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1BMT3BzeEpXSnJFRTdlbmk4YzIxQ0IwMVQzUkFNYXkwRVpDeG1YdW9QVFB6bE1VdmFkaG90M2pyMTBMZ09RbS1mTkZIQnpSN0VPVVNOSE9KZWZFLVN3b1FUSklvYjN3MERMNGRsT3NsOXJjVnY5NWhNQW84YmtpUS10dlg2TTBs0gGOAUFVX3lxTE1zOF9ZUG4tQTFqdGdzMEdnSVZBU0ctcDZpeWJHbWVQR0ExMGRvS2drNDBZeWJlakJJaTMzNlJPTFdnb3JmVktEYlp4YlFmN2dEUGJiS3RDYkdERHFvaTdtVGxzYmU4R0pWTmhBY3ZXODN0Q0Rnd25uWTVrSGNsRTlDSnlQX3VGLUxKcVR0ckE?oc=5"
+    },
+    {
+     "name": "The 420.in",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWUFBbDJoQ2E1T0toZ1JwRjlCa2xoR1IyVW1oZFpTM1hRYUZoUFY3Tzd6WHhTbVdacE5HX1NLUnRuN3UtZTgtRnhRWlR4SmpuRy03bGZtWGxrOEo0am5zU1FYdTBYd0FJS2g5TWVuWXFTMnBPNS1HbFZZS1R1aXVOYXU4UklhNmE3eUtxbW5uUG9pcHZI?oc=5"
     }
    ],
-   "updated_at": "2026-12-09T06:50:15Z",
+   "updated_at": "2026-12-09T21:50:34Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -299,7 +615,7 @@
    "reported_at": "2026-12-08T12:50:20Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The company says it is investigating a security incident and has suspended VM access as a precaution; cause under investigation.",
+   "alleged_cause": "The company says a cyberattack disrupted its management platform and virtual machines, and it urges customers to rotate credentials.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. Its Australian parent company, Megaport, halted trading in its",
@@ -308,17 +624,21 @@
     {
      "name": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
     }
    ],
-   "updated_at": "2026-12-08T22:07:19Z",
+   "updated_at": "2026-12-09T21:50:34Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
     "impact": 2,
-    "duration": 1,
+    "duration": 2,
     "coverage": 1
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -327,7 +647,7 @@
    "category": "cyberattack",
    "target": "Woolworths, Australia",
    "headline": "Woolworths shuts online shopping after second cyberattack",
-   "started_at": "2026-12-08T12:02:29Z",
+   "started_at": "2026-12-08T00:00:00Z",
    "reported_at": "2026-12-08T12:02:29Z",
    "resolved_at": null,
    "ongoing": false,
@@ -384,17 +704,33 @@
     {
      "name": "Forbes Australia",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbGlZM2lfY285XzFrWUc5aHh3WDM2dlk2WkI3alNSaXMycWs2cmNfejdMTDN3aFJpbUlEcXZXdGtTUGprQmpMeXl2LXJPRTRFaVR0a2k2b3RQLXNLSXBMc3BuQUthZWh0cmwtZndBYlB5ZUhXSmo3aVFRZ1RpOTNFeEU0ak9qSXVhWWNwS05jSWdCanBOMFJlQlVR?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMkc2eEZtN0JnSm5oUTBwWkpDZmwxRS1oT0czRUROdERZd1BTblhLcWdOT0gxbDhodjE4MHRkdjVuZDNFeUh3U3VqSkdUNTJ0T2FnVFpPa3N3Wm8?oc=5"
+    },
+    {
+     "name": "Business Insurance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT0lOX1BkZDBzcS1aaUppU0V4M09SX3V6QTZtaXdRNmZ6Umk1WXg1UndzVTY5dWlSUWpIMGpQQUJvbnA2emM0cUc2d0RZQUNMU2pxY2RJM3ZicDNyd1N1QVRMYlNYRmZaTXFXaGpwV0hWcEZ5ODBvMHpaeHJtS2tpZnhqUElmdS1icjRSMkoxS2otUQ?oc=5"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOejFUaXNsTXRIaFJCRm4zMEhkSmJUOXJnT3NvT09FWkFCbFp6TUc1MGpLV3hINTZ3cWxNeXZMZHdPMldRNU82NldBSFhjbXFUUjlUNFNvQlVLd3Y3dzZVVU9tSDJBa1kzVVViekt3eEJpMUd0OGdFeUN4Z3Bob0JMdGdITHpzVVNMMlE?oc=5"
+    },
+    {
+     "name": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjZ4LU0tZWduNGV3a1lQLTVkdC1kQktIbkN1YmFKX05sSFZHYV8xR2VWa0lnZHhDNmhsZVdsY2ROODFpSWVjRWFHOUd0TWtLdlFuSFRuM0doYXp6eXRHak5rZ19wRm1YYXRUcERjM09zNTBwVDFGRGY5WHBjblpkN0huekY3UVlhNmhGT0tLRHItdnlZ?oc=5"
     }
    ],
-   "updated_at": "2026-12-09T06:50:15Z",
+   "updated_at": "2026-12-09T21:50:34Z",
    "scores": {
-    "reach": 1,
+    "reach": 2,
     "criticality": 1,
     "impact": 2,
     "duration": 2,
     "coverage": 3
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -449,7 +785,7 @@
    "ongoing": false,
    "alleged_cause": "Fortra describes an AI-driven cybersecurity event that led it to take the Cobalt Strike download server offline.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
    "detail": "",
    "sources": [
@@ -476,17 +812,25 @@
     {
      "name": "The Register Security",
      "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/"
+    },
+    {
+     "name": "Dark Reading",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdFU2ZkNWbnhDWmNyQUZteWRZT3BSdjRRNzNEOFdTZXZHMmVKbnloQnpiYU1vemNpTW9hNXJUZTFrdjdhN0ZtbVdsUlJjWTNjRVJQcy16RXo2MW0wV0FoS2g2b054dTVjZDFfc1M5eHZfODliV3ZpWmdEUDAtS2tuSlFESW96VVZMeVVoMm1DdU1mdjZzdTNKVmkwcDBLSXR5ZGlicHE4UlJ6LUE?oc=5"
     }
    ],
-   "updated_at": "2026-12-08T22:07:19Z",
+   "updated_at": "2026-12-09T21:50:34Z",
    "scores": {
-    "reach": 1,
+    "reach": 2,
     "criticality": 1,
-    "impact": 1,
+    "impact": 2,
     "duration": 3,
     "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -540,9 +884,17 @@
     {
      "name": "ABC News & Headlines – Australian Broadcasting Corporation",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ0U1c3cyeTM0VU5DTDJYTGw4S0ZxS2FXaHVPa2NyTWl0RkpUSV9za3ppZWRSZXZfNjdNQzBGMjg0d0drOWRPMm44bXFXZ21fU2dnTnZENHg1RGNzQjhYTnBqQW9SUW9OYnpfOE9YRGp1djFQVUczTHg0VlNDbWowanRXNXZDclFsTnZ2cjhDNGZhOGhNeWliYllRV19rNnZXbm1nbmhTbDFwQVhkbmN0MA?oc=5"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbVFGaW91SndKM1NtdkFNNnkwNE12ejFXQ29TSUJqQ3FhUmhjVHFFUnl4UUx6dmNkTlZlbmVVb1o4eE1WX0JyMXl5Nll3MTN2d2NqdTljdFBXU2ZJTEpyYWFyMGREU1g0NmlKZnJBX2ZDTFVDTV82bGVUUEhjOTFKZW0taW1Ma2xsbEdr0gGQAUFVX3lxTE1SczlJMGszaUV6dGJ2UXlJcWFIMmQ5TjBod2NtTGpqX0JVZ3ZzZ0tFSFRqTkEwQU4xN3NTRGRkR3BPX0lWNExtR05fWUZnTEZPbFBYX1QwVzBFTUp1Y3JndU1paDFFTjVpbG9ILXRIMTMySmtZeFVvMmtNR0hYeDRZQUdrbkZMSjR6aFhPcU14aA?oc=5"
     }
    ],
-   "updated_at": "2026-12-09T06:50:15Z",
+   "updated_at": "2026-12-09T21:50:34Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -892,9 +1244,21 @@
     {
      "name": "Fortune",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN1FUZFhSRDdhaWZYZFR0YUNzWE5pNUVTdUswY0JSX2tsc0pGbEN6WE51YWpMTzdNOGJPSVhtSVhxd2dTcThqZll1U2VVaU41S2c2Q0dGc1hQT1hsUmhZNDg2SmVsQ1k2NHFubzVEemFWQ1hyb0RucG5rMmZOOHhNTXdpOXRrTUQyWm53T0FnTU0?oc=5"
+    },
+    {
+     "name": "Help Net Security",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2JrRVg1U3l5RGV5Y2hOdU5oNHlPbk01SllZS0Q1RlZfaWp5YzNHdFpLS05hZU9fc2djc253TExsaHROYnRSTUxxRHJObThfQVVaYVBDNjRjVmZ1aXl4X0lDa21zczRWU2d0VW9KWGFGWWhLU1BnUGFtWGFtMW1BYm5n?oc=5"
+    },
+    {
+     "name": "The National CIO Review",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQU55YlhYUlh5MDhqMS1HTnM1akVlNENkTmg2ZDlhcHJzeElZSFlUamZnWlJYU0dNNUhuU0tqT0tzb2JValVoWks5Z25ISGFHOUhoNFRtZ1NvdkVTWjFOWW1idUNvNVp2dk1lWThfZDYtM3BKYzk1dE04RlM3dFR2OXpNZ0xZLUEzMkFXOU83emNxM1J2b2ZRRGx0NHctWEFrSzFVbUVLQ1RuYnQ1b3hCOWFKMUdxc1lpSUVQRldtVHA0anZHNWVtaEdjbw?oc=5"
+    },
+    {
+     "name": "New Food",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeFc5TXJfRDU1UF85bWZqMUF4ZDhUX0IwdXludHhxRWNZbGQ1Q0NkWG1tZW52bHV0NkZvbXhfTTh1elREb3BoaFNqZjViRkRYU0NvV0FsWVRzWlQ0Y0FtNTNHdDVSQkhwN0lRRGFOY2NIZmtUNUF0Z1V2YzRRN1R1Z2dDdnprTVlQRWtTaUpDSEoydE1IZUJ2XzBxN28wWlVETmFaWWtteVBvM3dsdnMwRFNKYUl0VTJfSnZJVXZ3?oc=5"
     }
    ],
-   "updated_at": "2026-12-08T22:07:19Z",
+   "updated_at": "2026-12-09T21:50:34Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -1244,9 +1608,21 @@
     {
      "name": "Malwarebytes",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOblRHNzgzRV9GOTJJbEhNdWljaV9UZlNtSnM0S3BwaGFOcHhpa2QzcV9rZG12VTJPNHVWajJibjF4MjAtMUNMUThoWWIwcmhxYTZZbTRVdXIwY1hUZDJGLWVQUTd2ejROaGh0ak5ndG5WZ3liZUhFMjNSbTQ1cjlEUFJ4NWJHX1IwQ1JGdF9ydXQ5ZVg5d3dtX0tGc3p4bFllVXRmNWd3YnpBQTNTdGxKVDZNdVZxQ0xPenc?oc=5"
+    },
+    {
+     "name": "The Insurer",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaXNiS0lZYi1LbGx5YlBLZG5ZNktVMldLNldZYmM0LS1xdXJMaWowdENPYUJHMnZuYUFKeXg0MERQajVJRmpQaFhKWGx0Nm1iR3VXRjdfYm1kZGwzdUdVZ3ZkeU9iRzE1Y0dtdVBIQ21MY0h6MGN1SDNyclR3bHdHMGUyYWctMlYwYlFWRHVVZDZsUzNkV1k1bVZQaWh1XzBCRjVWMWNmd2YzeWZKZjQ0Q3JNZkRmenJndGpkR21XRVl6aHUz?oc=5"
+    },
+    {
+     "name": "Bloomberg Law News",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTDgxa0IwWTlScDFNYTZYSjRKM1o2WWpabE13cmJFZlBCdDItQVZWanhYZEZaTlhBbUxQSmxsdzRQd1E2OHhyb0NGZXpobjRfYldMMkFtTnpMMkFXd2NWTjljZkMwa1R4ZHVaT0VFWFJTVjFicFVNZzBSSkdtQzdHVm5NMUtwN1Fzbk00Z1k3ZHdzbHJtNW1NRWM2a20xYUt0UjhVbS1CN21QZU5odEtLTUln?oc=5"
+    },
+    {
+     "name": "Gadget Review",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd1RIUXdPdW4tQUU0VXFaLWtDdFB2a0d5M01OVDBxcTE2N0ZzdjFNeS1iZldCVlhLSzRtRktiV2QxZW1lVjN3eE05ekZESWJLMmRfM3BJdzRFNTFYQlZZcko5Y01lWmlmbnd1dEJIQWd5Ri02dFhXTDVTdDJkeWMzT1VxblBhVnJxQjBUU3dpX2o0eFBUQWtUQUhsYzE4RGVMTEdmdk1DaXVENjliUjlqZjBvV01QNHVsT2hlTXRB?oc=5"
     }
    ],
-   "updated_at": "2026-12-08T10:49:31Z",
+   "updated_at": "2026-12-09T21:50:34Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -1836,9 +2212,13 @@
     {
      "name": "조선일보",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3VDVjNTNGV2em5jclZXaHJtZkMwQUpNLVVhR1RqcXViaVl1WHMyaHNHTVpHYzJ6TFpqVlpiLVJ0ZEt0ejBkSE95YVl2UmREWTZ3TlRtTGE3bS02NE14eHhTSVZKeW9TU2dDYTkzUTdISmdvVkNvZk84QmtQMUV5NUd0ekJfR3hD?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVFBTE1rRjFjV2pTVVNyNzA4LXR1SDlCTnE0QnFxLXZ6c1VvMUZ5OVMyNE42NENEa3JWR2Jxa2p4VTV6bDdJU1pEaHoyX2tzbDhhaG5CaW01ck92QjJ6eUozOHN4QzVCd3U0QnhpbnlHcE5pNjRuZk41TUl3c0dST2ppRHEtY29UcnR3eE04U2dsSWRNLUlsSkYxT0h3NjFTendFVjJjWHlYbmlPN2E3a2xXczhRVVRiTlk4eVcxVXpSRXFWdEw3aHJRR1I?oc=5"
     }
    ],
-   "updated_at": "2026-12-09T06:50:15Z",
+   "updated_at": "2026-12-09T21:50:34Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -2808,9 +3188,17 @@
     {
      "name": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTNhN3lna0FjTnVuYUxGTnEwVmFrNVF6TzV4Y3l6RERlaDZRMW01R3Z4dnZ3Y3dqTDNBZ1M0YTFCa1QwbFBJLWtfdURJWmlRMFFpWXFHTGpwcjg5bFhUdEtYOGRJdi15b0ozWnlIVlZWa215Rm5DeEkzNFpLZWpOMHNmLUJqLW5xTlIxVHNxOVlQRXVzLU9OQWhIa2ZnUVNqcjFXT0RwcEl6b1BTM25aSFFR?oc=5"
+    },
+    {
+     "name": "Atlanta News First",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeTNrV0JrUmMwUU5RWHI1dG9CalVvSmJKblFLYVBjMGk1TlFyZWFsRnRkaUtyWVhrblZ2S0FIblVTanU1THNIdEZkWDdUdFVEamFucVp5Z0h0MnZ2cXF0NjJPV1dZc2lVQldGdXJ3UF9Hejd5MUFPSU4zQ2NRcDA2OGFqQXVDa0dONjNOWlZCcjJGUU1CSDA2Sm9zZUpmZHhRQk5UZHBUd3V1SUx6VDE2aU14UFVVVUNvRUxCR2dPY0xOZ25KdkxSZWlaZWZKaUhs?oc=5"
+    },
+    {
+     "name": "Savannah Morning News",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWDlYelpTY2RwY0htem83dEJ5V3RYUFg2allsajItb1pLQkxTMThUSkxEVGRKWVNYMnhBNjI0LWtjeTZzQnR6TGM0MkJ4Q1hKbm40bi1MSDlTNmZaUUZjVXo3MTlRb0FNc29aRWlZQnZvYUp6alk2amtneXZfTHlDLThPZjBBUUlaRGR3ZjJWS2IxTkU0eDN5NGVPNERBbXlsRnAwZWY3TFlBOHhEek56Tjd3X0ZGTnBsTS1waQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-09T06:50:15Z",
+   "updated_at": "2026-12-09T21:50:34Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -3892,9 +4280,13 @@
     {
      "name": "KTAR News 92.3 FM",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYTFzMWNuNFEtN1VoRmNMX0pFZjdpYy1iOWM2dm5NVTFya29XNVBvU291Z0NGZkRNTVo1ck1vWlBUMEZsNlBCQkg5YlZiR3dCRGc1TFJuRjNKUWRjX3lfV0prek84aEFLRU5sRHVBV1VMQTBXRGhBdFBHaE96UE1sbzFhN0pUYjZGWV9aZkthS2VOcEE5RmpmdjFJT1FIdjJDNEtvMnhnX1VKdWpkVEVUX3dONWI?oc=5"
+    },
+    {
+     "name": "Progressive Grocer",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJYmZCYUU5YUVaVTFpUWZ3eGh4Ti02dkFhcjJZTy13X3JfUzUySVJYaUh4bHR2MW5BamFaWTdsbzRUbGdKVVdFV1lKWEtFNVgtMC1Ea2xjbHQ4UTI3akw3TU9yMDVyTmpSYXUwdWZfR3VHU2VBWWpldE5n?oc=5"
     }
    ],
-   "updated_at": "2026-12-09T06:50:15Z",
+   "updated_at": "2026-12-09T21:50:34Z",
    "scores": {
     "reach": 3,
     "criticality": 1,
@@ -25089,7 +25481,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-09T06:50:15Z",
+   "updated_at": "2026-12-09T21:50:34Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -25122,7 +25514,7 @@
      "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
     }
    ],
-   "updated_at": "2026-12-09T06:50:15Z",
+   "updated_at": "2026-12-09T21:50:34Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
