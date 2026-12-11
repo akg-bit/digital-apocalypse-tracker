@@ -1,6 +1,146 @@
 {
- "generated_at": "2026-12-11T03:19:27Z",
+ "generated_at": "2026-12-11T19:53:18Z",
  "events": [
+  {
+   "id": "92c01b7bc5e75a27",
+   "key": "news:logitech-harmony-cloud-outage-2026-12",
+   "category": "outage",
+   "target": "Logitech Harmony remote control users",
+   "headline": "Logitech Harmony cloud outage leaves remotes unusable for days",
+   "started_at": "2026-12-09T00:00:00Z",
+   "reported_at": "2026-12-11T19:28:28Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Logitech Harmony cloud service outage; the cause is not stated and is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+   "detail": "",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/"
+    }
+   ],
+   "updated_at": "2026-12-11T19:53:18Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 0,
+    "impact": 2,
+    "duration": 3,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "47f061ffca7c171f",
+   "key": "news:south-shore-hospital-weymouth-it-outage-2026-12",
+   "category": "outage",
+   "target": "South Shore Hospital, Weymouth",
+   "headline": "South Shore Hospital in Weymouth resumes operations after IT outage",
+   "started_at": "2026-12-11T11:45:00Z",
+   "reported_at": "2026-12-11T11:45:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The IT outage cause is under investigation; the hospital says normal operations have resumed after a Code Black.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "South Shore Hospital in Weymouth Resumes Normal Operations After IT Code Black Wisevoter",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYWozWlZEQnBTOS1pazhic183NUMxWGo5bFp4MmdwRzV3a0liRWFiUnphTWswY3BGWkNWSlp4OUxLdFdjekN1SDRSU1ZFTzM3YVktYmk5aWM2WkJBRmR2U2lvN0xIb3hVMFgxNzFYQVVpMDlyeWdkSnk2bnJZSTF3LVRmdGFFcU1uSlhKUDJraTUzV3U1ekMwR294VUtmUFRYbG1heUEyaFdPV3M?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-11T19:53:18Z",
+   "scores": {
+    "reach": 0,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "0157072669513b82",
+   "key": "news:github-may-2026-supply-chain-breach",
+   "category": "data_breach",
+   "target": "GitHub enterprise customers",
+   "headline": "GitHub says hackers breached about 4,300 internal repositories in May",
+   "started_at": "2026-12-11T10:58:58Z",
+   "reported_at": "2026-12-11T10:58:58Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "GitHub says attackers in a May 2026 supply chain attack copied about 4,300 internal repositories containing customer-supplied information.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
+   "detail": "",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
+    }
+   ],
+   "updated_at": "2026-12-11T19:53:18Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "6f64ad3c32252d79",
+   "key": "news:fbi-jobs-portal-hack-2026-12",
+   "category": "data_breach",
+   "target": "FBI jobs portal (US federal government)",
+   "headline": "FBI jobs portal hack exposes data of at least 100,000 people",
+   "started_at": "2026-12-11T08:15:39Z",
+   "reported_at": "2026-12-11T08:15:39Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Hackers breached the FBI recruitment portal FBIJobs.gov, according to the group, which says it stole 2-3 TB of data.",
+   "attributed_to": "ShinyHunters",
+   "severity": 4,
+   "summary": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek .",
+   "detail": "",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/"
+    },
+    {
+     "name": "The Register Security",
+     "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143"
+    }
+   ],
+   "updated_at": "2026-12-11T19:53:18Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 3,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
   {
    "id": "71f85dd76b97e3c9",
    "key": "news:australian-attorney-general-department-cyberattack-2026-12",
@@ -79,7 +219,7 @@
    "reported_at": "2026-12-10T22:18:19Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Reports say a nationwide network outage hit MTN Ghana, and the cause is under investigation.",
+   "alleged_cause": "MTN Ghana's network outage lasted about five hours; regulators ordered compensation for affected customers.",
    "attributed_to": null,
    "severity": 4,
    "summary": "Parliament summons MTN Ghana, NCA over nationwide network outage MyNewsGh",
@@ -88,17 +228,61 @@
     {
      "name": "MyNewsGh",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSGZiZXU1N3hORUJBbmV3d091V3lKUUlnU1A4Ul9yNF9wMnpVVTNEMktCblRFU2pUd2hTSWNib0N5S3hzR1FVR0hvR19IM3Y3dUE5bmowZEkwUzQwS3Bzc3A5V2NLcG9DRElkUE1lazdIN2liSGZHamd0SUZYcEZLcTJtdTdRUDByVzNBZlAyY3FadU0?oc=5"
+    },
+    {
+     "name": "Ghana Business News",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRnk0dU5FeTVnbE1YWl9KTG9Qazl2a1pXWUFXUUotUm9GTlRqQktadEJWZGprT2wzVC15eHVDbTFyOWxsaTQ5azdaQk5VSzVZcXhhc2RjcVFSVmhYMEtyNEZVTHFpTno0aXM2ODVNV0JUSWVtWFpYUHNGT0VoZG5STW1obXdhdXNOT0JyOFIwV1BEWUdEY3JFUFVRdV9UQ2NwYVlXN0ZJOEdNNG9C?oc=5"
+    },
+    {
+     "name": "GhanaWeb",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZkNZSmtEZjg2YTFzMmY4UE9VbFJTZUlMdWhvNmZCYXZjdW5LRjJ0RXpPWVlkdHpTcEMySFU5VlBuSVlsZ0U0Q1NOVkRuVnRRU3FzdF8zeHFOeTJYbmJObXlQTlNOZWZKNTJHeEdfNk1aVXo1TWVJaXhnSllRajdKTU94SmlfdktnZHJnczlPYTJJZ2xFMGlIOUtOUndpazBwV0JRcW4xSkJjdERHMGJTZXhwcU5RQ1k3RHc?oc=5"
+    },
+    {
+     "name": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHR0NmhpY2lweVdUQy1rMUVvVWM0Q3BWZkNxY19QSzRNbGpMTXp6M001Um1LckpJZGtvYTZYVERSODdua194aW9pU2JtbG1mYUlleTZ6MmxKb3laQlhXRWZYYzZSdXpPRnJhZ09NdGtLLU50VmR0S01xLVY5UWpxak9oLVhoa2h2OTROVEtYdlRtSlR1SkdvVXhUVdIBmgFBVV95cUxQZGh3aG04LUN2MGs3Si1NVEpBbm9jZ2trQmZWc0JGQW9FbFFSZjBUNUlReVU2SzR6SWxDemtvTktyc2p6RlFmQkZXRTZ3TDg2VWxKQ19IVHdnMmdwZUV5OFhadWxiU2thV0dzZHZNSVpvT1Y1UGV2OFF0QWV2M3ItVUFJVHpYclU2Y3JVUXE5c01Vamk0UkZfanN3?oc=5"
+    },
+    {
+     "name": "GBC Ghana Online",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUw1UEIyV2h1RUhMbno3SGIwaWgta1o4TVd0MmxYYzRuRWVzbVliUW1ZZkJnZGN0c0R1QTVOTjZDVmFGbmtGZGJyQ1Y1LWxQTjRDcndFRGZYc2pEdUQ1dWxZeGpiSW13M3VfcUVlTnRuN01hWXdIYmJwNWRubmJzRGo5dDNUeFV3OENxU1pVOWNPV1hWbzVobk1CTzRmQlhzYjVDbUpyMm9HRlRVWDJYOEwwVGgydw?oc=5"
+    },
+    {
+     "name": "Adomonline.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3NXV1NfaFZjYWstU19IOHl2SWdUTE9lLThpTmNoX2pMWks4ZjNnYXZxVzNtLWtkTVZ1SHoxdmIyM2IzY0RFZFQtalphSlcxdGprZy11QTVlSXdkTXotZnRJYk1jLWFLTDlIN2hFbFNrdTMyRy1SRF8yZlUxaTNoSU5rMWl5TTZnNm93cWNNZkk4ZkNOS05VU2R1XzRVWGhTWlg4ZHlMQVZoejZP?oc=5"
+    },
+    {
+     "name": "Adomonline.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNG0zMTlvOVF0UU9MUXItQk1tV2IxRDFPdzRxM1JETU1RUkdrRTdYS2toZlBMRVczZThvcTBfNWxDblFlTGxXcU56QzNQTWxhMEFEUWlFSGJmV2RCLXUzT0xySm53WGZiaUFva2JRbzBVcTlrN0IwXzI0bk40SXdWVFJ6c2NTTlpBbkp5QnhLZ1dMVW9sbXh2emJPcm5ZRFBQdDYxVlBmTjM?oc=5"
+    },
+    {
+     "name": "CitiNewsroom.com",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeHc5VXR0MThTa1N5MGUydXZ4anJQUGZFY0dRSnpkeTdfS0tLenhfNDh6Vm81S1dubEpjQi1KVm1Na3ZCcHhDYWVOV2tIM1VBVnltelJNN0Z0dTNLdE12QWdaX2ttR1dLdG5MMEgtUU9zMk9jSEpBNTUyeGRBOGFuY1BtbXk0OThId1hVc0p2bVdfYzlF?oc=5"
+    },
+    {
+     "name": "3News",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOC15Zk5GMmk0bkRvWkVseTAzYW5QOVJoZnVrdFRaR29IOGFfc0NUSURaVTBPWVpRWm52LUM3TU9qYXFWQ21GcE9JRUdfV29JR3hjUFk4ZGRZR2VYTkpfNmxzOW1RVC1NSGdPODRNVlphV1ZRY004dXoyNDRHWjhkdlUwQlFyenNVOFE?oc=5"
+    },
+    {
+     "name": "Graphic Online",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVFJCQmNTdUdqR3g5UG02ZE1UaTlDOFNOWHJvZUM3QXRVa2Npc2REZlRuOTltTXFEdTZMc1pXTDFFa0NRazZNc0ZNM2w1UjV6TVUzQWd3Q1QyTThvSG5qQU14RDZKcEFlMHNYODNsRlE1a2IxQzF1SkJaOHNzVXphMXNHRXhTU29ObWwyZ1FZS25JNE9NNVFianZsWTRRZVEwQXZPTGxEeTBhUE1kSnJ0ekx2UDl3bFlMbUE?oc=5"
+    },
+    {
+     "name": "GBC Ghana Online",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSUowNVlZUU82T2FXaEVFV1B2aXZlbFFfSTZUMm5XX0xtNk40TGY0MHJMcjNsTXVvZ3NIdEtDTURUTG9xMUVqRjRta2EtZm8wdjlnT0kyek9fWlk2U1MzVjJWUWplOGI4emRXTXhWUlFIYjN1bUMtRkVKS1BHdnZQV21rR1JDMjhqUEE?oc=5"
+    },
+    {
+     "name": "GhanaWeb",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeXRTWHZReW5QZVdPSURnV2dfNkdHSGxtaW92SHoyTlE4VHR3QTN5aFlkVElTTjRUYVEtbmpMeWdBZW1YT1dVSml3cTYyRXYwaGgzUWlqT2ZoU2tQSFhTZkZ1Ulp6SnhPaXFOdVBDOXhHenFlZHRFV09DMWdIOUxpMTZYM1BiYWhDSGRmb2FfdlBkaTlfNkdrNmpmMTlub1prLUlfYlUteW1SOHFtQWJzZzRTbTJRQVdmaU1IM2hrWnAwSkU?oc=5"
     }
    ],
-   "updated_at": "2026-12-11T03:19:27Z",
+   "updated_at": "2026-12-11T19:53:18Z",
    "scores": {
     "reach": 3,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -264,9 +448,13 @@
     {
      "name": "Gizmodo",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUkFYemRBeGQ1emZDczFNSm05bXhfTi0waThiSi1XYjZzMExoZ2N0QnhwckVvWG1CZWViYW9BRVhvTDg1alpBc0JuNW00WlRFZERXQWg1ZnVveXlYbnVLYlBrQUJ5X1N0cTdEck1LR3B1OUlCYy0yazRPcnFBdkpkT0JqQ2tIS2p0bWFfU3RLWQ?oc=5"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/"
     }
    ],
-   "updated_at": "2026-12-11T03:19:27Z",
+   "updated_at": "2026-12-11T19:53:18Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -496,9 +684,13 @@
     {
      "name": "WSAW",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUTItemZaa3BGQ19rRS1VNlBzWXRRRW9EVFFmLTZ3ZVAyN0x2eXVMRFZzbWNhQ3VOTWljUVc3VDY2Z3E2NHZIZzlFMjZyUlBYUVFKa3E0VVp2X1lvNEEwckZBazFsV0QxVGh2b2cyU3dTTHI4Ym44U21NZXJLODdoMWJTbjN5QjZrd1JiTEpJcGFMdm1FVmRya2Q3VE1GZDhxd0c3cA?oc=5"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
     }
    ],
-   "updated_at": "2026-12-11T03:19:27Z",
+   "updated_at": "2026-12-11T19:53:18Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -544,9 +736,13 @@
     {
      "name": "AZ Family",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWjhFd3BtM1lqa3pVWnV6eGJPbUNMRUdkdl95djY4Y3IxZ1Joa1lkeVBHZl9Gall4UHpLdjRfZkdkZ19jcm9IMjQ5Q1RCMXN6WDFoV3U5c0hPSTU5Y18xN1NXQU41UEEtNUZpVjFUWWdSQkJrQlctdGRQMFFlQzc5Qk1WRjRnWWttUU5tSGlrbTJEendfUzRoT3pTcm5ZUmJUMWQxLXRLSEY?oc=5"
+    },
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV3R1ZU91QmFEaDFicUNlWkRzWWd0M3JqTVVtTS0ydHR6bUhKb2tabTU3Z2lRWGV0VDdwX0pCWWRRUnJCYjZjQ2ZfbmxhYWVEbmdHUWpkWTU5eTk5NWZBRkRvV21GUjZ3d3pINXBIRTdDYTJOM21qNVM4ZVVkOV9fRnFVeHB4T0hRR3ItY0xQcmJoc2dlcFNrZEQzaXBPX1hJT3Z3VlRtTGszVENoVXRnN2VxOThhdk02cmhhOA?oc=5"
     }
    ],
-   "updated_at": "2026-12-11T03:19:27Z",
+   "updated_at": "2026-12-11T19:53:18Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -596,9 +792,13 @@
     {
      "name": "SecurityWeek",
      "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
     }
    ],
-   "updated_at": "2026-12-11T03:19:27Z",
+   "updated_at": "2026-12-11T19:53:18Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -951,7 +1151,7 @@
    "reported_at": "2026-12-09T08:09:09Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Reports link the NAB disruption to a cyberattack; the cause is under investigation.",
+   "alleged_cause": "Under investigation; the article reports a nationwide outage at the bank.",
    "attributed_to": null,
    "severity": 4,
    "summary": "NAB experiences nationwide outage Nine.com.au",
@@ -976,9 +1176,13 @@
     {
      "name": "Australian Cyber Security Magazine",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTllaV0F1RzZvaUpqeG9ma3k4aE1OZHVTaXBnXzAza0RLM1NRNFI0UzFwN3drM3kzQTRNLXRmMWFXNmNQRnMtR01pS05SOWpLUElzYTRwZmdZUWRCVTAycXQ4MjAyb29WMi1falRpcWRSR2J0TF9VazhjbjhOa2xMSzBfa0pKX18yME5ISGFweEFFT3hXUHRYWVpNb0VDU2UtSjZNWTJpWFo3MmtWRWVPMkdIZ0VuNlJqUVAtNg?oc=5"
+    },
+    {
+     "name": "Nine.com.au",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1ZXQXJEdU4yVHZHbmQ1MHFiZDFJSktCcDAzZkpFbE83NFQwaFcxNkN2TTZ6ejdfaW8zb3JFRWN3LVdUcHdmREZjQkJyUUVBRkhWSnlGOTN3ejc3eGp1X2FOZkhCREhFOGJYMVpnTmMzUWNyNFBLQkpoU1JPOGpQUWowckZ1aHIyY3RzTkpnU2pGUUtZcENCeDd5UGxORDdsQ0lVQ1ljTEY?oc=5"
     }
    ],
-   "updated_at": "2026-12-10T10:02:24Z",
+   "updated_at": "2026-12-11T19:53:18Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -1155,7 +1359,7 @@
    "reported_at": "2026-12-08T18:10:54Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The cause is not stated in the article and is under investigation.",
+   "alleged_cause": "The cause of the Avant data breach is not described in the article.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Avant Data Breach Exposes Personal and Financial Data Impacting Tens of Thousands Claim Depot",
@@ -1168,17 +1372,21 @@
     {
      "name": "Claim Depot",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tQkhRLVo2WDZMTkJfXzBiREhWNTJSOTBTRHBjYll1bEtpZklMLWkzVlVnV2JiczdnTGhTQ083VGMyNkRNaE95cnYwSldIdVJDaGxWN05ueExOT1FuaS02SGlOQi1vU2pFVUNTWTJFTm5OQQ?oc=5"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"
     }
    ],
-   "updated_at": "2026-12-08T22:07:19Z",
+   "updated_at": "2026-12-11T19:53:18Z",
    "scores": {
-    "reach": 1,
+    "reach": 2,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
     "coverage": 1
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -3991,12 +4199,12 @@
    "category": "data_breach",
    "target": "Delta Air Lines",
    "headline": "Hackers claim theft of 433,000 Delta customers' data",
-   "started_at": "2026-12-04T00:00:00Z",
+   "started_at": "2026-11-18T00:00:00Z",
    "reported_at": "2026-12-04T14:08:28Z",
    "resolved_at": null,
    "ongoing": false,
    "alleged_cause": "Hackers claim they stole data of 433,000 customers, including passport numbers; the claim is not confirmed by Delta in this article.",
-   "attributed_to": null,
+   "attributed_to": "Inception",
    "severity": 3,
    "summary": "Hackers claim theft of 433,000 Delta customers’ data, including passport numbers Cybernews",
    "detail": "",
@@ -4036,17 +4244,21 @@
     {
      "name": "13WMAZ",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN2xBTHhBRnRqbGNJeDdkcm5GMHByT1ZlOWR0dk5yT00yYmJiVjEwOE0yYWVOT1gyMTIzbXhXNWRRaG02c0poM25mQ3JKRk54dHlGVEo0M29mWVN2VXNWQjZhaG5DTW5ZUU5lWDRpV3VLX3dhNG1TYzBsX3NtUGRoSUxHTktCNkRNV2tfNllPb0k4SEdxQXh3TjVhbzFnLWdhem5oOHRPTHBzcGlpLVFPRzVqZkgtaWszZjVCT3RGb25zM2laRlJ4VA?oc=5"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/"
     }
    ],
-   "updated_at": "2026-12-10T10:02:24Z",
+   "updated_at": "2026-12-11T19:53:18Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
     "impact": 2,
     "duration": 1,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -6956,17 +7168,21 @@
     {
      "name": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObVhpUFlLeE9ZbVhBMlR3N2hjSnczODdzanFzYXBYSkl2VG5jR0xIQXFjUkJxb2ZRa1NNWE1oeEloZzdONVRTSTZHZGZlbXIxLXZRakh6SkRmTGh2Z09FU3RKOGRCSnZUNWdYSFFXN3RqZHhKNDVWSFF5T000R3R5U0VTTDRkU19hZkRsTlhKcGxDMmhnU191S0k0OTI3NXdmbmZvZlpxSHpNQmwyNXpJNg?oc=5"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
     }
    ],
-   "updated_at": "2026-12-11T03:19:27Z",
+   "updated_at": "2026-12-11T19:53:18Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 2,
-    "duration": 2,
+    "duration": 3,
     "coverage": 2
    },
-   "score_total": 10,
+   "score_total": 11,
    "severity_note": ""
   },
   {
@@ -26361,7 +26577,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-11T03:19:27Z",
+   "updated_at": "2026-12-11T19:53:18Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -26394,7 +26610,7 @@
      "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
     }
    ],
-   "updated_at": "2026-12-11T03:19:27Z",
+   "updated_at": "2026-12-11T19:53:18Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
