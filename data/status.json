@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-12T10:29:49Z",
+ "generated_at": "2026-12-13T02:15:11Z",
  "rules_version": 5,
  "classifier": "claude",
  "model": "claude-haiku-5-5",
- "event_count": 274,
- "new_news_matched": 68,
+ "event_count": 282,
+ "new_news_matched": 57,
  "publish_min_severity": 3,
  "threat": {
-  "score": 126.2,
+  "score": 123.2,
   "level": 4,
   "label": "SEVERE"
  },
@@ -16,157 +16,157 @@
    "ok": true,
    "error": null,
    "items": 15,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "The Record": {
    "ok": true,
    "error": null,
    "items": 5,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "The Hacker News": {
    "ok": true,
    "error": null,
    "items": 50,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Krebs on Security": {
    "ok": true,
    "error": null,
    "items": 10,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "SecurityWeek": {
    "ok": true,
    "error": null,
    "items": 10,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "DataBreaches.net": {
    "ok": true,
    "error": null,
    "items": 10,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "The Register Security": {
    "ok": true,
    "error": null,
    "items": 50,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "CISA Advisories": {
    "ok": true,
    "error": null,
    "items": 30,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Google News: cyberattacks": {
    "ok": true,
    "error": null,
    "items": 100,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Google News: outages": {
    "ok": true,
    "error": null,
-   "items": 66,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "items": 52,
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "FAA airport status": {
    "ok": true,
    "error": null,
    "items": 0,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "AWS": {
    "ok": true,
    "error": null,
    "items": 0,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Google Cloud": {
    "ok": true,
    "error": null,
    "items": 1,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Slack": {
    "ok": true,
    "error": null,
    "items": 1,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "GitHub": {
    "ok": true,
    "error": null,
    "items": 19,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Cloudflare": {
    "ok": true,
    "error": null,
    "items": 2,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Discord": {
    "ok": true,
    "error": null,
    "items": 3,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Reddit": {
    "ok": true,
    "error": null,
    "items": 0,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "OpenAI": {
    "ok": true,
    "error": null,
    "items": 3,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Anthropic": {
    "ok": true,
    "error": null,
    "items": 21,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Zoom": {
    "ok": true,
    "error": null,
    "items": 0,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Twilio": {
    "ok": true,
    "error": null,
    "items": 0,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "DigitalOcean": {
    "ok": true,
    "error": null,
    "items": 1,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Vercel": {
    "ok": true,
    "error": null,
    "items": 2,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Shopify": {
    "ok": true,
    "error": null,
    "items": 0,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   },
   "Dropbox": {
    "ok": true,
    "error": null,
    "items": 3,
-   "checked_at": "2026-12-12T10:29:49Z"
+   "checked_at": "2026-12-13T02:15:11Z"
   }
  }
 }
