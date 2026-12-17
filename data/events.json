@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:40:10Z",
+ "generated_at": "2026-12-17T19:24:37Z",
  "events": [
   {
    "id": "7cb4fef48aa9fbcd",
@@ -79,7 +79,7 @@
    "reported_at": "2026-12-17T11:50:00Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Reports say a cyberattack cut refinery systems and halted gas trading; cause under investigation.",
+   "alleged_cause": "Under investigation; the article reports a cyberattack that disrupted Orlen's operations in three countries.",
    "attributed_to": null,
    "severity": 4,
    "summary": "Polish energy giant Orlen hit by major cyberattack TVP World",
@@ -108,9 +108,17 @@
     {
      "name": "The Next Web",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0U18xalZCNkNuOVh4dXBLQWhOdldGSXJuTzNaMGZ5VDdwLU9FT25KdVgxcHJNeWtGQndmQ2dwUlI5ZGtrcGhQNXFCYmpxT0NxQzhRQjZ4bHRJaVdyMkprUThRQnZVUmQ3RlVpcFo5SW1MT3pFSVhpVGJGTjU?oc=5"
+    },
+    {
+     "name": "Cybernews",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc2NsN2JRSHdFOWphQ1hDMUpYR1lRR2g5UTlPb1RmSWxoUk1hSHA5aEYxYmQ4Rm5LcHcwV25aTWpBWF9nUVdTTGltd2FOb0JETG9TSjZOS1VRRzVfazItbzA4RVd4NTJWc1dfME5obDFSdm0yTFdJWU1KZ2tVaGpOVA?oc=5"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRTlwWm9yMVF0Q2dvdU5yWlVjUUlRYmd1Rl9iS2U3dXJ6TE5YeDlTTktzOHRzdko0czhRWkd4SW1POWU4cC1CTXRJYU1MTGlVZXc5bVF1aGFINmd1Sml1ckdUSEplSmVPcDBaOGNrY2M5ZjFmM1VkZmRlRkxoeUtoOVBTaXB3V1R5SUxVMi1iRzNXb3ZkRzVPcVFLVGxBT1loSVdHV1JSRjEzUzlraGpj?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T14:40:10Z",
+   "updated_at": "2026-12-17T19:24:37Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -342,6 +350,94 @@
    "severity_note": ""
   },
   {
+   "id": "b20624d0c6b0bb65",
+   "key": "news:omega-customer-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "OMEGA luxury watchmaker customers",
+   "headline": "Luxury watchmaker OMEGA discloses customer data breach",
+   "started_at": "2026-12-16T22:32:21Z",
+   "reported_at": "2026-12-16T22:32:21Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Hackers exploited a vulnerability in a third-party component to access customers' personal data, according to the company.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "detail": "",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3VXQnhfRjdSWC0zNHlZUTRPLUR3cEVrQnUtbUtXV2tHRnZ5bmxnX2Z0UVFDVlpoYzJ2RnZVWWxzT1dTVmVYUldaMEdQSkJmRm1sWUlicndPUzJEdEJtN3VMczdWLXc3T1RnaWpwSENKNVozcWs4V28xaG5BWkNHSVdXVU5BanQwLVV5bWtTWnFfLTNoRHc5Vzd1RDlMTHdYOWVTcWYtN05DeEwxYmFsa1ZNNA?oc=5"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVy1fQ2M4SVpiUURFWmlhekdxNU5saFhlSzEtRTdVZklzM3hsRmdlXzJDc3pYSkxTMXVVS3JYb29OMGJXNTZ1eEJ2SzQ3ZFZzaUgzdnVhWDg4NVlWMW45aUhpNGZWRHZmN293dVFfY1I5YV82Y21ZcG1EWGYtMG9SVU9Jd0RiTHJvWkJGb2RHYVJxSEQzN0s2aXppQUZ2cjZVeWlDbWRDczFjZVN4NElLRm9tc2tFVVFKeDlxQ3FFaVdTT0V4MHc?oc=5"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWHIwd3VGdE1obFQxZkJ6a21DYVpSc0o0NUhjY1VyWjUzMmdQZXNCdER5czdIdUxXWGl2NTQzcE5kMm5GSUVOSDNpdFRNTV9NU1QxeUdWR3ExMjlQZi1NWmM5VWpoY09LOGo2Rk1pOTl0LWNLb0ZmMmFNM1QxZFZud0prN1VaNkNzZHlLdmNaOVZiUnM?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-17T19:24:37Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "e6dac410159c4149",
+   "key": "news:hostelworld-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "Hostelworld online hostel booking platform",
+   "headline": "Hostelworld data breach exposes guest bookings, contact details",
+   "started_at": "2026-12-16T21:37:40Z",
+   "reported_at": "2026-12-16T21:37:40Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Attackers exploited a vulnerability in Hostelworld's IT systems to access guest booking information.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "detail": "",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNG15Y1hnWHlQN2t6RnhsMEJqMWg4S0RTQWd2dDZyTTh0a1FBNFhxTEpKdnBmOGhwUXIyWU1FTkJsS2EwTXdibVVFTHhVVnFmSzJ3NE53Sm0wX1V6eG5BNHhsdVNCbWI2dGREZ3lnRllNcHJIeWtZSTRDdG51VnM0Y19SZ2tXdDBLcXlRbG53VE1YVk9tcFhFUjdwWmdsT3czLWhhZEpjV3EzWURBWFdr?oc=5"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcklNV3E2MWVub2R1MmNMdGxaQ1FZYmliT0NTenR2Ymxzc29VWEJRcG9zRkk0QnFfZVgxX2htRUpqOEFsTnZJSVFPQ1BnY1dSeWZLcXhGUWtadHV1NExNcmxPVlBIclJnWjNqVDhjaUNQSk5JM2xYVU0yQWx3bjI4TU9xcGFBZXlXWmQ0bC1OYkdDczRERG9hY2FpcUhsU0J2SzExX09Uc2dlZ0phNVV0aEZta1E5dw?oc=5"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZzYtOXd0bDJSdV9VVS1DYUt5U2czZXN0VXVfV09wSklJTWhzMEI5NXhVX3lqNzh4TnROZ1J3ZlQ2V2NscV9XNVFGbFlqM2tfTWN1Rl9WdVcycmNOMXVYSTBrTGZmdUwwX0VrTlBRNmJWSGdzdmJQWXc4Rlg3WHVMNUxUSXJjTVhoVWRvd3RPMVhIa1BzaG1Ya2I2SG5EQQ?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-17T19:24:37Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
    "id": "a2c0018750389ce0",
    "key": "news:alberta-government-cyberattack-2026-12",
    "category": "cyberattack",
@@ -353,7 +449,7 @@
    "ongoing": false,
    "alleged_cause": "The government says a cyberattack led to personal data being accessed; the investigation is ongoing.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Alberta gov't hit by cyberattack, personal data accessed: minister CBC",
    "detail": "",
    "sources": [
@@ -364,17 +460,25 @@
     {
      "name": "DataBreaches.net",
      "url": "https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/canada-alberta-cyberattack-data"
+    },
+    {
+     "name": "The Record from Recorded Future News",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYd1FncENvSm1wZGpzV0N4UGVDeE85dlZQWmVDSHhPY1BiQ0plOFMwc3IxUEtpWEtMOFoyd0J6U2JqeDN3OFZNZWRjNGYtb1BWcDdhb2ZiM08xZ0ItXzdlN0FBQ3dvZw?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T14:40:10Z",
+   "updated_at": "2026-12-17T19:24:37Z",
    "scores": {
     "reach": 2,
-    "criticality": 2,
+    "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -423,7 +527,7 @@
    "category": "cyberattack",
    "target": "US Justice Department emergency alert system",
    "headline": "Hackers breach DOJ emergency alert system via Microsoft flaw",
-   "started_at": "2026-12-16T00:00:00Z",
+   "started_at": "2026-12-10T00:00:00Z",
    "reported_at": "2026-12-16T21:31:04Z",
    "resolved_at": null,
    "ongoing": false,
@@ -488,9 +592,17 @@
     {
      "name": "Tickle The Wire",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWlzY2tuT2NJNTZNSTlWdHVfQ3lVVFdIbG5jTzc5ZlFORThfM2hKY0FMd0FockMyZWhpM2lyckpyMzRxX1VxQWFKZkJKN3E4LXR4ckFweEw3LUVGRFZkdG9aZ1NsUjFEODM3amtQVUlucGd4ODlDVU1sMXUteVQ0aDFDem4xdTZ4dUxlc0doV08wYjRySWRQdnM5V1Q5b3g0VjNKZUVURTExQQ?oc=5"
+    },
+    {
+     "name": "The Register Security",
+     "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290"
+    },
+    {
+     "name": "Cybersecurity Dive",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWZpUUlEYzR4N3IyLU1XMF8tbUQxQk1QR2JLbXJocUkycGZ2X2Nqcy13azFORjFzM2I3cjZMSUVrWW41SWxzbVVkQW50TFZYN3Z3MS1halJla1hmMDNYUlVOcWJRR1FyWGZmQlVsYklBVGVDYjctaWlvMW9GZmhFc01WNWxOQ1ZwelRaSGxvb0JQZ1JOTTFaYklSLWJYSHROZ21raWdfRVlsUXJldHc?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T14:40:10Z",
+   "updated_at": "2026-12-17T19:24:37Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -499,6 +611,42 @@
     "coverage": 3
    },
    "score_total": 10,
+   "severity_note": ""
+  },
+  {
+   "id": "0fe02df90f1eb572",
+   "key": "news:lexington-city-network-disruption-2026-12",
+   "category": "cyberattack",
+   "target": "City of Lexington",
+   "headline": "City of Lexington resolving network disruption, probing cyber attack claims",
+   "started_at": "2026-12-16T00:00:00Z",
+   "reported_at": "2026-12-16T20:12:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "City officials are investigating a possible cyberattack that disrupted police reporting; the cause is not yet confirmed.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "City of Lexington working to resolve network disruption; investigating cyber attack claims WKYT",
+   "detail": "",
+   "sources": [
+    {
+     "name": "WKYT",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1RXaUVtZHlla1Y1dDFmUTJ1ODVObXRBUXI1dm1keXg1X1lhanN6R0M2azU2Z09FZlZRV2d2QjZqdUxaZjhxZllZblloeENwX3lySE9ERTR6dk1WSTlZZ3hrYnc0enVHY1Y2NVFMMmh5NDVjb0J1WkZYN21xSTNHSllkYTk1aUpQYTBFbTNGMTlrNXRMVi1DalBEdFFDcU5hZWdZenNnZ3MtYnBxTW1xZzg0Q2Z2MEk?oc=5"
+    },
+    {
+     "name": "DysruptionHub",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHUk4wclh6RC1Kc2w3NmRrMjVzY282RTNOZHY5ODRqRTUzeXdIN19JQTlfT2FYS2lDQ0pTMU5PYktOSHNkYVE5a0tUNHItR3lEUVRRU25IQ1p3NWNKZWd0YzdyU00tQVJnVmJkU2w4Nm9mSHlW?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-17T19:24:37Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
    "severity_note": ""
   },
   {
@@ -513,7 +661,7 @@
    "ongoing": false,
    "alleged_cause": "The city reports a ransomware cyberattack; details are not yet available.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "City of Alamogordo reports ransomware cyberattack KVIA",
    "detail": "",
    "sources": [
@@ -524,17 +672,21 @@
     {
      "name": "KOB 4",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZThtdGpNVUVPYVdlcV9pWDd1bFA2ZmdQdWVsLW1tOXlUeExOTGZZUWhMSnJuZlZ2TUE2TU5LanFDZm9hWXNyOFJpVVZxaUlDdnp0ZjFiN0gtMHBOZ2IyZTQweEdBNWxpXzZBb0U1MDF6YVF5VXN3MUIwNTdtcXJmc3hnazJBVXZ5c1E0cWZyVmRodExLZHRWWEE2ZU1uMThr?oc=5"
+    },
+    {
+     "name": "KOAT",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbGdGOVZva29fd2xqVEFWQjU5VmltcDc3Uy1pTXhPT2VWUk1jSVRGX0ZabUxmbE92OUlfTnlpWlNTN0pBdlB0d1dWWjhJUDN1RV9hRjlEOW5YRGtwdjFPbmxndzIwT1RvSmRsbjdnM1c0QVBQS1V3cnFtdzZTUHZMMk1B?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T01:23:12Z",
+   "updated_at": "2026-12-17T19:24:37Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
     "impact": 2,
-    "duration": 1,
-    "coverage": 1
+    "duration": 2,
+    "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -648,6 +800,54 @@
    },
    "score_total": 6,
    "severity_note": "raised to 3: critical system"
+  },
+  {
+   "id": "da6b4cd521aa0265",
+   "key": "news:redis-github-account-hijack-signing-key-2026-12",
+   "category": "cyberattack",
+   "target": "Redis (open-source software project, Linux package signing)",
+   "headline": "Attacker hijacks two Redis engineers' GitHub accounts to steal secrets",
+   "started_at": "2026-12-14T00:00:00Z",
+   "reported_at": "2026-12-16T12:54:08Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "An attacker used two Redis engineers' GitHub accounts to push secret-dumping workflows to nine repositories, obtaining secrets including access to the package-signing key path.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement",
+   "detail": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+    },
+    {
+     "name": "The Register Security",
+     "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYmZ2NHNrQ1RLQ3pUd19QeWZULWpsYVIzYVZVdzgwWjZjdXFrSnFCZllHem96TDF2TE1FQWtsdEV2Z0FWWmNGaHdrWXNDWXgtQUZxUU1UNnNMVFM5MlJnU1RNVGUxbGMwUzNBVEE4MWxkTjItZVhEeTVMY0VISXg5MndaNllzSmhvRHZJNNIBkgFBVV95cUxPeFdxZXpFaVV2SlFKTXB2VDE5VmdnRWE5T2QxR2RHLU9zc1lPRmpBNjV5c2U2QVI1aXRDOWQxTl9yMExCWlpGTk80Vml1eU1ERU9LSDlSQURwbEpabTFSMnB5U3hnUUNwbjc2cFRjVUprNVBaZ21wQ09lWjZWQ1RtbVpqcnJfN2tKb2N6RWZFeWU1UQ?oc=5"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    }
+   ],
+   "updated_at": "2026-12-17T19:24:37Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 7,
+   "severity_note": ""
   },
   {
    "id": "6fb768b8dbd93bd4",
@@ -792,9 +992,25 @@
     {
      "name": "Modern Ghana",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIVjBrNGREWUJPOHdMT00xaW9zbEhlWU5nQTVKM1hNZ3Z0bEtUUDBqNkNrUmtpRUJKaHRMYUF4WWRRX2Z6b2dXZDdVcG5wQW1XZkZzbFJ5ZlFPZktqNVVV0gFcQVVfeXFMUEprQUNaRWFMZkJBajJrdTVRZ3dNNVc5N1dFeTlSeGZ0Y1NjYVZ5OUtuaDlYRUZzQWNWbkZoZVcySlJFQmU2Q21GaU1aVnotNUJRSGJnUHFJWTZuTlY?oc=5"
+    },
+    {
+     "name": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PR20tVkFzUEFFd0VuSXJwTkhySXFyN1JNbUFrX28yWGh4bVlRZXdGYTV5YVBmUEJ6S0I2WVBpVW5tMnZ6YzRSdTRuMnd6dTZnVlY0LXVDZHYyY0dSeUVkb9IBXEFVX3lxTFB3b1JzTjYwLVZnZXNNclVCUzd6S1FJdEUwR1c2SXJSNW92ZnN4bDBhS3c5dWdLS2QyMVJVMUEwRWpkMVRJV0lUdWhPV1R0UWJmaGRqTUdnMG1HNl9y?oc=5"
+    },
+    {
+     "name": "KVAL",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkhjVXZ5LU54LXVhZW9sbEJ1TUNxOGtocnEwOW96Q2NzY0o2SHNlS1V0bGszM2IyUGtjRHp5U29VbTJ3VElERExKeHJTRjlWbXB0aTctb1c1NVFFMlhUOE5ubmlFdUZTdHNCdjFhZ0NEeGRiUHplQ01DZm53SDdLOU96cDU5TzMza2hralRIQXd3aXA2RXliVHlfQnc?oc=5"
+    },
+    {
+     "name": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05blJDdTBJTXpWckFwME5CaEhUQTUtMVBkS1JnQ0ROLXI4SmRaY0p2c3lGM1Q5ZWxQYm51ZHZSQjQybWE5c191ZDF5YndOOFNfb2dJbHpCcnRZXzAtZVk40gFcQVVfeXFMUHRvcTBMYWhOcm16blRlZkVzTURzbDJaMWd4Q2owSEg5aVRrQjliUkQxdF9BcTRjc0lIT05KSnRJXzBpNDA3aWVSdl8xTTZBY2J6emlSNnJ2WHdJNVc?oc=5"
+    },
+    {
+     "name": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxZm5Od0RjMGhZaGNYSmw2TjJBTTVJSzBaSFdBVXVxRnUtWVN0anlRalFmaXloVFZqU0JuV3VDTEVxWC1xMzRqZ2dRNWVtd2dMTnNEOERZb3QwVXZpZkRz0gFcQVVfeXFMTTVFbW9vTXppRm0wZVd0aDFVbHJmRWEzYmRYSVlpcUJ5TERjWmRkQW9hczhDRUxmN0J6QWtiQXNvVkkydnV1Y1RxWTJxVEYtanpNQ2VRRGMxMzRCWHE?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T14:40:10Z",
+   "updated_at": "2026-12-17T19:24:37Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -1620,9 +1836,17 @@
     {
      "name": "WECT",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmFjemtCYXpmZTdPT3dmV0xIdmVoT3d0VGhjd3FUNjBfNDZtWkF0THJJcDduT3h5SW9jTjV0REh5UGFLazhxLU8yS1hoYTAtd3JZakNlbXk2WmFSeDlvZ1FHVWF6RHJ0MVExR0p2cGtsR01yTnRrWmhPYjAxdGo3YkVjZDJzZTZibEo3cnFGWVY5VjE2OGMxZkdWSVBGVDUwTExEd3R0LVVaQ2RM?oc=5"
+    },
+    {
+     "name": "KBTX News 3",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHZsRkJfUF93djRsZnMxQzAzVWx0Y1JUdnhjVzlkNFVRdFEybWp3Q3kzcHdmbl9nT2xrN0xrYXVNa052MDU3d01zazAtblRaSlFHOGtLY21ZWGg1OThpVU1VS3MwRVgxUGZPdXJfa21zcG5ZSVhWWlhLT0RFUWRRcFpJYTlEemxoa0djaGV3SE1MdUd2bWtFT2lrQ2JkUnQ0aG5r?oc=5"
+    },
+    {
+     "name": "Alaska's News Source",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZHZDX3cxRUU1em9SRXNSVnp4QXFzWVVNNWVmSkFNdHVvRjllcUdhQVJ6d1hON01HQnRIeEh6RUEzZHZnRUNnYlhuLWtyN3lOdzdEVUJFT19xUUZhOVV6QXd6YmIySXYwc3hfTzJNcUI5aDdGMTY3dUt1ajExWlZ4SkctQ2o2WGFGZ05aMDZqdXlsdm9RTlhDSzRIYnhWaW1UVDlBVTVjS29Xb3VsVk9WSW52R3NVN21PWm12QkV3?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T14:40:10Z",
+   "updated_at": "2026-12-17T19:24:37Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -1712,9 +1936,13 @@
     {
      "name": "The Des Moines Register",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNekpZTlhrck5XekVPM3pjY0JqOF9Nbl9NZUZ5dHVWeFFmUl9KZXphQmQxdnVNX2Y0blV3d3RjT09zX0hkWFBpM0VzSmlkaHFKNEJLQXlOZlF1cGc5a1BkamJKQnNfcEFyVGxWd2dPbEtTRmh5cHZWakVyWnFjMktLSzFYWVZEWUJVdEp6NkM1OUhWSDN2UnFZU2lneHpNYlNuZUt1bFl0MlFTbUJTalo3LV9oT2tEemRKVC02aGZ5azZxSFY4SGpYNXZB?oc=5"
+    },
+    {
+     "name": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVUhld2VKbGV0MF9lbUVaMUZ6MjhOMVlpTElyQWczQ3VUZjBzbDV0WXNEZ1BXWnJIVUZVRHhnU2w0V2x1TnAzaFZiTF9CdVMwalZQbTU3Sy13eUxNMlN4MkZBZENqbXI2T1M0Q1dEalBzVW5WRFhYSl9Jbk11ZjBHWjNBYWJxNWs3b2k1UnQyYzI?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T19:53:26Z",
+   "updated_at": "2026-12-17T19:24:37Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -1828,9 +2056,13 @@
     {
      "name": "WOWT",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeFNJM1FDbUcydUMxWjlzblI5ZVRucHo5VG95cGt3ZEFkMHEzcHcyOTJjVnNLZUYxejFrNW0zTXFmR05ZMUhER1o3bWZqUDh1alYxX0lvbFRYMWw3T1pFSUstUlZKTXFFTjZfcjlOaHFzVUJud0hUZEF1SXdPX3lnTnhWNnhmU3g1UG1DSDFFYTRZZVo4OHZYRVNFZEk1UHFvSGpjVHJpNVY0T2RXMllDeg?oc=5"
+    },
+    {
+     "name": "WOWT",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNERyc3FUQWlCRjJ1WnFGTWJtU2hYZkF2cjRqcDk4Y09qaG50ZERjTW5SbkZYZnE2MXRsT0J0eVcyRGZxVXN0VFFlVkhtamFfNHEtUVRMUVZNeElQU3hsbXpJa1FSWTZjZDEwZkVFTVNlNEp5VDVQalBhU19TaUpjSEtVZU9NSEQyY0x3S0hWMXY0VEEySEU0QVp3?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T07:43:26Z",
+   "updated_at": "2026-12-17T19:24:37Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -1936,9 +2168,13 @@
     {
      "name": "Forbes",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0hCb2hEZktZYmFYZXFKRjF4TE5aek03a3EtUjdxdG1ua1JQOU9OSVQ2WkV0TEpmZmpwNGhnckN5Rkt4dmVWeU53WlcyajlpUjYwdGdKS0FySjNDOTJQekcwTkZKYjZ4TlBDT1RDV2FEb2EtTUZKM0pYTlA1T01Ha0V5Vi1EN2lwU3JTV1dCZW54QnV1SGdEU0hPdG5tb3RIMVM5MTJCY0c0UG5YX0NJamI0dlhUaXhX?oc=5"
+    },
+    {
+     "name": "Inc.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVBCSklWVXdSZkp2SVNmczdQbkxEUzE5ZWhlYThIZUEzdVN1UWpHT2FydzBGSnRFN2JZcHNDTjRsUXJqT0J1eC1pYTBiWER5RDZkOFZYci1Ba2phNUdPbmRPN3JxM2Q0anNGZkI0eWppaVFWcmZkdDU4NlhrcURjS00yNWVSQmp4bm44MDFBTDdpQ21SZGtfY1hzQTNLVUFrV2twLXhZcWUyRnNmVjlfMg?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T19:53:26Z",
+   "updated_at": "2026-12-17T19:24:37Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -6812,9 +7048,21 @@
     {
      "name": "Quartz",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56SkNvSFFBQnNWdDB4c2Z6cUlhR2tPSDI0QXZSTUdfc1dxbVVPM055eEN1WmVvQkFUZnRGbjNJN2d0d29lZjJRU29LWlNsY3dHc0FSRlhMRTBDRmttSGJDS2xFZnRDaEo3TEpHNTZpcUowVEJJTGc?oc=5"
+    },
+    {
+     "name": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1cwVmlBTlV0bkVYazlDMWJHQmM4UERfSkNZb0pIWE40RHpnTDh3cm5ZVjNybm12eWtYc2pmd1RGY0ZxUndwcEZKX1I0S2E0cVZ5clo3VEhaUGxMY1NrdFdTSGtZY0pWay1nXzhjZmtwa0lDQjdsbXlUbnI3TURORXRUMWZvTmREQ09qYkJEcGF5SVdUcnpzTWNzYXdwbXJtejNSX29OYTNNNGl0ZTJMa3pn?oc=5"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcDR5anJmU3dpeDk3R2ZkRncyOWpaRmxLMFVVZEx0UkJrd1JDUlpvbkcwUHV4ZmlDMi04Q3VYSnVQNDhGNjJHdTY4aGg3QWo5R0IyRFAxTDVXRlhiX1hqUE4zeERBUlBITHhKSzNwRHhRbEc4Wmt1am5UMDhualJoZFRSMmQwdWdtdzMwTkVWX0xBLVZoNW5qWFBzUjcxMUZ3cTNQLVQ0Q2dXdmgwVHJQazFCcTNydlJUMHpwSUE5S0t2cmNTRFJsTA?oc=5"
+    },
+    {
+     "name": "ThinkAdvisor",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVXQ3UFZ2TlBZNTB2am5GQmZNU25XUndZeWNVbEh3eUl0REhJVE56dml1S0RCS25pR2tkeU1wMFJ6Vm5GR0lHbVBPNV80WG90bFVIbElpSEZkSm9DZGZWbEUtWGNxZU1uQV9LYnQwNmpTLV9FajhKSHpHbEN4Ml9SRUgwZEVIQzRnU1dhR0NBQTUxbkZ4V3FZ?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T01:23:12Z",
+   "updated_at": "2026-12-17T19:24:37Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -10416,9 +10664,13 @@
     {
      "name": "Digital Boom",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWSFdsQlc3YXNfQ1ltU3BCbVFCMENoSDc3OFpDNmtOS0NfeHk1ZnRydXBuMDE2bzZCTVM0WU9idi1GRW40RTJoNjRYMzNUV3FYMDV6UnZkZEtOZmcyTS1LanZvRWMyMHpZTUlzY1N4Zw?oc=5"
+    },
+    {
+     "name": "Minnesota Lawyer",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPemc4VlFpUkVPVU43ZnFUOW9Kdmw3NDRaR29ydEpYT25SWUYxSTdBVk42WDN0QnRSanlGUklUUDMzNENkMGpiczFrZ2NiTEV0Nzk4MWFPSms4VUlGNW93ZkR3UWUxOWFXQV9Kazd2M2JNa3pFc2J0M1l0eEtZWWFQUS16VFpZNzFZcnhySEhENmNHQQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T01:23:12Z",
+   "updated_at": "2026-12-17T19:24:37Z",
    "scores": {
     "reach": 3,
     "criticality": 1,
@@ -31701,7 +31953,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T14:40:10Z",
+   "updated_at": "2026-12-17T19:24:37Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -31734,7 +31986,7 @@
      "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
     }
    ],
-   "updated_at": "2026-12-17T14:40:10Z",
+   "updated_at": "2026-12-17T19:24:37Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
