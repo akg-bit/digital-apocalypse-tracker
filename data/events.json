@@ -1,6 +1,178 @@
 {
- "generated_at": "2026-12-16T19:53:26Z",
+ "generated_at": "2026-12-17T01:23:12Z",
  "events": [
+  {
+   "id": "2614528b5f6c05e9",
+   "key": "news:binance-hack-2026-12",
+   "category": "cyberattack",
+   "target": "Binance (crypto exchange)",
+   "headline": "Binance hacked, billions in crypto stolen",
+   "started_at": "2026-12-16T23:37:02Z",
+   "reported_at": "2026-12-16T23:37:02Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Under investigation; the article reports billions in crypto assets stolen.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Binance hacked, billions in crypto stolen Mashable",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Mashable",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BazA0RVlTQ2o0NU5WZjNVR2xwT3JFbEdOenZTaC0zNEx1VWhUMjJOck5FWGRrOVpKdXVrSUpUQjAxY0ZRZU9kb2pfbDlMM2RpZ3dWRk91b3hyWFNxeE1mRlc3LXhTWUFOc05OaC1iVQ?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-17T01:23:12Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "a2c0018750389ce0",
+   "key": "news:alberta-government-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Alberta provincial government, Canada",
+   "headline": "Alberta government hit by cyberattack, personal data accessed",
+   "started_at": "2026-12-16T21:37:17Z",
+   "reported_at": "2026-12-16T21:37:17Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The government says a cyberattack led to personal data being accessed; the investigation is ongoing.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Alberta gov't hit by cyberattack, personal data accessed: minister CBC",
+   "detail": "",
+   "sources": [
+    {
+     "name": "CBC",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWDNsejBSRDI2eEpEcGoteHBFSTVqXzJCTnI5NS1fUXRreGZXVmp6TDNkcklZU2lsSHZvTG5oMVNUeVlvbTdfQWVmanlicWIxSV9wS1duWlhkUjRxWXk5SDdYLUpuRXFGU2RQNnlLNFVWNkJwMDZZNldyVFZkTS1CdVhjbXE?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-17T01:23:12Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "46e7404c565d323b",
+   "key": "news:nacogdoches-hospital-district-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Nacogdoches hospital district, Texas",
+   "headline": "Nacogdoches hospital district nears end of cyberattack recovery",
+   "started_at": "2026-12-16T21:36:00Z",
+   "reported_at": "2026-12-16T21:36:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The hospital district is nearing the end of recovery from a cyberattack; cause not detailed.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "Nacogdoches hospital district nears end of cyberattack recovery KTRE",
+   "detail": "",
+   "sources": [
+    {
+     "name": "KTRE",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY3I4YThaQ1laWTVQejNvU0t6MFJBVGNOMXdadzc3TVpZZVpnNU1zUHBVbG9vMjl6TFdkZDRmOTBlZFEyYmpUUzM4RFZvQ2xOTXZDZ1lsdVJ4VTI5VFpBWS1ZckJiLUk2M2xnUTBSZmNxbnd1VVZFMnpUR29GckpVM0lOSFZXZDlTUUhqZldoUEtRVzZOTVVHalBIdFhZR2lV?oc=5"
+    },
+    {
+     "name": "KLTV.com",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcHp6bmFNZERlYllYRWhOS2ZaSHFybmUtMHJEaV9BbEpoODVkOTU0UFl2U0t1RXpQbEpYd1l0Ty1yQUQtcUVRcEN5Mi1neXphaWEwWVFodGhJdjNxTzB3UG1CWDZvWl80WTJSenp2YlRENlJmdjctOTh1SGJQY0hnMk45MWxOcnF4czBQRXJQOWwwbnpzS2ZEanh6Yk5ISFF0?oc=5"
+    },
+    {
+     "name": "KTRE",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRHB2MllyaUh6UDZfam9Ua05NcEZjNDVGWFZZdFlZSXRmb2tUVU5kc2QwMWRad19Pd2Y1aUNnOGxLX2tjT1BfUTNDdEhBUk9WX0xISWpMdHhTZlJhaUltQ3dQVFJBVDIyREZBRVJmN0wycl9Xc1YybUNHejc5QmxSM3B2WHBKdGxEaDltM3dNeDRiVmlSWEJQddIBrAFBVV95cUxNVUhLa3luWXBfUUs0ZWJ3N0NYUkJsNjZFZ1gwRmIyT21MYW8ydDFlLXo2bkpqb3Fad3pPMldrUWhJTUFHbmwyRVpsRVRGLVNSRC1henJKZElzUldkMFZ2MkwwWXg3bmdZSXNyMXF3WHpBRE5CTVBGM2ptRXFjT0I5TE05S0xjalE4Y2JKdWJJZ0wwYUpDckpZZnlvVnY5WnBxV2hDMjB0T1paSnYw?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-17T01:23:12Z",
+   "scores": {
+    "reach": 0,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 3,
+    "coverage": 1
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
+  {
+   "id": "8188f778dc11c4c4",
+   "key": "news:justice-department-legacy-system-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "US Justice Department emergency alert system",
+   "headline": "Hackers breach DOJ emergency alert system via Microsoft flaw",
+   "started_at": "2026-12-16T21:31:04Z",
+   "reported_at": "2026-12-16T21:31:04Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Researchers say hackers used AI to exploit a Microsoft flaw to breach the emergency alert system.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Hackers used AI to breach DOJ emergency alert system through Microsoft flaw, researchers say CEO Economy",
+   "detail": "",
+   "sources": [
+    {
+     "name": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTnZ2UGZEcFVjazhhZXJPbDVyY3JmeVZLUWFLbGhtWmlZd2xhTlBVNmdyejFkTHdwYUFreFFOc0daUWRnTHN1ZnZQWVpyd0lEWVlrbmpjQkMzenp6UGNjLVpLSlNLaFRlcHkxWXkydlQ0MUhFZFhMN1NqY0RrOUlibGg1ampLdmpSbGZheElaNUxfbGgxYjRUYXJSWjdWNkZiU0Ew?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-17T01:23:12Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "c0baec9d0b52159e",
+   "key": "news:alamogordo-ransomware-cyberattack-2026-12",
+   "category": "ransomware",
+   "target": "City of Alamogordo, New Mexico",
+   "headline": "City of Alamogordo reports ransomware cyberattack",
+   "started_at": "2026-12-16T00:00:00Z",
+   "reported_at": "2026-12-16T17:39:58Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The city reports a ransomware cyberattack; details are not yet available.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "City of Alamogordo reports ransomware cyberattack KVIA",
+   "detail": "",
+   "sources": [
+    {
+     "name": "KVIA",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQW8ydHVrbE9NRXZIa2NibzlqUEdLRDZBc216T2gyNnQ3WWVpX01CN0RQTzZDRnBOeFl6aGp5WDJMS1NTd0FFZDhGNHhoSXBqQWRmMHZ1WnFTWjc0OWFYRVEzc3NoUU1KaUNiODQ3WmJ3czBLRVd4enpTUUlSTllTQnY4YzAxdmtaSU0w?oc=5"
+    },
+    {
+     "name": "KOB 4",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZThtdGpNVUVPYVdlcV9pWDd1bFA2ZmdQdWVsLW1tOXlUeExOTGZZUWhMSnJuZlZ2TUE2TU5LanFDZm9hWXNyOFJpVVZxaUlDdnp0ZjFiN0gtMHBOZ2IyZTQweEdBNWxpXzZBb0U1MDF6YVF5VXN3MUIwNTdtcXJmc3hnazJBVXZ5c1E0cWZyVmRodExLZHRWWEE2ZU1uMThr?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-17T01:23:12Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
   {
    "id": "0a69bad85984713c",
    "key": "news:exact-sciences-cologuard-data-breach-2026-12",
@@ -175,7 +347,7 @@
    "category": "outage",
    "target": "US air travel (FAA)",
    "headline": "US ground stop blamed on copper wire update, transport secretary says",
-   "started_at": "2026-12-16T01:29:04Z",
+   "started_at": "2026-12-15T14:36:08Z",
    "reported_at": "2026-12-16T02:51:30Z",
    "resolved_at": null,
    "ongoing": false,
@@ -200,9 +372,21 @@
     {
      "name": "Modern Ghana",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiXzJpcUVUZ0t4UzFsazRjMFM2bzJzS2F1SElhYlA3NGxNSnBwaVFOR1o5UFZBaHlqWldBbUlQcEJmLXVxTnpUakd6SGM2dHhkQVg2RTVGNE4zZVNXU1MtT9IBXEFVX3lxTE1WREdtRXlUSHlFa3o0MEpmdlU0U0FyRkpkVGF2eDA0RFhYdTRyZnJudEJKYTI0UGgwMGViaUxvNUtWRm9KZWYwR1doQkV6SVFzc3B6NWtubFdNbDA4?oc=5"
+    },
+    {
+     "name": "AOL.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZHJuSnN6cGw4ZFc5ZmNKR3RNc0kybnBBRVFGNE1Nemg1dUs4a3UzSnNOOGdyTTltdWtNM0tMamhKbjc5NnRtYnpSVFpadm9CZnlmTXZCeGFZcnVIbU1TWFhSLXlHY2hkNGVNNmZNdkN5U0M2VTFtSXhUUmlRUS1KMVFOZ1o?oc=5"
+    },
+    {
+     "name": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtMXBpaXlZcmM2czlhZGtsUk5GSFlrVEZ1YnJvVjl6cHppQW01VTcxYUtEaWdoZTViR1hiZDZUd1J6RXZWLXNiZ2hKcFdIa1lXZFZmRlp4bWI4OUlIRXNV0gFcQVVfeXFMTUVVMTJBaGZ2eUhQMm1ZQ1g2NUlHdjRUUkZ6ekV2cHRYQnNCZUFDbFdOZjFaaC0xcUVsNUQyZDdSTVU1aGRjM3VFQW1fakxrZ2RyaGlTelVick0zM1U?oc=5"
+    },
+    {
+     "name": "KVAL",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORUZmcl80XzYxd1FLUjZOd3puMFdiSnpWYWFlVDNjV0lULW5UOTNKN3drNDhEMjBDNHowSUI1XzZ2X28weG5PVnJpWlk2QU1TUFJSU3BDXzlHVWN5WWo1QnRLREliMjhLNmhaTWhrb2drRTN0MEhzRThYNTBFV0tydE1TVzlSQWdRbDl2NGRCVU5SN3dMZlRyTTZWcUI?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T19:53:26Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -880,9 +1064,13 @@
     {
      "name": "Decrypt",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVktOTlpNNEVRMWxfS2JmUEtremxjcEJPdVdGdlRwZ05kU3dTZEh4V0o0QlVBMkhLMHBkcWF2WEczamhNSmFZMHhXNTZDa2VfWi01dTF4d3hpSUoyNW9tUFR5VWJFTENSTkx2OGNTcEtUaEFtUjlra0dmTk40YUI5UQ?oc=5"
+    },
+    {
+     "name": "Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZVZacEo2ZllrS1dnd2JKUGpOLUJWYmszN1R0RlpWaFU5YmNaSmVkNzZvZ0EtRmZJNXBHa0lfclBYbTI1clNILVU5WHRQQTNEbm41Vk9fWGg2ald5NWJ5eFY0aHB6OHloblczNHJqMkhlNWhFcjFRU2ZvSG9LV1NDUDdfTmFJeHFuODIydDZGRXpLTTRod2FhTWZDaGJxTkhLR0E?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T19:53:26Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -903,7 +1091,7 @@
    "reported_at": "2026-12-14T19:46:11Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Connecticut shut down the unemployment system amid a potential AI-driven cyberattack; cause under investigation.",
+   "alleged_cause": "Cyberattack suspected; state officials say the system will relaunch next week.",
    "attributed_to": null,
    "severity": 5,
    "summary": "Connecticut unemployment system shut down amid potential cyberattack: CTDOL WTNH.com",
@@ -956,9 +1144,45 @@
     {
      "name": "CT News Junkie",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNEttWnZ5N2JzQjhtU2s4Vnd5YUNOaFNYQkhjQ1dvVm9FTjlWYmdvVnJVSUVrSHhmSVNRMGppeWxmcWIzTi1sdTR0Q25TRUVJZ3BSd2F6TXZGNTJNNE9qX2ZTUU9tV29xaWRDR1ctQlRNZGdxMXNJUEZtSElhcG5LUFZJUFBlVlFhWmQzZEh3b1BKZXV3VndRZlladm9lZ0Q5TG1EVQ?oc=5"
+    },
+    {
+     "name": "NBC Connecticut",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaVZaVFJxMHhsbHN5SUdKSFhjazV3TkFxZERDZ1J2RDdkUG9IVUd6d0lnQmFpdGpzN1U3VWVlYk90S0NKSGtNVldHS29iUUJ0MnFYTG5PN0djX2xRem14OVJTdWs3YVMxSzBOTURmd0ljNFFxX2dBR25QMEo0YXRMX3pNcmw1NUhtcTZrQ3cwa2FtVnlXM3czRW9STVE1dkRVUHJXVUlTUnh4MlZzcXFXUFZyaGR6QnpGUzV6eS0tYkJ6WG1uQlJIUG1sUUpHeGEtd2tJ0gHbAUFVX3lxTE5yWkR4SG9xUmt4VkRFNXhpbVcwMVFmX0V6RnUzNnA4NlRLSmhPUTRJb3RnSEh6RlBKelpPOTVsNkNVQUQwNGpuN3RCekxfMzZ3bU9kNERMWHRwR3RtXzNqeXl6RVZVTWh5SENuMGJjNm9WWk92ZnFfQTRza1JyRzlNYUpQMmNELWpyVUdhTFJVN0hIbldrWkxQSFF1VFhCVVgxQlMyR0JVZHZCclI3ZGh4T1Ewa2Jib1NDU2ZnOEFQUmc4dm5YcHB2dTFNMG1EbWhNMVZnZFhCNDBhYw?oc=5"
+    },
+    {
+     "name": "Hartford Courant",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlVqTzEtblM4S3RhNHFUcnZoQ2ZyQmxtU2RmVGFvc1p4cEtoOWpoVTZlV3dKWFNzOGk0d25KTmRtdmdLTlB4WVl6azJINEtDQWMwZmRlN1lMcXBNRVpQMnlsTGpadUVYcUV2RkNMVW9hRW9KRHc2cGZfNzg3RnNod0phWEtjazZlVml3bUFremQ1TGlRTjJUVk05b3RULXVSOEVvYTRR?oc=5"
+    },
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wWm5FQlZGT0JrVUdveTZZcldfNVI1cU54VzFJbXh3UXBnTlp6MWpLc2NHNHB5TWoyR056VE92RVZCVTRfeVpQWVh3SC1jOUFQdjh0aHNCaW5wcDdSTEluWFFscnFYSzNDay1iSlhrWWR5RjdCWkJkbm84Q3VpbVk?oc=5"
+    },
+    {
+     "name": "Politico",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeEdGZDZyV0JqZm93b2Y5SWJrUWZEUV9Uc25mOEIzNEZkdnlHTVozVWpqdEFDaVNDYm1WVUZQSjE2WkhnbWM3dlZRLTZEb0FDUHlMUHRjMFNqQk42WE1kVWhpT3R1S2cyVy1jVXozMXdwUGlSaEEtV1p4T19LSjBJWUNIQXVxeHVsN1phbVpJZmxEWEszSURj?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSmprYl9RUHN2Yi1VdWlNWGlHVjh3MkVNcElma1o5dW5tSUNCMWlNRXZhNVdJNlJrSlRubHZuZ0hHbTVyTzdLY3dRVXBJTHZhTWhQRkJ0dl8zMGRwZ3RiazN2TjNORE5TeU9kaGRiT0xUSjZFVUozS05mc2c0U0lVMHU0N1pWOFl4bDVfTkR0TDBfR2RaUzc1Mnh6ekg5OWc5bjVFS2VmdUM3UFZLeHpuUQ?oc=5"
+    },
+    {
+     "name": "fox61.com",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOb1N2RkZaR1hwV0VOdkh3TEVhdmpZUjV4SWc0TTZRbVo1emJNTHZzZWtKbDJ6ZVlfNFFCWDJSbmZ4dmJJbVk0MzNFXzAyMXdnZ1BuQjhjZk1LZmxwak5KejB3bE9tQ2pNYTlhWXIzTUJ1VXFiX29DNlJDUmtBeXVxLWpIRVg1Nm5xZjhWdUkybjlHZXlJRWE0TVE3empWMS1PRC1YZkpERk03cWN6MlFiSEhPMHJTcndTYjF0SkVTRnN2NDZZUG1BZUw4QWIzbHVPNnJOV2RWX2NpYVd6TkZmNGw5VzVwSDJuUTVSUnBLNkx5Mkd5R1J3M1Y2RVRkUUk?oc=5"
+    },
+    {
+     "name": "WFSB",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORi1JQUlnMThvRjFlQU80WFl3MjJ5UFhNZzkxakloUmdxSUMxZDFwZnJhNlFFSV83cTlMb3pDUkZieWlNRjdQcUZBdnJZQUpvZ2c5THl6QkFmZzM4RHM2MGhleDR1T25KRVl4dXJwUVA1eDFIVU12NDdwTzZnQ2IySl9hWTZJTkNrXzVpX0x2RGNZX1h5anY2cW1pRGdCTU1nZmVKRDFsd3M5eE53WUhQMUZ6TXo4eS1pejhFaU53?oc=5"
+    },
+    {
+     "name": "West Hartford News",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORlNlSXRzQzV4cFBnaVp4eFVkVFJkMTQ1TXVPNEpndFQ1eEhfZF92VGUxdjdHS01UZVNYOVMyTHB1RmRoTTJ2TVZab0sxcTVYalZZbXJVN1d5ZnZGZ2dIb3ZtX1lrTC1yVjZTcWVoMExZY1NLTFhWSHlQWk1VZTJNQVdpd0MtNXl0eDRZcg?oc=5"
+    },
+    {
+     "name": "fox61.com",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORlVIU1VvS1pQbW93Z1FCZkdyMnYxX0gtQnJJbHhYUkxLR29ZUUhhUklFYWdBc2JsQ05GSDM1TTRMbXdSOHFlclBaVnRVUjBzeG94V1BYemphaWZvVEh5NElzbW05VzBIZE5xTVViYWhpT1l5VFI2Vks3NTJDdHUxNlIxcFEzcU1neUlIMnV6aXlQVWs4QzdfTk9JaVJzaVA0dGNuRXpRRHZkMFE2LVEwRXZfbXZUb1lfT0R3WHp4cFdxZXoxbVp5ZlpR?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T19:53:26Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -1152,9 +1376,17 @@
     {
      "name": "WOWT",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOamVMSGtaTmZTZDZKc1RMT0pIcWUzN1VFeTUwMzViVzZFUERXR2o5WDBxaEVNVi1QMUdHb0lnanhyczVSR3NBei1KMVJMSTlkM3FKZDNfZGQ0NzN3aUxIem02a243ODVoekt0NzFsRk1nWDl1UkxiUFFHb211MGxqaWRsUmlWYlJHMFVGQkl2UnV6MlZWZFZNbA?oc=5"
+    },
+    {
+     "name": "KMTV 3 News Now",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNEo4MjJhVS1vckN5ZGVjZGowVjhHQUNRU0IxaWJzZFl4cDI0V1RJSHQ3YjF2SEROZ2RJVjFxUEVKcDd0MDhGZlVrUHpWVi1qUjNhcnZQaDMyNmpveF9tZV81ck9xS1pUdThIZXdoYzcxbXZ1MmxxN0JLZEx5T25YdFFtZDA0R1REU2VRZHVzN18xR3M1MG40VjJscmp0bHBLUjZSMmdjcVZpZjFpUV9rQTBpalZ2OWVxZHpiajIwLWo2VFZwTXc0?oc=5"
+    },
+    {
+     "name": "Nebraska Public Media",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmtKZDg1UHR5NksyQl82bDZ3eVEyTTBmY0VjUHhiZXhZWndvdktaVGZycllkWGxHZVBScGtNekdNMkVjMG42Qy1BZi1fd1RKTVRDdkxUT3F4c0JLSnpkb1c4NGVpUXloQUNPODBmaGJURFJNSy0zNGwxQXF0UmExeFFEc1pjSHRnVEJSVDIwNTBRRVozNms1VEhLOElyUkFQWmJlOVp6RERIWGtMOE40RWhNbU0tOXJCOUpCZHF0cW1KLTI4VmRkY0g0ZUU?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T19:53:26Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -1500,9 +1732,13 @@
     {
      "name": "The Register Security",
      "url": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbVBOUmhyRE9wNGxlQ3I2MWs0REo4XzU5djVNLWF2UkFFN0poNjVGX1h6RTFEdDRPTEs3UTJHZG8tQ0ZacTBfbkFiRUNPX3VWUElpV2JILWs0MVI0Wk1WNUtMc21pd1c2a1lBWXJXbkNMTDZDUzdjT1ZBV0VyRGNMbGhOVWt3ZHdncTM5RXRqUE5hM0tRTUs0X1U2T25jMEVUdmZVNg?oc=5"
     }
    ],
-   "updated_at": "2026-12-15T22:08:27Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -2739,9 +2975,9 @@
    "reported_at": "2026-12-12T21:33:30Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The state took its payment system down amid a multi-state cyberattack; the method is under investigation.",
+   "alleged_cause": "The state says an IT outage tied to a multi-state cyberattack took the payment system down; the commissioner says payroll is back on track.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Alaska government payment system taken down as precaution amid multi-state cyberattack Anchorage Daily News",
    "detail": "",
    "sources": [
@@ -2752,17 +2988,21 @@
     {
      "name": "KTOO",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbmQ4ZDBvMDdVcnFVVjVnLUlON3hzLVVONUw1cklLbl9pWkJqOERQZ3BROFJCLUhJa21xeUhwYi1xOThmSmtUampEQlZqSmhjTUpSVFVraXBIOFVITFVrcUlxQjk0U3k1bHpGaUNFek9mbXZrV05WLXdnQ2pHV3JfeUpLSXhGcTdTY3RibGFuSHM4X2pBNW5mNFNIanBEWmlQT2ZJVVdLSlZ3ZGhhaFhXWg?oc=5"
+    },
+    {
+     "name": "Alaska Beacon",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMEllYmNJdkZqRFZ5OUF2TTh3dnprWTQyalk4dTlMZ3h1bG1rMFZvNFpjdVl5d2ZsOVh0aEhSdC1FMWFYZlh4UkxTR1M3SmxjajZIN0RtTVhORENtSUNDWGRiZF9PaUtkWFV6U0hMbE92M3NjM2ZyZkM3NDg0dFVnZU1renRobEpfdzdja19wWDJ4ZDhuUnBVRm1ENmJtZ01uUEdQV0NjT1JHOEozUWlqTXUtVlVHdkVHUS1lV1FpVUdwSnpZQ2c?oc=5"
     }
    ],
-   "updated_at": "2026-12-15T02:36:21Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
     "impact": 2,
-    "duration": 1,
-    "coverage": 1
+    "duration": 2,
+    "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -4108,9 +4348,13 @@
     {
      "name": "KSNT 27 News",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUkxONzRTMGlwZERNTFdRLWowcmdKQ3cya20ydTJzYi1RM09nQTJnM1BLeVFoeThCaUMwc0IySDdsRlNfd0pCOTRNcndwNF9kQ1BuV3JKVFp5cFBydnhacmdLejV2TW5BZm1rSU1LR3g2RG8wYVhYV1NhbFB4RWdqRzZaSE12T21FWjBNTXp2d1otNjIxQXZfZGV30gGfAUFVX3lxTFBmMWU4ZFhUUlNvS0x4bGhncDRDb1ZXSlZjWk5aaTFTOE5SUXhueHpNaVo1bUNtQXcwWHpZX3dCcFhlSWFCWHhPUTZYZGlUWHJjcks3VENPdjExZlo5UnNRMVBPTGZtQ3dfdFZ5Sl9DVHRaa1RTTThzb2hHU0Jsa0tCLThYZ0VDVnlFYjhDNWJiMV93TjFMRHBHNE1fclhOTQ?oc=5"
+    },
+    {
+     "name": "FourStatesHomepage.com",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdTM0TkdIWTFTN28zNU9rRjExMGNXWWM2TW5VOEdFWW5jbzE1RGZuVUxaOUROSmpYTjl3c1NLbGF0aDJGdElRSS1hU2lmQ2cxRmVpYXh1OWhab0ZQbHB2TmdneUVMQXFVMzFFcmpqcEJnMG43M0Z4Ym1wU1hGWE1Fb1FPVDFkRG5KUGVHWUdvdjFnT0dnS09BRHFqUkxFd0t5NlFIX0NMbWMwSDAx0gGyAUFVX3lxTE9yOGNfODU5V1RGQUR5c08xNVhpdUN6VTN2Vk1iN1VRZjdaaU5qLXpqNW13aXlDdzhLM0hCR0FsVmZkYjhLUGpqU3o2U0xOZThidGdyQzI3OVdiUlNkcFdxOTdHMDcycjdOdWRiTGx1Q1FGUHVscDlEV3d2TFhNckNIekRHVkZVelJaU1JxZGZNaW9POFYySzJyQUhYQjJvYWNNRG1TXzVuR0JBRDdYNURLWkE?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T09:53:47Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -5556,9 +5800,13 @@
     {
      "name": "KUTV",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTll1NTFMNnpVX1Z5dG5KN1h3Zmp5bE9wOE5PeEoyVXM0UVVkaVUtam9GZDdCbkEyRWxQWVBfTTZkWWs5NENkTnc3Y3VURllOQmVxemhVVDFkZkY5UENEVjRacXU4d0JraHNOdWxCcE1fbXRJM2tnaV9UVURKYUtPeVVucklHWG5DLXAwSXJQazlVN3VwZy1FQ1NkMld6STQ4Nmp3cFBScjQxc0Z6Y3oxOVUyR1FBX2tqWFBhQ0tJRU9xMlo3a1BB?oc=5"
+    },
+    {
+     "name": "Mashable",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qdkhKWkJmenJQaTdwRGpkZmlUZldkeUwzS0RMVVRWMVJoRnhUckxqcEF4b2llckRneHo5RmQzUTRPMTRfSXFYcW1VWDhfTmotWmNQcmZHdS01ZzN6M0labi1OYw?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T09:53:47Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -5804,9 +6052,17 @@
     {
      "name": "France 24",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2tSQUlBMVZJTnFQRHprRnFOemxUdWk3OW1fSHZPMEUyNllseS1VV0ZRcThzU0tjQkNZQ291Yld2WGQ5dWlDT0g1N0k2Ql8tWExYUkNUOEFwNzB3MU1uMVVKZlplRFRwRi16SXpEcFppeFNfNVpabTY3WFVMSzBLak1Cc0I5V1BXTkFPOXNYU1ltSnNqWjUxOVNfeWhEaXc?oc=5"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSVg3T2ZIazQ5VjZqS3MwUmo3a0x3VWdjZk82X2Y4ZHZYdzNxUDREazZqVnpUdGthTmRJX3ZmdG1yWkx0LUE5czhqT2xNdmFzT0xFRllQV0JBSkpab2o2LWhDX0FheGg4MXZmU2tTY3ZFUzJWdl9YaTNSbmVmNzlzbE90Ui1sSTkzck1kcnVWS0xpd0NEU3pVWlJEenFtY0FKYVdHekxfWjFqQnRpOW0xMk5JQXp2eXM?oc=5"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWjFvSEJyNFdSYzVIbnFaUWF5eXNSNmVaTUk1Znl3M3VkUk9OMlFzeTlrYkh4SkI4Z3pYcG5wUG9zNUhfa2dLUGdERGFpWVQ4V1hoQ0QzV0JtTEt5cWpoWDlxdVptNWs2cGo5UlM2d3FSUHk2M2k5VmNjRFhWTHZwM0FiVkJrUHdwbTNBUFY3VGhHbjcyX2t6dGZ2YjdXa04zSWxSRTZJRWVhX3V5b1g2Mw?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T19:53:26Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -6076,9 +6332,13 @@
     {
      "name": "The Defiant",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSEtrMzNVVEtaajdIZU1iNG4zaTliYUMwQ3Q2LTh3emFkakhyY1hQc0MzT0Z4VnJLQjZvUWN4aUJVWVFtMkRfaGtPZ1BiUk9LdXhyNHZNbnFZOF9JT0x4R2dXSll5QUNZZlZNX1VFZEhuZEZpMk51a0NTOU5GYlk1ODJ3TGdqVkhXSkd6R2llTFI1MnBQ?oc=5"
+    },
+    {
+     "name": "Quartz",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56SkNvSFFBQnNWdDB4c2Z6cUlhR2tPSDI0QXZSTUdfc1dxbVVPM055eEN1WmVvQkFUZnRGbjNJN2d0d29lZjJRU29LWlNsY3dHc0FSRlhMRTBDRmttSGJDS2xFZnRDaEo3TEpHNTZpcUowVEJJTGc?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T19:53:26Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -9672,9 +9932,13 @@
     {
      "name": "Law Commentary",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkJDdlJsOFVJS0dIT2F3UFV3MHJBXy1xTzQzekdjS2xGSXZvdmxMZG9iY1A3WFQ1VHN0aHMyQ2doa0hZZzRiYWFpRkxhX0hsMzFPcTZLTUowQk5uYTAxUmRPRDhsRW5LVmZDbHZza0JfeGlSWk1TbXU0eWZUZmdXTUY2X29INmt0dmpB?oc=5"
+    },
+    {
+     "name": "Digital Boom",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWSFdsQlc3YXNfQ1ltU3BCbVFCMENoSDc3OFpDNmtOS0NfeHk1ZnRydXBuMDE2bzZCTVM0WU9idi1GRW40RTJoNjRYMzNUV3FYMDV6UnZkZEtOZmcyTS1LanZvRWMyMHpZTUlzY1N4Zw?oc=5"
     }
    ],
-   "updated_at": "2026-12-15T02:36:21Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 3,
     "criticality": 1,
@@ -10212,9 +10476,13 @@
     {
      "name": "GovTech",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbFduYzlsU3FZTERNN2J5S2hoVGdkTE4wOXFaYm1RbHdtT0NPY3dvdmpEVHJxbWZFNWZTLXVFTVZfZ0x1aWROay1BSjlVWXhIX0pwOVhvMDBLamxJX3pDR0licWJfWjJYZ2NIRkxTclNZZ01FMC11dWdndTVkYlhFTDEtZklHTXdVZmxhenVYMkNmUQ?oc=5"
+    },
+    {
+     "name": "KEYE",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNXhzdnlMSllvMUQ3T0ZCUUVkYWRKRkp3YUgxN0o2QlF1ZWFKOHQxRm9CSXRadmtmSkdRMlZ4clpjUThxZ3c0Skx0SGJNa2E4TmxNOVBWUGtFQm1uOUJ2bU1STG9qaGhmeW0xUFZEaGZucHFEdk93QW5GR3MwT3dvVHJFU295MGYzeGFlOFJYdVFVYXJxOFdjdld2dDREVHlUZWtkNi1TNk5TVks5bUwzamI1a3A?oc=5"
     }
    ],
-   "updated_at": "2026-12-13T02:15:11Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -30953,7 +31221,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T19:53:26Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -30986,7 +31254,7 @@
      "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
     }
    ],
-   "updated_at": "2026-12-16T19:53:26Z",
+   "updated_at": "2026-12-17T01:23:12Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
