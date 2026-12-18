@@ -1,6 +1,38 @@
 {
- "generated_at": "2026-12-17T23:02:15Z",
+ "generated_at": "2026-12-18T02:08:18Z",
  "events": [
+  {
+   "id": "f9a8ba46dc846df0",
+   "key": "news:oc-fire-authority-hack-2026-12",
+   "category": "cyberattack",
+   "target": "Orange County Fire Authority (California)",
+   "headline": "OC Fire Authority hacked; officials say emergency response unaffected",
+   "started_at": "2026-12-17T23:31:35Z",
+   "reported_at": "2026-12-17T23:31:35Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Officials say the fire authority was hacked; the method is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "OC Fire Authority Hacked, Officials Say Emergency Response Not Impacted Voice of OC",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Voice of OC",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUhVVFZXV2poeHlSQVdZcG1BcGh2SFVDVldzME9EeE54anBOMHJzWnY2UXpvTno4dVY2MldOdFY4cEpYUkR2SUVhMlFyZE1MN1p0M1U0NVhxYXlDclFkanpicTBVZXU2eHo5VUVUQmNjVE1BZUtHMU0zRmhqWmNVZkplME1ONDBWMnVpVGVXV2JKTHJSQmRXQl9LTmtLTE9QVDFz?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-18T02:08:18Z",
+   "scores": {
+    "reach": 0,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 0,
+    "coverage": 1
+   },
+   "score_total": 5,
+   "severity_note": "raised to 3: critical system"
+  },
   {
    "id": "b1060b207d57fe30",
    "key": "news:abbott-data-breach-2026-12",
@@ -52,9 +84,13 @@
     {
      "name": "Anadolu Ajansı",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTAtYXJ1cXF4RzJJY0RxWmc2TkNrV2hJOE5nUU1xblVEdzRtUGhXdms1MEJWaXNHMFdjRWNfVFQ4eUlDY01lSzdXNjZWSkpwNU9Kc2FZU0d2RnNTX3JnckpEa0tUOGUtYi11amFxNko5S3ZzVERJb29VQldkTWxpQ3N2dWtJaEVrUlcwbnFYVkZjMFF6dmR0NWFkUU9hSVFqUGpZVTJULWsteTd3WWc?oc=5"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVDd3YnRIRDZVNXVycTNjV1ZBckFESUs1ZVl1N2hMUWxOcmFJa2E3Wmg1S0dHYmZxa0N2UWFkNGdObW9NSDNGVndzVGxpd1RvUVJoc2lFWl9BQ3N5YnFqM2lqR0I3WVhOSktIa3ZmNjk1a0tZWUlMYkFjVGEyc1d0dUZ6QVRLY1ZQa2o5RV9jTko2elF0T0pFOFZEWjdYUVZWSFllY1lyTk0?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T23:02:15Z",
+   "updated_at": "2026-12-18T02:08:18Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -136,9 +172,13 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZjRld1RVQ1NHVVgyNVZmZ0Q3cTNRaUlHOHhkTUJraWtrRUxacV8wMzFGYXYwMmNaWDhka3N6WVE2MjlYTktpa18yb1NxaFNKa3hsbXpsNGVZejNIUFhTdWJnSURvM0h4WXpXTFBCV2RGYy1aSEIwRXZKcko2NTFUdEhsMExWR0RNbmVfR2VuTlItTVI1eF9ZeXM0X0VWRTlIaENtUDZjOEtobHZ5b01oNllKMlh1aUE?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T23:02:15Z",
+   "updated_at": "2026-12-18T02:08:18Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -748,9 +788,13 @@
     {
      "name": "SC Media",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2NyR1Zqb1VDaXNFOVZTRVEtQ2VBaFBMVkRNd2otdGpWR1Vnb3czMUNjUk9LMGJ5c1pLN3JXV25qUG12cDlUcGxaTGRHZFNHT085ZXRkbzVnX1VPV3JwWGJxcmpYbzFCQWN0dzNXUU9fcGxoRlNiSHluWlhINUZwQ3NNMjQ4dURrN2NzV1luQjNMeGVmM3JGQ0NGZw?oc=5"
+    },
+    {
+     "name": "LinkedIn",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2NLYWZod29VLW8xalpvZGNXUWdCd1hBSVpmZEh3YUdsZkJSU3RJZzZSYkRhZkFMME0zWkxlcF8xVENicVVDdzVPS09pMWZGODljbVNPMDA5b29idGhEWjZ3ZEd1Y3l6Xzl3Ui01Q0ZQUnZrLTNTMzVqV0syS0lFQUtkOWI5cU9sdzhsNw?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T23:02:15Z",
+   "updated_at": "2026-12-18T02:08:18Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -1513,7 +1557,7 @@
    "ongoing": false,
    "alleged_cause": "Hackers impersonated IT staff and used social engineering to persuade employees to provide access; the investigation continues.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Alexander Darling reports: Hackers have gained unauthorised access to the systems of Melbourne’s Austin Health, after impersonating IT staff and convincing employees to provide access. A Department of Health source not authorised to speak publicly on the matter confirmed to The Age that this technique – known as “social engineering” – has been used in...",
    "detail": "",
    "sources": [
@@ -1524,17 +1568,21 @@
     {
      "name": "Claim Depot",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0SW9NbEI1SnZZX0hEOG1tMU80bVZRMWFNQldSZU1JbTkzd3k5UWd0NVJiTXprM3A5cUpYTzB1cnRCWTNJekNib3otbUNNaDAyTkN0ZHZ1UmNpemxEdXBSNHpwYy05c1NzVkE?oc=5"
+    },
+    {
+     "name": "FOX5 Vegas",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNl9oWl9SWHk1ZUZEc2hRWHF5bzlpR1ZyQzdzcDM1UnVGd2NjWWVsOFJ1b0RvOW9mOG9aUnUwWU4ydjVNcm9tTUVrSTk1ZXBpem1wSG5xdUVwdW9CTVpYX21DT3A3WXlkVjRpdFBwV2VqRXBGRmxPbmRLbzNPZkdKbTZZdEdLczZFeDEtOHRQV0FnN0VTVTNESG43elVHemI4Q21MdmYyVQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T19:53:26Z",
+   "updated_at": "2026-12-18T02:08:18Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -2056,9 +2104,13 @@
     {
      "name": "Beinsure",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOGQ1NkluQks5eERlZWpIMjNZNmlEUzhLX083S0xWRm11VzRiVmhVZEFtVnVkV1FTRkI2dGw3eWxWa1dhcTB6aVAzSlR1MVFHZnpZZmZVTEVoYmZLbkR3cXFsMWZaZkU1RVY1Q0dzRkNablltdUxEVG5sckxzUkxSRGdGSzFnOWtfNEE1U3BhajZLWkh2ZlQ2YlJiVWdGc1VlLVVFVVV3?oc=5"
+    },
+    {
+     "name": "fox61.com",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbU5kdERwcXh2YnNKa1VybVMwX2tSX2NyaXVpbTJJR3ltWXA1dFI3eWI3bXlTZWJvMmZUU0M0UjdsblYyR1Rfc3hKNkZXRmJlS2YxNnZpME0zemVBWUVZWGlpTkc5VnA0QU9scWRzUy1lNXZKUjBvdFh3RXk3UEplekRFYnlUTkQyekFxRzZCa1lXVTV1MDFnRUMwMVFLd1Y0T0VhOHhqRnNuNFhwdDNMZFE1RUNSYktIZ1h5OFVnU01XbHpUbnRlNWozUllzeTBxa3VXZXdRVmNPRnM?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T23:02:15Z",
+   "updated_at": "2026-12-18T02:08:18Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -2284,9 +2336,25 @@
     {
      "name": "KMTV 3 News Now Omaha",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeHR5SS1NMC1oWmVhQTVUVE5XdU85ZFRFS1VHNG9LWmJYeFBPeUFCNUp4ZU81YmgzRUswRTFfS2c4R3ZnTFMwMzFHN0l5OUNrZGVMa2J5VVUtYU4za3g0VHRBSE9Md2hjT3JmeGNGM0s1Yjk5aER0VUV5X1g4Q1dTWFRMa0NFaUZCYTNBWl9FRkdKVjZyRXNKY3VTNU1hT2tpdDhUc0dUTlNOYUhQb2JJWXlVWThGaUFlVnhOX195d0s1LVJ2bWdVRTJva0xVbG15WlRv?oc=5"
+    },
+    {
+     "name": "KSNB",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZYUl5SlpmVF8tMWdXWFpNVE80VFljTHY5bWZ0SXJXVGVwMnNwcGNfX2lraFAwUnZDMVNDZXpLVGtXMngxVnRJN09HbnVNQjhoWG5iZUx3Wm5ONHFRRkIxcmxONWV0b3hINEVhaEFNY1Jtc280eW1LajVhVkxyRzA?oc=5"
+    },
+    {
+     "name": "WOWT",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96TGp2RXJ2NHZPUE4xYU1iVnBNVnNObkZPSFItdWltamxMZzZrZGw1TGI5MFJVMHphTENEd3JWbmlrZTdmWUdZcTNfSHBMcXUtWm01dEtvOFNmYnVhUDIyZlpaVmRfTjFCT0dkZU9tOEJlSUtlMG9hTkJB?oc=5"
+    },
+    {
+     "name": "Nebraska Examiner",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVBJTjRzU1M0LXZoUEJDZG56QUVNVHluUWh3bDNmcDlBSld6Yk5kT1pXYTN4S3JwbEhmUDgwX1U5a2F4WmhVSVg1Zk02V2RpaUtybWVHd0J3UHU3WFRFYW8xX3dYc3lwblVDcUlDQmRtQnlmZW9TUzZ4aXZ5SXBpcjFOOUNIUkVlTlVYV3I2NkJhclg0TWV0UXY3NV96WGV4VklLck5YUUpvZ2NyT1NLMDNsRQ?oc=5"
+    },
+    {
+     "name": "WOWT",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNkgxOWlwWDdXOU9BZEFPMzVRYTktdUVfV2FISEJKUUt2OURiRVdYTDhpTHBvV2sybm9XSFNSZUpOaU54T0NCOFhGV1FNTExtQmpFNDVXSndURVNKdHh0MS1Wc19VdnpfWjRYWW80QjF4UmtvOWxMRk9ySEdvUGJyNVRLRDUtSV9tSGZPRWNfVVdjV0NrQkdxaTMtSdIBrwFBVV95cUxQV3VDeDF1SG1rcmVPQ3o3aEluZmxVNnFka0VuN01KZ1BKcVR3NFpVdFkxWTRMSktPOS1iQ1JkdWlOZTJENGYzQ0Z5TW9sTUt5Q2trelkwc0RQRzFJMmdXNVZlN0J6UG5KQVBfWDZTX0JTSUJJRXpqVXV0UFpBOVR0T1hpbFRjbWJiUnZUeWdlRDZ0SElHZVhRX251WDgxbW90VE45ZlFTRlhNNldpQWw0?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T23:02:15Z",
+   "updated_at": "2026-12-18T02:08:18Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -6351,7 +6419,7 @@
    "reported_at": "2026-12-09T08:09:09Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Under investigation; the article reports a nationwide outage at the bank.",
+   "alleged_cause": "NAB customers still face online banking disruption a week after an incident; the cause is not detailed in the article.",
    "attributed_to": null,
    "severity": 4,
    "summary": "NAB experiences nationwide outage Nine.com.au",
@@ -6380,17 +6448,21 @@
     {
      "name": "Nine.com.au",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1ZXQXJEdU4yVHZHbmQ1MHFiZDFJSktCcDAzZkpFbE83NFQwaFcxNkN2TTZ6ejdfaW8zb3JFRWN3LVdUcHdmREZjQkJyUUVBRkhWSnlGOTN3ejc3eGp1X2FOZkhCREhFOGJYMVpnTmMzUWNyNFBLQkpoU1JPOGpQUWowckZ1aHIyY3RzTkpnU2pGUUtZcENCeDd5UGxORDdsQ0lVQ1ljTEY?oc=5"
+    },
+    {
+     "name": "Yahoo Finance Australia",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVm9QdTA2R2xQT1hWYnBTbzdMMlVhN0pYanhVeVV1djhRYnJwdk5ZNEtmRmNzMFM4U0JUbzlqcDljTzhKTGNwWnNuR2dKZVMxYW00M1V2YU9FS0xuR3F3cS10N2lFbFFJZUhoa1g5VlIxbzdPaDR3M2NFQndxV0loSDMxdktzbEFSVHVvbk53d3RfbU1oTzRxamV0UnVmZ0I3N3l0UFNvc2ZibTFHYmFqUnMzaUtqZFpUMkNJLWMtWQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-11T19:53:18Z",
+   "updated_at": "2026-12-18T02:08:18Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
     "impact": 2,
-    "duration": 1,
+    "duration": 3,
     "coverage": 2
    },
-   "score_total": 9,
+   "score_total": 11,
    "severity_note": ""
   },
   {
@@ -7472,9 +7544,17 @@
     {
      "name": "Escudo Digital",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLURVZHNGWGRIWEMwbGJVZW5Iak1hYlFJakIyU1E2WDdPdHRFb283WW5waUxTLUF2d3ZUSW1IWmlTUUh4bFFHTC14NEhaYjhEVkk4Q2twdy1PVmF5RHRQYnZrd0RoV190WWN5a004SDc3N2s0Q3BtaFZiYWVmdWs1TlpnVzJ5Snp0b1hfbmx0dXJCSDl0bS1ua2NOY1JINHZwZXdtenNLeEo3RFJZRnhaUWdXMTlXeU9jMExqc19HVHA1WUE4aGFOS3ZWLXJEZnZ0TG9oSm1B?oc=5"
+    },
+    {
+     "name": "NewsNation",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWVNudWhNY2V4bm5ZWnVScHA1ZFRfNjNwUWtCTktQeXJaNVZfRVl5cnFyaGt2OERBeTJSNlh5eXo2MTFodjdDMTJuZHFaTFV4S2dtN29qTld2S2R5OGgtaFJodmVDLTVFMmVnRE5XYUJYRFJYS1JEQm0wdDlZMUtvdk93aDJUX05VMmFTeTFWOVXSAZYBQVVfeXFMTTdWZEZqQm9YeUhxWVU1ZVRpWnVMOXVOWnhVQVM4QXZoNkEwTWpDMEEyeWtaWTdlXzVsX1E1eGtsT0lwdXI5cmNOXy1WZXNPYXhtNFFBX2N5Ulgtbm82WnI5c0daalE3bTYyRVBoR0FzcHlScV9xbjRDc0d1Z2NiVi1NSzZ4M0JlMkhwYkpQdFdYZ3BwMzd3?oc=5"
+    },
+    {
+     "name": "The Hill",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1h0ZVE1RGJDcTBzS3VXczNLTHd5MldSRFlRMHRCVzJMMDhCUFVQTTdOYnVCa3NpOUhEcW9sc19IQ3pVRnExcjVJWU8zaVdHOHdXc1otRlRPYVB5THE2WU1GV1BHTHI4SHZiRGp2cEczVjJVX0FLM0JyTWpQbzhlTFVvMWdnMjZnX1FjSnBIT25WQm1PWlNOeDN3YVLSAaIBQVVfeXFMT3haZGVBQ0JPb3l6dWNrTHFFcXMwVzMxVUFIVmh3enZ0UklvcjJzZG5TN05SdUZvS19xTi1GYWt0a2duVEhjQmZhLUwwNTlfTGMzSW9yWWtkV0pGSDJHby1IWnNuYlpSVjhsMVpabjd0Uks0NVRBNE1Hd2dGQlBmcFpIbEwyYW96dnFzN2gtb2E1YXdXNzMyTUdvYTMtNnRSTE9R?oc=5"
     }
    ],
-   "updated_at": "2026-12-09T06:50:15Z",
+   "updated_at": "2026-12-18T02:08:18Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -32193,7 +32273,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T23:02:15Z",
+   "updated_at": "2026-12-18T02:08:18Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -32226,7 +32306,7 @@
      "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
     }
    ],
-   "updated_at": "2026-12-17T23:02:15Z",
+   "updated_at": "2026-12-18T02:08:18Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
