@@ -1,6 +1,78 @@
 {
- "generated_at": "2026-12-18T02:08:18Z",
+ "generated_at": "2026-12-18T08:29:13Z",
  "events": [
+  {
+   "id": "34fb41b47ec15dc0",
+   "key": "news:amp-third-party-mortgage-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "AMP (mortgage clients)",
+   "headline": "AMP says third-party breach accessed mortgage client data",
+   "started_at": "2026-12-18T03:47:00Z",
+   "reported_at": "2026-12-18T03:47:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "AMP says a third-party breach accessed mortgage client data.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "AMP Says Third Party Data Breach Accessed Mortgage Client Data Bloomberg.com",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3dKWGJETmJvTE1JZVZUMkljU2VPVTJ5WlRuODBZTm51YThrdXdFXzJsekJMM244bGpwNFBpaUxJQm5uLU9hUmhuVm5FbHVFOU1vRGtoN0VyNkt0SmhYSGNWdDU0OGtJRE1Ta0lzMk9lMzMtMHQtR08xaWpfSVNLXy1FYWhTVFduYUszUFB2NmVqOHRCSlhiY0ZKZWdJUGdRa2E3di1uMzdBUVlOSjNObGgxQQ?oc=5"
+    },
+    {
+     "name": "Yahoo Finance Australia",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbTBkLWwyb0o5Z3BmcUVXZ3RfM1NmTDRtLTVyMFhxYS00cXMtYnF3VTI4cm5RMjlHc0g2YTdNdTVoVHd3LVRnMUdRMEdvOTlncmc4emYtYXIxUHpvRGkzWENrY1pMcnZBWWZIZjBjaGdyUF9YdW5OZFFlMlU0SHJ6aUVmYTcyYXZiU1pJ?oc=5"
+    },
+    {
+     "name": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEI4cU9LWG1QcXRYZk1jWkNUZVoybnVocTRWbl9kV3FjTzh5clViSFZXSldYZVpCXzloY0JSNXZtNWdod1FBMWxMbURUN19CeGNjUGluY1k2TjY5SW5jTG1CRWRVRHY2SGxrNzRKZ1M1TDYweHBRMlhET2JhS1dIY2NQZl9nSHhJdkhZRGlqMFQzYW5LbTlyVTlVYUdqaTY4TWNXaDJB?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-18T08:29:13Z",
+   "scores": {
+    "reach": 0,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "369e04754fa7e6a5",
+   "key": "news:etoro-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "eToro",
+   "headline": "eToro allegedly hacked, data of nearly 500,000 investors at risk",
+   "started_at": "2026-12-18T00:59:00Z",
+   "reported_at": "2026-12-18T00:59:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "eToro is allegedly hacked; the cause is not yet confirmed.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "eToro allegedly hacked, data of nearly 500,000 investors at risk FrenchBreaches",
+   "detail": "",
+   "sources": [
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GODBXcFFoTXhLMVBla1ZuT1duWHluM3Zwcm5WZmZkT2JIRHJsZ1FzRmpueXVqb3ZGYjVOaDF6cFJtVV9qcUpIUzhuVkw5eDVkRVNaOEF0RDhFNXBfRkRwMHZJcTNTVE5SR3J0OE5Sb21HWFU?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-18T08:29:13Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
   {
    "id": "f9a8ba46dc846df0",
    "key": "news:oc-fire-authority-hack-2026-12",
@@ -232,7 +304,7 @@
    "resolved_at": null,
    "ongoing": false,
    "alleged_cause": "A reported cyberattack disrupted operations in three countries; the cause and attacker are not disclosed.",
-   "attributed_to": null,
+   "attributed_to": "Possibly Russian hackers (unconfirmed)",
    "severity": 4,
    "summary": "Polish energy giant Orlen hit by major cyberattack TVP World",
    "detail": "",
@@ -272,17 +344,37 @@
     {
      "name": "Anadolu Ajansı",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUZ0UjZRWnlLQnZEa2VOZnJTRnF0Q00wanV1UW1QcWJRYmF6d2VPcWZ3TmFvRnVfNmRNaXkyNzlYSUY5dmtqcVFnaTlsV19ZNG9oLTVuQXVaY1lxUlYxRHZfazZQZDRCQThtMGl5cm91aEtJbEstemJjbEYyRVo5TDIwbTlYMWpsWHoyd3llUnBFaE42RUNpR0p3eWlGZk43WUZlOF9adk5TRHZDRmtwdi1pTjA?oc=5"
+    },
+    {
+     "name": "dev.ua",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ETGNENzVHdEhjYmlIak9uMzlvVXMwc0pMTGx3R2RSMThQYkVtbi1WQ3JPLXNoQzlYTG56R09WaVUySFlDQlduRC1hMWlUdWZ6SkVLOEdWeTkzNUxoMG1ILURGOGtUZ0NCbnYtRlJn?oc=5"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNTdRRmFQR3FGeGZJblozS0t6N1NjcVJSR1FWaUVrVjZPbE9LY01NTTVDTTcwckdyWDNFaEZEM0xndDVDTDd2b3N4dlM1V25oel9fTnhBSWRZOFBrNmFXRTJWRER1X3VTNjZoMk5TaDZ1OXpIaFFqSFhjXzhsNFdJNVBlUjJJZlZBWjZmbk8zVHFPa3ZLVDEwcUJscW5xTFVUUWcwaE1Pd0hTNjFJRlhtQ3BiTlJYTUV2ZkZlMEJoaEFxSTAwc21LeldPSXRhcnFGS3FvanVoQWdKVE16bFF2MVNoWko?oc=5"
+    },
+    {
+     "name": "Euronews.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaGVBQ1c5LV9udURDdjQwS1pPclIyZm41bi1uX3gteUQtcG16RVJXdFJveU5uS1ROTHg3WGFCNS1FNUczNDhiRlhKbk4wUWthQURRMU96R2E4WlVXdzNzRzVIYzlLaHpfQXJtVzRQcDVZTUl2QjVVTEZxZnVNNFE2S3M3S0Q3TFF5bEVsdnFNY21SdExVV2IwN0hic0lVR2Q4ZFA0emRNemVUM2V6UTU1WVpDNk5UYVlKQWRaYVFB?oc=5"
+    },
+    {
+     "name": "Newswav",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNnFhOWhsOU9sYy1EQ1QyNUwxNXloa3VMeVJvaWN2QU53ZkE3T25XQzNyekhnS3diWEpoRWx3UWRSeFkzQTcxcFhjUUZoRnJUekE0cl91WVE2eVNxWEtxVEZhVEVIbldHUEVOLWhCRVJVRmJTLVBOdUpQdWxfbTRtd1Ezd0JoU1lBeTg2NUhSRlM3S2hSQUpHOThvUnQwUFJ1M2daWlFHM3hCVDNLSkM5WXA3aUJGLUE?oc=5"
+    },
+    {
+     "name": "energynews.pro",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa21TS2xRMWp5SFlKZmVfVUJYcmw2emxrOGxwS0laTVliWjE5bjVFcjQ0dEVtcktVZjVWQVB0SHlMNTQ2TDdzdjlPOHhSekFOTWk2V2I2dVl5d0tOX1hQa1pGUkJLV0RlUDVuZTFYdVpBNmo1S3RtZ2FCZkhnYmtoRVAwLWpCZUZ5aGRNUGtrQmkwdlgwZ2F5OGVtLUtnQQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T23:02:15Z",
+   "updated_at": "2026-12-18T08:29:13Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -1200,9 +1292,17 @@
     {
      "name": "Modern Ghana",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxZm5Od0RjMGhZaGNYSmw2TjJBTTVJSzBaSFdBVXVxRnUtWVN0anlRalFmaXloVFZqU0JuV3VDTEVxWC1xMzRqZ2dRNWVtd2dMTnNEOERZb3QwVXZpZkRz0gFcQVVfeXFMTTVFbW9vTXppRm0wZVd0aDFVbHJmRWEzYmRYSVlpcUJ5TERjWmRkQW9hczhDRUxmN0J6QWtiQXNvVkkydnV1Y1RxWTJxVEYtanpNQ2VRRGMxMzRCWHE?oc=5"
+    },
+    {
+     "name": "USA Today",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CYW8wYWpsLVNrN0ozR2pmRE9OYzVoUVVnZ0hGS2MxVWt3M0hKUU1GbThFRzFFS2JvR1ZQaHIyVE1BQXAtT3NYdVJvTUQwRkk5MGJuZDEyNm15by1KbEE?oc=5"
+    },
+    {
+     "name": "The Points Guy",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUJWYlVDb015aHhBeFJEa0RhQVMtaTRyMEVuTGtvakYwd1BEUTBIVzllY2otc3F2dDBKZFBLRmVoUDRobEhYbHcwTk9xSGJtWncwSXZIcTVqU3l1UGhLMzRCNTlzN3VSQ3VUNW9zZTR2U1RtT3A1Wi14RnRpbDRqVWhMOXk?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T19:24:37Z",
+   "updated_at": "2026-12-18T08:29:13Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -1572,9 +1672,21 @@
     {
      "name": "FOX5 Vegas",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNl9oWl9SWHk1ZUZEc2hRWHF5bzlpR1ZyQzdzcDM1UnVGd2NjWWVsOFJ1b0RvOW9mOG9aUnUwWU4ydjVNcm9tTUVrSTk1ZXBpem1wSG5xdUVwdW9CTVpYX21DT3A3WXlkVjRpdFBwV2VqRXBGRmxPbmRLbzNPZkdKbTZZdEdLczZFeDEtOHRQV0FnN0VTVTNESG43elVHemI4Q21MdmYyVQ?oc=5"
+    },
+    {
+     "name": "FOX5 Vegas",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNl9oWl9SWHk1ZUZEc2hRWHF5bzlpR1ZyQzdzcDM1UnVGd2NjWWVsOFJ1b0RvOW9mOG9aUnUwWU4ydjVNcm9tTUVrSTk1ZXBpem1wSG5xdUVwdW9CTVpYX21DT3A3WXlkVjRpdFBwV2VqRXBGRmxPbmRLbzNPZkdKbTZZdEdLczZFeDEtOHRQV0FnN0VTVTNESG43elVHemI4Q21MdmYyVdIBuwFBVV95cUxQZjRkRDlQWEZUc0xsZkM1VXUtVE5lME9MMXdoaTNfb1BSaTFVQTZQaXhTQ29HQjVPWGJDVGRmX2V5WHFOSHhqUmxQeTFVN2VXZFVlNm1hQjBrd19WMlBsNnp3Zmo1QVRrVWhweGVNbzUzamIyNHZiRHJ6anhUd3JlOTRBTWdZU1pxUUNBdHVrQngwMmY5c2dFQzdJa29tV2kzWE1qek80Nm9ERjBQMGhQdXRiS1dWaWFtQUw0?oc=5"
+    },
+    {
+     "name": "KTVN",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWGhjQVM2QXpuc3lCU0JLZWtiLXFtNk03T1FuWlZYLWhRM3pFT0pqcDY2ZVdsWEM3dDdHVUNmZkNhUFlPd0FGemo2emE5UlppeWpiajMwNFpxRVRoOHBqUVRSS2M5djRkN1AtcFhXb0xFeXdxVm9hUHdqaU81U0lJWjRXQWpLM2hlRUdCWV9iS19Vc092ZFVCdGpDMHhWZTNfU0kxQXZzRDk5Y2lKdGZYa0ZUQUJ1eWFWbkR6TmY5OTdOTjdHakZuVzhLcHhiY09KMndkdnZVd18xTWJWUE5EeDBZcWJEWlMzaVViRVdlcTlza28?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUhCWjU3b2RWOGRrUURZWVpySU9hVXVZdndhOWtyMjUwY08tNXlNdmtrSi05LXphOGs1ZHpqWGJpTXo2UEpIbmdCTmJBb1V2d2xHQUktY3ZDb1ZTekRBTFdyQnBvR2dXZUt1akdqQmhsSHBwdGE4YzEzdEt6X2w1TEw2b3p0R0drQ1JUeEcxTHVhWTR0?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T02:08:18Z",
+   "updated_at": "2026-12-18T08:29:13Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -2108,9 +2220,13 @@
     {
      "name": "fox61.com",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbU5kdERwcXh2YnNKa1VybVMwX2tSX2NyaXVpbTJJR3ltWXA1dFI3eWI3bXlTZWJvMmZUU0M0UjdsblYyR1Rfc3hKNkZXRmJlS2YxNnZpME0zemVBWUVZWGlpTkc5VnA0QU9scWRzUy1lNXZKUjBvdFh3RXk3UEplekRFYnlUTkQyekFxRzZCa1lXVTV1MDFnRUMwMVFLd1Y0T0VhOHhqRnNuNFhwdDNMZFE1RUNSYktIZ1h5OFVnU01XbHpUbnRlNWozUllzeTBxa3VXZXdRVmNPRnM?oc=5"
+    },
+    {
+     "name": "NBC Connecticut",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMm94dXpzX1hLc0F1X2J6cG51Y3pQX1pLeXRwSGx3bG54aHZhR1pnaTVCTlR5R1pRNk5sZGR6MUxUQW11dGNhLVZxOHZ6YzZUbFdiQk1jOS01R2F0ZkhnaTZ0Z2phLUsyekhkM2xwM0xwa1h3MWQ5MUlqWnd1ckZXS1c1THFZelp1cV9UYmNnVVJCRFdVYmh2bTFHd0l5LVZGZHRnYkl2RDlfWFBUR2VobjIxV0c2Szh4c3JOaEtpSzBVR1FNRnJOVmR2SXoyVDcwUnY2dkZEQ3rSAeABQVVfeXFMTXZZOFRQOEg0VDBzR1RMTG01d2QzTFZreVJGdFhOamt3dG9xc0pOT09WRHAzRFl3MUwzTXdwT1RGc0tWSEw5NzZMUnF1NUJLQlc5aVp0anN4MXFLWVliUFBIdXhDbVRvYzFWZ0xrWTRENFNFcnJWazI2N01JdFotZ190Y2VDM3NuOVlyRmRwVkVvM2pHTzNXQllVNlVfM2ZMTGZTb2dCX2dRMVNWbWhyRUJRY19lUFhrS1FMaC1uMXFsVmtBVzNZWGZmZk4wWHQzdWxyOUR2NnVOM1Fwenc3cmc?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T02:08:18Z",
+   "updated_at": "2026-12-18T08:29:13Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -6452,9 +6568,13 @@
     {
      "name": "Yahoo Finance Australia",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVm9QdTA2R2xQT1hWYnBTbzdMMlVhN0pYanhVeVV1djhRYnJwdk5ZNEtmRmNzMFM4U0JUbzlqcDljTzhKTGNwWnNuR2dKZVMxYW00M1V2YU9FS0xuR3F3cS10N2lFbFFJZUhoa1g5VlIxbzdPaDR3M2NFQndxV0loSDMxdktzbEFSVHVvbk53d3RfbU1oTzRxamV0UnVmZ0I3N3l0UFNvc2ZibTFHYmFqUnMzaUtqZFpUMkNJLWMtWQ?oc=5"
+    },
+    {
+     "name": "Yahoo Finance Australia",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTF83Rm9XclhnejhSRFk5cEhLZTNJMURkS1Y2Ylg0TDdINTkzclh2WUNONFR5ZEl1NTN5QVNWT1JlaTd4cUFucTkwZW5LVUxVc3REc3lOTlBPV1d3WDVHaFYxc2FjT0U2N0RrVk5ZWXY0YlAyWnM5ZU1tY2pVYy0yTXJ3UF9oNHlZaWx0TUNhdWZNcVNwTGk0VG1nT2xFV3pUbnREN0doTV9JWlgwS19nZlZoMFZOQjhVTXc?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T02:08:18Z",
+   "updated_at": "2026-12-18T08:29:13Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -6771,7 +6891,7 @@
    "category": "outage",
    "target": "US FAA air traffic systems (nationwide)",
    "headline": "FAA router failure triggers rare nationwide ground stop",
-   "started_at": "2026-12-08T13:45:45Z",
+   "started_at": "2026-12-08T00:00:00Z",
    "reported_at": "2026-12-08T13:45:45Z",
    "resolved_at": null,
    "ongoing": false,
@@ -6816,9 +6936,13 @@
     {
      "name": "KATV",
      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPT3JoZl83bEtkMTVzX2FVSFB1STJZUktZM2VfMGxFYVdYNDIyeUY1TTlqWXdjRjllZXNOTkU4QU5VaVJjb0w2NGQwYllKZjhKVVh4U1MxUGdlNXRmSVRPVVp5SzZrTHJRazZhOEZlMk84d2QyOEVlT25TVnBkSy1zajQxLWtkRFBnV2wzNV9IUHgzMkVEU3I1djRPd0FqMmVmVEZmaWlIYnpnQjB1amtaX29EZndmUFpYTTlVdWlJa2pBSDJNbkR2TENENVZBdlF1TnhEcnRtRTBGbDlVaGhCMkhLdG9Nc2JhVXh3T3k4YjJqdDhzbktBczlhdE92YlRHS2ZTMlhmeHhRZHJvZmtOdWpOVkgybHdqWXgyZlFlOGEwZXhHSi05a1k2UkZVUU9feEZYcUVoaVhUSlJHeXJTLVkyRVVtVTE0WGlMbzV2NWpPZHpSb2c?oc=5"
+    },
+    {
+     "name": "KATV",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZDJKckJLV254SWlvcWp1d3poTWZXQXJTcjFGc2JUM2lLOS1XcldFZFJkcFZqeFhDcG13dFFKVHFnejFYV3RRRWtoTWhOT3ZJTWlFMndTX0tvV1VydmxjN25RUmU2SGxsSktlT0FWTmdFTmppSGVVa0U3Zlh6QmpWUFQ2S1dfZGVwckJINFV4bGJTaUhMaWZRdmM0dy05NGY2amVkbVBBMHhBNlFlOWtJQUR4TllmVm04MHdVd1llcnNRdm0tQ3JtQ01haS0?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T23:02:15Z",
+   "updated_at": "2026-12-18T08:29:13Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -7080,9 +7204,21 @@
     {
      "name": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcm45bmZLVFJQQ19IS3dPRVJrSGV4MEpVYkN0Q1cwbnp4SVh3UjVhdXVpNmVCS2dYR2pUZ21UWE83bUJkUU0xQmoxejlQRTNTa1EwNWF3WnQ4ZEJ6Y25ndTNkVTJCdEVYYm1zWHJjQV9BQVd1ZE15TlVNaXI0QVYyaVFqVlR1ZGVtQlVfOGhlTE03UUlXQVVtemVJQkpmQ1dRZVloZnpiMDZSR0V6MnhtY0lKY3FSV2NfTTFfT3pRUGdaZi1odXlZ?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRkoyTS05bGlTcEk1WkoyLWhDUDFpU1ZjUVBkVVhlRVB6dTFEemxuZ3lsWlRSZC1mRTZEQUw2Tk51azJOanp0YmtIdHZjTkdZZ3NXTVllMFp5cmNfc1A4d1pZUllCQjVVWGFQMUNIU3dKUmlwUi1saHpUM3VuS1pZNkRDeVZ3bUZJYUs3VXNkWHhtckpaaWMtalhtY0lXRGJPZ25vYUh5NE5QbVk2RTNiZ0tVSGxfZ3ZTaFpjM0hVY2ZqS1BsX240?oc=5"
+    },
+    {
+     "name": "Fruitnet",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1ctX0lfYmlfMzc5Y2xNejhKTUlYeTcyeFIyTnVxYk1Ud0FobXJUdExuVTcxZVVWYVF1b29KZG40dlNrZ1JZS3lQUDdkU0pVSm9KT3JLaXY3b3Y3OEZ5anZTMU5ySG02X2hIY0wxY0VFVllWeXRnVkd3cWt1S2dvck5HQnFBMGd0NXZDRUstemNnZHVRNHZBQzlJN2ZVZUU?oc=5"
+    },
+    {
+     "name": "DW.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR1FJRG1waXlvb1dYSWlHRGtrUkZpa01FdV83UHRfWkphS0lUWmVibkZTeEY2dWVSNGdqZTdyd05RdVNVMmpCczBZLUhuWi1CeXpsNXBwY1BrSk1zSHdUMFdxZjg3NnhHbTNqMjZyQkgtbm9OOGVEdEJQUHk1aVdnU2RRLUF3c0tzZ18yQUxORVQ1eHRZcEVFdGFYRVpXMTdfODU2NlNB?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T07:43:26Z",
+   "updated_at": "2026-12-18T08:29:13Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -7552,9 +7688,17 @@
     {
      "name": "The Hill",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1h0ZVE1RGJDcTBzS3VXczNLTHd5MldSRFlRMHRCVzJMMDhCUFVQTTdOYnVCa3NpOUhEcW9sc19IQ3pVRnExcjVJWU8zaVdHOHdXc1otRlRPYVB5THE2WU1GV1BHTHI4SHZiRGp2cEczVjJVX0FLM0JyTWpQbzhlTFVvMWdnMjZnX1FjSnBIT25WQm1PWlNOeDN3YVLSAaIBQVVfeXFMT3haZGVBQ0JPb3l6dWNrTHFFcXMwVzMxVUFIVmh3enZ0UklvcjJzZG5TN05SdUZvS19xTi1GYWt0a2duVEhjQmZhLUwwNTlfTGMzSW9yWWtkV0pGSDJHby1IWnNuYlpSVjhsMVpabjd0Uks0NVRBNE1Hd2dGQlBmcFpIbEwyYW96dnFzN2gtb2E1YXdXNzMyTUdvYTMtNnRSTE9R?oc=5"
+    },
+    {
+     "name": "TRT World",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0dmVKMWp3OG5nLUR5Z1lLanZUbmctUG84MElfRGpmdzNGZmVld2tHekhSdkhqTHk3NnhHa3ZramtLWVFmSmVkYjExaTBMMEoxYURnbzBad0g?oc=5"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYN2ZYd0ZfRUtubG12Y3V5c2IxZHAwSWxFd0wzVVB3SENIREZ5QW1md1pjeVc5Y2h2ajFRV2k0RmJ1VnJ5N0I4aHFYc3ZHRmEwY2RXQUFXLWVkRkJReWxj?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T02:08:18Z",
+   "updated_at": "2026-12-18T08:29:13Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -32273,7 +32417,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T02:08:18Z",
+   "updated_at": "2026-12-18T08:29:13Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -32306,7 +32450,7 @@
      "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
     }
    ],
-   "updated_at": "2026-12-18T02:08:18Z",
+   "updated_at": "2026-12-18T08:29:13Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
