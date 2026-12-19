@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:13:02Z",
+ "generated_at": "2026-12-19T02:20:41Z",
  "events": [
   {
    "id": "70018f1340c636e9",
@@ -7,30 +7,34 @@
    "category": "cyberattack",
    "target": "Belgian tax authority",
    "headline": "Cyberattack hits Belgian tax authority",
-   "started_at": "2026-12-18T21:57:44Z",
+   "started_at": "2026-12-18T00:00:00Z",
    "reported_at": "2026-12-18T21:57:44Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "A cyberattack hit the Belgian tax authority; the method is under investigation.",
+   "alleged_cause": "The cause is under investigation; the article reports a cyberattack in which data was stolen.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Cyberattack hits Belgian tax authority Macau Business",
    "detail": "",
    "sources": [
     {
      "name": "Macau Business",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14bXFQTjdlYUx5ZFppZXJRWEVuTWpwVWM1dlhkQlJIeGZ5czBQeGxpQ2xjcm5kYnRlal9JSE0xb01EOXByWmFDd3NZZlJERmZEZ2ZsZFk2U2VrUm1fVHRfN1poYVpYWFpHREczNlBlNFpmRjg?oc=5"
+    },
+    {
+     "name": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeUJ1UnZLaUNoc3ZvOFJUVUhXWnVtR0pENmRvNkx6SExiRjlVMG5vRzdURlp1X01oQlFlbXpyMlBwcVJMczRETHFXRmc2dmlJeDBZRm03eGl5enRJdVd4S1dTTFRmSEdJZ1Y1bkNtWUxKdjliZ0VXWXk4THZIXzZtWEdlUU1ocDh0VVh1R1l2SmdtZFlJQnFUdFBkTW9feWdR0gGfAUFVX3lxTFBLRVIwY3YyNllhcm1xNE44TlBicW9sdVZBRl9kWTdJR2puLVRVcTVFQjhlMHcxSGg4U0Nsa3lJXzBtY2dLZC1HMWRwakJSVV9fcERER0xOM1V3REpPby10TGxPVFRVWGhzSEZjbUp2SW4zSXdtSGRXZmo5aTBBMVJQYmxFdzhGZV9WTkxMczJRZ2RBaFNiUHY2b3plNTRjMA?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T23:13:02Z",
+   "updated_at": "2026-12-19T02:20:41Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
-    "impact": 2,
+    "impact": 3,
     "duration": 1,
     "coverage": 1
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -151,11 +155,11 @@
    "category": "outage",
    "target": "Miami International Airport",
    "headline": "Network outage hits Miami International Airport baggage and operations",
-   "started_at": "2026-12-18T18:35:00Z",
+   "started_at": "2026-12-18T16:52:43Z",
    "reported_at": "2026-12-18T18:35:00Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The airport says a network outage is affecting operations; cause not yet disclosed.",
+   "alleged_cause": "A network outage reportedly disrupted bag check-in at the American Airlines counter.",
    "attributed_to": null,
    "severity": 4,
    "summary": "A Network Outage Knocked Out Miami Airport's Baggage System on a Huge Travel Day Howl.link",
@@ -180,9 +184,21 @@
     {
      "name": "Miami Herald",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeFZQUTllQWFzMmlhb3VwVE5JNVBTY1A5ekZlZGdKMEhkUW5TdzVmUktSX0RSTkU2alNEMTV5Y3drMERKb0w4bE9RZW42UXlrSzBIeEQydk5DeU10Y0hzTlZyX1p3dFZCdTQ3bGJReDJuZ2xuanNFcXJSWHlMalVlUy1iOEVDdDBE0gGIAUFVX3lxTE5Qal9rSG8tU2NUUUFPMWMxLUgzZFBrR3UzaTJqR3lHYjI2djdHUXNMNVQtYmY2SkhWeWRodHppdzRTd0s4S0l2S25fNUhCYkxxdDJScEtsV3VTVEljWmhVdko3bXZqS3BickFxZUdqOGU0SjJpT1o4X0Eyd1MtVFY2cnhoejdVdW0?oc=5"
+    },
+    {
+     "name": "NBC 6 South Florida",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYzJwWXZUOTVTdV9MaVhxMnVGa0N4Z2MzNkJWT3pxTDE3NFZwYzRjZi1pOVNYUkg3TjVfQnp3Nmg5SUJpa2dxM1RuWkpKYlV6LU1CWElia3dCUW1fVGx6YmZDZ0ZmZFRaMjNrSDZYaVQ5LTI1MGZuNXJhWlFnLTVTZnBoeC0xVzg4QVE5YjB3bWp1NDI4TlVVXzEwWk5vYkZpci02YWhZZnRwUUVRbjhrZXVlWnhJY1dKakdBRXA5TEjSAcgBQVVfeXFMUGNjVGhQZUxNMW5Ia3FVaWtYQkNnNzRlaW1RVEVUUC1SMWpoRjl4eHN0eGdrZUtnUFdsZ3lFVnJaTE0tVkk4ZVVBY1FaNmlGc09CVzFaTGtiMnBTTy16b3RZaEhqakJqTlp0cmNyNDJvemZSa3V1dTlKZG1lczU2TE16cmRyQW90TkZLeUV2OG1YUi11T2dVUE03TzJXS0NWallwck82MU40RzU4YmxKRjBsWDZKOXdXOUVQUURVTFlrQnVSMFEzN3E?oc=5"
+    },
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTGRFWnhHZ0VBVDN1Q2hzcW93MEEyVFlBMHc0SHI1eXdiZHJlZnF2d3p5U2hKUFVHVmxBdXVNcS1mUE9NLVNtb3JFRGV5UzZ4cVRJdUFkMWx3bXpMNG14Rmd1N2M5bGJab2ROdlZUYWVCallhNVlUU3J0eTB1MUdmcl9HQWNLa3VmdVJzMnJFQUNBX1VBR3FTeVRRaGtaSzY2MnI0ZXNOOG5LRHVZWTBiV0VQZzcyNFY2M3VkUzRpbXZwbmFNYVpQdzI3YXZuZDNC?oc=5"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObGFWd2Rhd2U3Vk8zcWwteXF0WVc1Y0RnTjQzRHZBcUhDUE5aZzZFMUdCLUVTcXM2bWN5dlhtdHVQenpnd3NBbWxUalhWNWVpM3pNX01RRUlmQ0xudW92b2pESDVxOGgzVU52em1RYjJVVVo3QVZkUFF4b1VodG1ZVEFUS25fa0JwclBMZ3FNWWRub1BtVUMyZkQzMmtrOEhmMk9UUUNFV1JKSlRxSmpMR2ZFLWozQkYxTDVkQVJ1cXdBT0pkeU05VA?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T23:13:02Z",
+   "updated_at": "2026-12-19T02:20:41Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -228,9 +244,13 @@
     {
      "name": "Bitcoin News",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVzZMTzZKSG1QRklsNjFLSThvdHhtN2NqcW9MRjdYcENBZm1id045VnktcVp4UzBIMXZjeWFpNWJGRkVhS1BfZXpodTJLbjBjaTJTa0gyM2d1ZDhrNU9kOE9sWklacng5M2dRNlduTC1xR2dPRHF0V3JrRDRuSFBUZWtaWkp0UzkzaTdtSndpMzRNQ0w3SG9WekxhME45RVppajYyeDByWERpSzNGQzgxbXNYOWhVQQ?oc=5"
+    },
+    {
+     "name": "CoinMarketCap",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGdTaTRhNXZ6VDFPQTdBMDZxNEItejdNN1B1cUlMX1UyQkJiMmplT3BjNFpDeF9tYS0yOHZmX09VQ1dmNzI5eVZGU3RVX3Vfdm00N2hQYXk5ek9EdzNpd3dQZ3dWRUwwZTZSMVVGOFlmeF9MWHVrVjNreXBIR3JITFhSR1ZHRzBGWkM2NE1aT2NUeVVack80?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T23:13:02Z",
+   "updated_at": "2026-12-19T02:20:41Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -531,7 +551,7 @@
    "category": "data_breach",
    "target": "eToro",
    "headline": "eToro allegedly hacked, data of nearly 500,000 investors at risk",
-   "started_at": "2026-12-18T00:59:00Z",
+   "started_at": "2026-12-18T00:00:00Z",
    "reported_at": "2026-12-18T00:59:00Z",
    "resolved_at": null,
    "ongoing": false,
@@ -548,17 +568,21 @@
     {
      "name": "Cybernews",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZEVTNXhMejVxMVpVT2VBZktyLUlaU185ZWlFTUZOTmdiejA4Vnl5YW9zazFmc3BHXzZrUTR2QVB1S3ZxTnkzUlQyNlNCY1V4MnJjNUx4TUVsaGczSmlELUFJXzduWXB2NzYyOGc4SmdacWppbkNhUk4xNVJtaWI4Sm9VaDZaT195?oc=5"
+    },
+    {
+     "name": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY3RTUjNjOTJvTnlXcE41c3Z4eGo5VEZqMmV0TDJIU0kxQzZyTDZucFJXVXI3d2FQOC01eTM4TFFiX0lTeHo5Y2wyeGlhalMtUXdzbUNiMUNrWWl0b0JWR2NmVVNBV29LTmtFZ1ZQMklzdG0tMHdCNDRxTVNUV2NHMzJIUGpIWkRVejdxcm5sdDN0VnREOHVNelBGVQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T15:16:43Z",
+   "updated_at": "2026-12-19T02:20:41Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -1152,9 +1176,13 @@
     {
      "name": "7NEWS",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRmo5STBDRlo4a0FSc18tZW1GRGlUR0lVczA2T0daeUktdXdjZkEycXdFb2cwNEgtS0lzZldMY205RnZNN24xdkNGbndlV3Y2ektLSGRkcnlGcldxMG5EZ2k5WlUxbTI1TklCbVFqdXpWRXFuWlIwcVVLbHVLckVTSWZwR016MWRlVGdxdzQtQ3NCdU45UGI1Wjlqelp5NFdVSVc0Y1lndmxqbEZoYmQtenJn?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T23:13:02Z",
+   "updated_at": "2026-12-19T02:20:41Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -1976,9 +2004,13 @@
     {
      "name": "KELO-AM",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUh3eUhqMkxsOGhIWHJQV0JUejYxdzJBYk5qT3Y4VFB0QW9idnFWSXNPM0xJZHdiU2owOFhrWGhlNW02d0pETFAzMGRGTEdLSTFoamZkd0U0TUJSLWstSk9EZTAwNUl3LTVpbE53TUVoUWN1UUJpRVBVMXVVcGxVT000YUowTk92dUMtTFpzQ1dKSDRGQVo4OWd1d2UxY0E?oc=5"
+    },
+    {
+     "name": "KVII",
+     "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQVE9uUU1TamM1engwYzNvbmt2Ni1EZjNPQzJ2NkNIeXJtLWZVbUszQmF1d08zNXozYjlFQURrQkJrUTJlR1dNazhjVGp0Q0ZmdE9XdzAyNnBJaS12V1BUdnRiVkxpNTZsQU5pRElkUi1Dbi1pc0NKREJyQTZsZ1diSHNtdnRsQ04zZjc4NXNnVjJ6LU9sX2l2NFVYWjJpZ3E0YTY5QnF1MjhaakhSM3dudVk3VlpMX0V1QWk2OFpfZ0xHUkZqS2tkcWNDQXFlejN4S2ZpTFl1WktOR0dUVUhRTjdyTzFPaElBdDdwZkpoN1JYYWdlMTdBX0lWUUZSQWN0WlhSSmVULTBxR284MV9WYm5idGgzYnl4My1lUEVYcmVxLW1mUHJyemd0UzBDT1kybFZNZTJqVGVyd3VmcXhSMWJkaVdGem5rTkhrTkdiTU5McThEMzlkTUZmOTBkaDktenREN01BM1F2eEdaT0E?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T23:13:02Z",
+   "updated_at": "2026-12-19T02:20:41Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -4988,9 +5020,17 @@
     {
      "name": "KRXI2",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEdjWFlwZW9zV0thUmFKaEFPZURSdWs4MFc1WWh1TG1CdjI4YjJRYUxjejQ1bC1iS0Zna1N1Ungwc3BGeE1sZnZhc045cjIwZ3J1M0VsRHdCdDlrZzhJcGkwR09GU3ZzUkRLSW1UWUlDamFnblhHem1BSXZTSkJJdjJFaEs1aWlrMGZ6a1ZPMXloYmVBa2N2ZGxmcnVFd0VYUUx3NG9EbUV1SlhVd1lJWUIwTQ?oc=5"
+    },
+    {
+     "name": "Delco Times",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKR2kwSHRaN0FiNDN6Z2k2eENwN1VuR2dmY01pSWpYNUZoWERELVBQaE9zM1l5U19tQ1BqVmpYa3gtR1JsRlVKUHR1eGZyVDF3X1E1MUF3aVo3OEJNRm9FZGJ0bk42NHMwQkQwT2Rwcm5jV2pmV29yU1hEdTY?oc=5"
+    },
+    {
+     "name": "Rockdale Citizen",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQeFpnY1VCYm9XQjJDTUxncTJMZk1Jc1pCTEhaaDJuZnBpdE1KWEVCY0xSbFVBZUNNbU94dmJnVHJXZ21kTGg4Sm9sT1JHUHVLZTBKYUNDTktNWkRMV2FOa1pmNWJPc2pWaUtGTFVuUUFtRjg4Sk9Nek5hcE1NMGFuZEJ1LWJxR09kUUxPcUpWR1NFbU5jVDVoaUUtMUhrUkVpUUNHOEh5emhnci1mVDdCSFZTTzN2RDB4a1pMaUYwajVIOGN0azNqY2FTYkUxQnduUUZwUjNUNnJOS01FRkFmMURhVVVWdk5LbkNJNk4zVkZMZURmVzJxR2V4TzRXWDRRaUNrRjY3ZGF1WnB1?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T23:13:02Z",
+   "updated_at": "2026-12-19T02:20:41Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -5784,9 +5824,13 @@
     {
      "name": "The American Bazaar",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmlkXzVvRkF1TEpaQjFyYzY4U3ZXUXY4bjNFT1Z2OUE4SlBpU3V2cmFGMlVZRFQ4UUVVWE9UOVdzM3lDNEdkXzBlRkdnMTBHMzh6OGZEc3lPRldyV2Q5OEcyTVV1Nm1iYlY1R3VhM0llaXhUV3paYW1HTHBjYzdxUjB0NEZxUERSUW4tREFtYWlnenUxY1pyQ1I0WmRCSVdaVXVwUzVySHh2Sk03V0lOTzkyS0M2dkp6Z1RDa0ZWMA?oc=5"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUJQc1hhYXFtYjlJVU40Y1JTUEFGU3RFZlFXWnBWWFQ4ajAzOUlpVU4xbGpnQU9hMVVOY3FkZURER0lwM3JZbkE2QUVQaDAzUFJsN19Nd05QRWZuSnFUWVRwZE9rcWg2dTZRRUZnakNESFI5aTVOTENDaThldVFMd0UyNHR2d3RYTEM5QTZyeUVHWEFNclBiTjMwQQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T23:13:02Z",
+   "updated_at": "2026-12-19T02:20:41Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -33241,7 +33285,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T23:13:02Z",
+   "updated_at": "2026-12-19T02:20:41Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -33274,7 +33318,7 @@
      "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
     }
    ],
-   "updated_at": "2026-12-18T23:13:02Z",
+   "updated_at": "2026-12-19T02:20:41Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
