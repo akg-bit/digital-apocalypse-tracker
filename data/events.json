@@ -1,6 +1,70 @@
 {
- "generated_at": "2026-12-19T18:39:11Z",
+ "generated_at": "2026-12-19T21:45:51Z",
  "events": [
+  {
+   "id": "814381bf2166eb8d",
+   "key": "news:red-es-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Red.es (Spanish public digital agency)",
+   "headline": "Spanish agency Red.es reports cyberattack, says no data leaked",
+   "started_at": "2026-12-19T18:47:41Z",
+   "reported_at": "2026-12-19T18:47:41Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Red.es says its systems were hit by a cyberattack; no leak of personal data has been found so far.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Red.es also reports a cyberattack on its systems, but assures that for now there is no leak of personal data El Constitucional",
+   "detail": "",
+   "sources": [
+    {
+     "name": "El Constitucional",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcWRCaERMNHdaem5wNGk3WWRKLThRelQya0lrWUxwajQ0dHdZM0FMZzRXZFNSZThfRDhfWk8wS0pkU1ZnRVlPQnM3Skl4SS1nb1JLRjRQZ1hDMjR0eGtwM2h2Y0JTM3JDRnpCVHRGQVo5bEJwZHhjNjlkYi1mMzVjNDhfUUZXWDJSaC1KX3doY1BnNlRNbEtVVEwxNGc3UDUtXzBPakNVa1VsUmVDaXRpZFFDNllabGkwUVdZUy1vZG9CQ080NEM5VlFsSm1GQ1M4S3pMOTJlTzQwZnZ6VERjaXU3N0UxX25JT1lLNFVzV1NsZERNaE1iZndDdUJoMnJLdDVNZW92WVdoLU0?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-19T21:45:51Z",
+   "scores": {
+    "reach": 0,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 0,
+    "coverage": 1
+   },
+   "score_total": 5,
+   "severity_note": "raised to 3: critical system"
+  },
+  {
+   "id": "2bc2b41111df51c3",
+   "key": "news:hmrc-data-breach-8-5-million-records-2026-12",
+   "category": "data_breach",
+   "target": "HMRC (UK tax authority)",
+   "headline": "HMRC data breach reportedly exposes 8.5 million records",
+   "started_at": "2026-12-19T18:27:04Z",
+   "reported_at": "2026-12-19T18:27:04Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A breach reportedly exposed 8.5 million records; the cause is not stated in the article.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "HMRC Data Breach: What the 8.5 Million Records Contained Gridinsoft",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Gridinsoft",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JLUIzN05WRTJwcjdlVS1JTkZzMFhZUmk5MWFCaXRDcS01bDNMUWJtc1VDbTRneUlRSDM3LTN2ajlhRlkwcEpZdTJiVUFMRVJTcGVIcVM4Q0lBcjJlRVNXWjdEcEdIUQ?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-19T21:45:51Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
   {
    "id": "d403d972174bef79",
    "key": "news:nevada-health-link-data-breach-2026-12",
@@ -85,7 +149,7 @@
    "ongoing": false,
    "alleged_cause": "The FAA says a radar outage forced a ground stop at Los Angeles airport.",
    "attributed_to": null,
-   "severity": 4,
+   "severity": 5,
    "summary": "Outage causes ground stop at LA airport Breakingthenews.net",
    "detail": "",
    "sources": [
@@ -244,17 +308,29 @@
     {
      "name": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMm5aYTBwaEpLSmlEWVNLMm14ZEZ2V1BjTlZVVUlFYW5WQ3EyRHJqVk9mckRZREtJNi1sLURpZTBjU01LeEg0OWtIb2c3Skg3X3hickZ1bV9jZm1qOWstUXRmaUgyRWZWdjRGZzFMWnA0aXZGTGY5SnpfcjlhYUVaVnpMbFFpbElFVml0WDhBbmYtRzFtVkp3?oc=5"
+    },
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSlFJcEhJdVRyQjU3azhpODlud2RENDJHdVVSVURBN1l2RXVEUHBDd2lCanN2VlhPZjVVZXQwVnhORzVUTVU4MUZxV3RmdE81TmRvam42d2ZIMFk4Q3NVaFBDRi1mQWJTTDA3dVdxclhVYXgyV0pieDRxcWJsajRYS3EzRFJkclgwaTZnc1FLVGd1ejRUY0UxMzNYUlpfbnF6dTg3a0JINEVFa3pJN1duMWQ0Vy1PVjZ2YkRoYmJoZE0?oc=5"
+    },
+    {
+     "name": "Eastern Progress",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOW9wSjVMQ1dYbkVlZjlTd1prMEd5N0pPVkNkX1JfU2NHSi1CMkh5bnplcXNtbnpYbWpYeXRYWll0aWgzaFlVSTV1ekE5ZWdPU21XcXNCeXh1RkNVbjV0Q2NpVUxvMDlwNk1qZWJ1UnRSMEl5M19zV2pNbHdtLW9VZ3RNRTM3LXNUcFNBOUhURVhZOVpaNHVOdmhiSXpvbkMwNENmREtua1U1VmVobTZleS1acEFSLXUwMFRwWFpQVDFlTDlQQVk3UGh5eDJQSXpSLVVKdmxrX2JlYkFYeFRIU0tpMGdHdEk?oc=5"
+    },
+    {
+     "name": "Aktualita.co",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YRVc5a1VuMXhCelZZeW1rWG5nTUM5cUhDZmtHSVZ0d3hOQjJLZ241dU4tV3lWdGxPaFR0MExNcTU1TUYyanVSZWF4Sm5nT2N5MVdQc00ySFBMQV84b2dJYXllb0ozWUZI?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T18:39:11Z",
+   "updated_at": "2026-12-19T21:45:51Z",
    "scores": {
-    "reach": 1,
+    "reach": 2,
     "criticality": 3,
-    "impact": 2,
+    "impact": 3,
     "duration": 1,
     "coverage": 3
    },
-   "score_total": 10,
+   "score_total": 12,
    "severity_note": ""
   },
   {
@@ -476,9 +552,13 @@
     {
      "name": "gadget.qoo10.co.id",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPakFMZnU0X3psdXR6MHpPT2VQdGoydURPTU9ES01McmE3SGxZTktfZ3RjZTltT3g0M1UtYy1ySkw0Tkl2Y0E1OERlQVJXWG9fSGpUMHN3U2pqRTJiVEdxaFJnTE1SWkFqOFB2NzAyVGN3TmJxWU5vSnRxeU4yejVvNnZiemVRVjdUQVZYMGN3cDZlQzA?oc=5"
+    },
+    {
+     "name": "WFLX",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeEY4bER0WnZzTF85bFVRY3FMa3M0RkFPd0s5MkxlazVsOFpiRklYNW5mZ2o3bVBPWWFTUFZPT2Z2aFY1REFiTnVTX3dWcVNHWllWbzF1LXlUZTU0M3JzUWJ6R2FmbEU5bU53cVdxRlUwemFiblowVlUyb3NJSkhrRGMtblNjbnBfUWFuaEg5NzdXTzktdFhCQ2k5RTI4UQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T18:39:11Z",
+   "updated_at": "2026-12-19T21:45:51Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -524,9 +604,25 @@
     {
      "name": "Türkiye Today",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRVpjbC1kWFk1cnloajBkNHNkaEp0SW5YVnBKRWFxb1ZoVExIYlJmLVlEYkViVGtLbFBta2pyVk1lWHBfMkNDNWZTSVp3VmxrQ2FQaWNzV0xnMEVkelFYXzZjM0FSUExETGxYTW11WjlqUGI3RzhUUjNUR3dxLUhnN0NNQUhzUHpEazNUS3VnNzNNX0NkcTBuM3NLZVBMWGNiUjA4OG9sOXV1R0Vjb2xpY2ViZ1ZmeWw4SWhEZ2J1ME1GWmJqYnc?oc=5"
+    },
+    {
+     "name": "The Local Spain",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM1pyQ1ZEMzRHQnNGV3pBVnNZOXJ0NVRVODlmU1J5VnBUZTdQMDdfWHd5MmhJVU93R29DdS1YclhrelFUYW1sc3huMkJEWWF4a0x0eFVZTUFHc2lHV0ltM3FMUWxPZnpVOEtLd0d3SUNjSFZMMVZIbWNTb1JKaHVvSkJnVkk?oc=5"
+    },
+    {
+     "name": "Times of Malta",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDE2UlkteUJuRzlpNGk3djVjblpSemtGdkRZb0Fsam0tbjh0NzgzcTNpdTJPSTJvbUx4REFBazVLY2xyT05rSE40YlZSZlFnT2tEeWVDVzFkV2NQc284TlhqenJjNDgya1FqUU9XZWZBNU1RX3l3MENsYVBQTUQ2SGRR?oc=5"
+    },
+    {
+     "name": "AFP.com",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xaFBfSUFTTGVTc0Q2NGpiZzZxTWxTTW5YdXo4OGhaY3FScGZ3R0kwemQydG9tdXh6QjltWHBZeVljTURySnNzRWY0QQ?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXhXV2FCSTdBVW40NnR4NFIxSm1RV1BaeUt3cmU4RnlwMnJpeFM3cmtHNDNCNXZwOHF2QXpLVUhoY0FnQjNBS001WDRJcWl6Z1ExVEVYaWpWbFJUMjZWY25vVXFCRHZNTzQ1dFJudG9xamlsLXU1N002UFlzRTRaMThBcWxpMTB5bDYyd2VoY1R2dGZHV1YxbnZ1Mkp0dXA3cEcyTFE5cmhGUU9J0gGyAUFVX3lxTFBMZS0xR0l0Z19WekF2VWVCSWpNbVljbkxNNFlhLVVacUJwbzNGM3BRYnNWc3ZzODZQcU8zWGpHb0VtVHJjVkFSM2lIT05ac2w0WVBueDRmaUt5MkRNLWR6TnNHZFI3N1lFb3E0Rm84LVhadDNIbGtYcGQwLTVLdDVBV0J0eTJUaVFIaVV2VlN0REFhdnBKM2dlVDMyejFhdjFtb0c0R19uamplbWwwLXRNWWc?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T18:39:11Z",
+   "updated_at": "2026-12-19T21:45:51Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -1804,17 +1900,49 @@
     {
      "name": "Yahoo News Canada",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeWlUQ3BEREZtTHRFa1pBRzNGbVNVMmJBbU1HSjBEMXRsQVk2UEJyLTlCTE1ITDRwekZEdzJIMFZrNnlpNkxFTUpIYXBrMFIzd25QRjNOeDFqbDRRc1B5WU9hQ3J5N1BxbVUxY3JaN0Z6VURfdlkxM3lnZVhKazg2S1ZhZENmaGxu?oc=5"
+    },
+    {
+     "name": "Yahoo News Canada",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4OXB1d3JJbjUzaGxKY3FiUFBmaWRQRnZDanFrQlpSM0JxamhhaWdWUWp4QzdCRDllUXBZYjR5SV80QUtFeXZRcXYwMXdNWm5uOGgyaXh2MmpERzR2Q1JPd19vUjcyRWxvbnZDY3ZUT2x3MzRWdmxFYlZLNks?oc=5"
+    },
+    {
+     "name": "Daily Hive",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02NjU4aU5wa1FXRGhmbV85ODRpUGRYc3A5RUhEM3dvVXJaeGRKX1RBUXlUTXI3MS1aVkdacDhqNVQ4WTFkTW92eEg3VWRKWE5QNktaYVFuVzhsUWpOSUhMaHhmbTlvY2dXVFVJdWVETDBHTkVYQzVz?oc=5"
+    },
+    {
+     "name": "CP24",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcE94UHlQRnMwdmtTUHRqLTZTSDJoRmpJOGhRS21JTUlfWEdWdzZIQ1JXR0NGTzBZWi1kSGw0WEhKT3NJNHMxaldfbFZCdWJESXdGZ212NWxaemZuWDdVd2JXb3ZhSWN6VWxRVGhPLS1tWF9ONGZON1FtR2FueFRfN2ZjSjBrZFk1WG1rTmFwLUpXRDY5VzV2WTJtT1A0Tm5CQTNMSVJCOEtLWFE?oc=5"
+    },
+    {
+     "name": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZEZ1NTgwa0ZfZU9NNkFyblIxcjFXbG82TlNValFpYlJfc3ltb3JtaXJla0RoT0NsSlZfLTRHNVZQNnBVb0JnQ1hVYnlZUVdkQTJxODhlMkxlbW9qYU85a2c4dl9scEd2TzlIeEw2Si1qX0YwMXRZVXpSQjhHUDJjVWpUZTdiUE5VUGFrZmtOeXNtX0FSOWJ1amJpWnA1dw?oc=5"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/"
+    },
+    {
+     "name": "Cochrane Eagle",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODVkX19HaXBFbnoyZG1mUDl0U0lYZHJXV1R1Mjd4N3I2b0FVbUx2bzRTTTdiMmkycVhtek1uYXB2LXVlbDBTZF9sV3U1NGs2SWpBTmhscXJDTW5zcE5jTEV3UDExT3VrWXpkUnJId0tJS3lxUUZmNHBidUNpdUxTYzhpUDFQamJKOFZ4WHdjTmZRRkJvQ2NJVzk3bUpfYWctY25uTENZMWdhR0l1Q3pJQXZfVDVvWlZ3MUVaNjRxRXRhRzRs?oc=5"
+    },
+    {
+     "name": "CBC",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFNZbnZWSElXQWJWckUtNGp3MUlXd3FoNEJTQWJXSnNab0ZYOGs2Z2ZINnJkSGZIdHc3NjM4SVQ1cy1HbDRraWxyNlRjc2cyU1oyMWxyQWhiZHhKTEVfeVdQdzMwZE01OTZoWEpScElhRHdLMmt1NzJRbURHQmRzMEc5aWhmeTEyUUtFSmVySzBvbkw2Mmc?oc=5"
+    },
+    {
+     "name": "Castanet",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTEVfTkdtYTdKM2xuMGtmQnd1cjRrXzFlcDNkR0toX2czQ1ROOVpVOE9VU3RLU2VWOUZ1NVgzb3lmWFZqRVk2UTFuM2ZWdTdBTG9VWE80VDd4VjIwNWxlZGNBaEJGMEF1dlpIVkExeVJaTzhfSTBYOVFYNTRhMGpHcWtyOGE0enN1TzB5R28yaEZJYmRTQkdZM1Z1RmMwVUxfejBDUEt0OFQ5VHgy?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T18:39:11Z",
+   "updated_at": "2026-12-19T21:45:51Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 10,
+   "score_total": 11,
    "severity_note": ""
   },
   {
@@ -33813,7 +33941,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T18:39:11Z",
+   "updated_at": "2026-12-19T21:45:51Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
