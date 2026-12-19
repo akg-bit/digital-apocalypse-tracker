@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:12:26Z",
+ "generated_at": "2026-12-19T14:21:55Z",
  "events": [
   {
    "id": "ce12fb65ccb69ddc",
@@ -7,11 +7,11 @@
    "category": "outage",
    "target": "Los Angeles International Airport (FAA air traffic control)",
    "headline": "Outage causes ground stop at LA airport",
-   "started_at": "2026-12-19T02:50:00Z",
+   "started_at": "2026-12-19T00:00:00Z",
    "reported_at": "2026-12-19T02:50:00Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The FAA attributes the ground stop to a radar outage; the cause is under investigation.",
+   "alleged_cause": "The FAA says a radar outage forced a ground stop at Los Angeles airport.",
    "attributed_to": null,
    "severity": 4,
    "summary": "Outage causes ground stop at LA airport Breakingthenews.net",
@@ -96,9 +96,69 @@
     {
      "name": "AsiaOne.com",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWGo2MFFISGE4WTNabWp4MW1TOGN0U3p1MlRIS1ZKRXNJTUV5ZG9jTGRURmsyYlJBRjlUNlBXODZNb2FQTmVPa2JwTXBNQ1dRSlNUNTNvVk5XdldyQUpGMW5wM3RhTzZiRmdmRmk0dWx6cVRPazY4WHVhZFMtZi14Umd4d1hERC1kbjhlU3dqaUtkTTR2WUE?oc=5"
+    },
+    {
+     "name": "93.3 The Drive",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb1diRW1PajNDUVQxWHM0VFR3T2RUZG9GaGtjd2RKeXZVRjV3UmQ1dlJIZkNEWVRFU1pMZXBqOFRWOTZaZ25Wbm5WcVlSVDF6THU0MVdzVzFRc1BpQTVyRDZhanczazFYdk5YSUJrYXZORXZZZjBnOGk5RWtra2tjbWdzVlptNlFFUUMzeS05TUNpbkVoeXhfdHluUjNNWXZlVERoTHBaQQ?oc=5"
+    },
+    {
+     "name": "Daijiworld",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Od1JMVy1rTzJSendtOXR0UnRMdkR2eWFaQWhBcVBoNWVJZTI3cVB3LWpGTTRXeEtSc0RjVngtYjVpQnBVY1VXNGthOEw5YXVKUGdyMEl4eGJhUXltUG03aGZoZ1V6VXlsallGWEFQRHFNRnFrd3I0?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdG00TV84RlI5OUFZSXlhTmd4Yk1vMk9Nb1llWWVSSWNmMXlzSF85a3hKR18yTDVyS0Vfb3Y1TUl1T0JYNFV4RzNSeTFnbEw3TWhEUXlEVDlMcE9HZmpMNWt4WTJiX1A5WjEzcGdLcFdaRkg1RDd6STFVcFVBRkJyZmNsdG1lWDRM?oc=5"
+    },
+    {
+     "name": "Jang",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkcxeWo0a2Nmb09HSzIwb0Q3b0FKd1ZjSXp4aDJOc1RPdGgxWEJ5QUJCeFNZSV9PYXgzZ1NkQll4NkZnRUZ3OUlhemdCY042ZFMwUENzV0JzNjhZdEk0R3c2dWs0NllaaFBxbG51V3RqOTQ1UFJjM29RaXlFcC12ekdleVo1M0dnc3prRGFVOTYzc1pWdDlBRm5MN2N3YnM?oc=5"
+    },
+    {
+     "name": "airlive",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSHdVOVc5UzNhQUxEY1F2RWNTSjVBOTk0dlZjTDBaWlNsN0otczYtVmtmLVV2NTltQUhudjd1MTFiTE0zRzdUXzVsbzdOY2lsQWJ2QnBYQVlLUUYxbzNxYzFnaG5NWGFycHliak1hQ1ozTmpFVmVLNzllaFIxSThPMC10R0hXRWFGRjczLXF6Ty15MWlnZm13bzVkaGhoT3RNYWlVeVQtTG9rOHljOVBZ?oc=5"
+    },
+    {
+     "name": "SSBCrack",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSDlvbkJRMUl6Yml0WDlwc3dSU19uNmdKUWNZUXVKOFZRU0Q0Z1kwd2d1XzJSdTZ0WGlHdWMtbTdRMWNhMmdyQnhsWGhiS0Y2VkRBN2d4dUE4anNDQXl2cTZPczkzNkpqZ3pGQnNiTVNuRmVjQlZ6NkFSWlFoVVk3QzVtRWNBaE9mVVN3aVF3?oc=5"
+    },
+    {
+     "name": "cedarnews.net",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1RzMmJ5OHVyMjQwb2tDSGlELUtJWFJZZU02Q0JsNjdKcFViOW1STzc5T1NMQ1J3Y1VwdGdOSGJySzREVXJZNXdOV094bUJBSmoya0xoWTduY2FuZk0xb2xRaEU5dU5MUU9CenEzS0dBRTg2WmxqSGo1VVFFNm93YmJDOFlfSjhRUmw3Zg?oc=5"
+    },
+    {
+     "name": "azat.tv",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ldHJEWVNDcjlYS2JfdDV1aXROMjhFdjVxaF9SVzRaRDlCTF9uUUVYTjItOEdFMFBKUHVwZ3dzTldyT3dLcVQ1ZmRoV045ZmF1cTVLaXZ4YmlEZU0tS2JaVmFWY3BJUmVSZE9nRGFUVDlyQQ?oc=5"
+    },
+    {
+     "name": "Rus Tourism News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU1lvQjR1OUFkX01lT216MTlkLUxtYnpSU052a0tJaldGc3JMNzJyNXhINVl0LTdDLWkzQTU3OFI3YW9PTTdrNmhETUNJS1FkbVlVY3ZSTm1RaVo5MmdweDlWaTFMamdaWHN2MmFDR2tmOHVyVzZBWEQycjZJM1picUZsV0hCcjFDLVdkbzZyQ1BnTnpLNE40UUFXdnNUVk9rbWc?oc=5"
+    },
+    {
+     "name": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xdy1GTDZPYTFPTFlOWEFKVHYxS09UR3daSEFkdGZFMm1URW9LLWg5YUhOMTJfbk9iTk13Zzlka1d5LVVrckdSSWZqRFJ6RUZJNlZMeEIwZE9NTHgwRjdzRXJEMURWV29i?oc=5"
+    },
+    {
+     "name": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQZjJJMFU4aWNXUWJlenV6QUhUZTJiSUUwdFVqQWtNNmlhT2FkcFdzdkw0ZEtQaEhXbWVLNTFmVndNU1RnZHdsVktabU1EcE11SXFzMlluVEdxeVhI?oc=5"
+    },
+    {
+     "name": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wUHg2LWh0UWhWdUZvUmJKLTVlb1VQRjVPSnNlRUpOZ1Jua09LajE0dk5mZFNBYzhrR0toTDVIUjdlWDdVX3V3czFSU2NUMWFKbXk4MXU1WGtxSTVfdTcyUnQxcGJhRDQ?oc=5"
+    },
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSnFLbHJUY25XRXh0RUk0cnRjZ3lMZTRDOHgxd09VLTlYNHZ6b0xETHVIdXZUYktISWlqX0d2NUx2ZjMxYm9kbVo2M3lFVGdXcFh5NXJDdzUyRU00OXpuamJYZnRMbkV3eXZJVmZTZzdEYUtYVzlEQzFjWEZuTkxHemNmYmZ0ZGRTd0Zj?oc=5"
+    },
+    {
+     "name": "Travel Tourister",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeUgxYkhmcXlmTXZqcUNiOXI2ejVGODdhS01EWDZESWtFbkxQVXZqZU84d0szQXFnQkZUYmJVMWRZZTdHbjE3c2QxcDd2SlpPbVZHZ2tYMWY0SHVRaFg4QjNJcHowUUZpN05SbnRLdEtLNzZEekNtZUtHbU52ZlpQbWlFcDVYQTBlUzB4cXRvdGl0YTc2M0l3Rm9zU2FwZw?oc=5"
+    },
+    {
+     "name": "International Business Times Australia",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vSlJiNlREYVBlSzNzWFRxT0dCYVRTSUZwVExVQk9tQzUwZ2pZNU04aE9FaXNrb2dSeWRGMkR1UXE5OFVGV25kSzJXc2tPeDNKM1ZiT1NrSTRQMTBsNEVaU3FRNEFFWlRsRzlpY1FMOW9sWG0ta19wR0gtVjRPUQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T08:12:26Z",
+   "updated_at": "2026-12-19T14:21:55Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -312,17 +372,25 @@
     {
      "name": "CBS News",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUVF1SEtUdzRKamxlMnNBR2tOUDB0ODI2aTB5WW9nQ2poNGlldDNPS3haRFlsN0ZIZndTeGZfZGVPX1F4MVllcVBPNkNjUzNlS2QwNzFCVW93TkEwVl8tVmgxSEt1S1U2RTdsVWlwMlAtNUg0V3VVMllmRVVMWTFZOEhqYmh5ZWd1cHVJWTBRYmVsZ3dzaXJHMW0ta1puTVdDT2V6UW53cXlxdlZwUGdtQVc0Z2wxcjQxOExHb09iSE9rT0Np?oc=5"
+    },
+    {
+     "name": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xM2wtdHFWMy1QZWNxeXY1YTdoX0RwSjRJbUE5SlFKZWN0NXM1bHpVb2JtbnNEY3o1UGNhbmxCLV9kUDFSdWRMLUtqbFJ4QXdvZGJZZjFhMG9tU1lpSlpZN081bzNMX21ubnpqZjRaWEs?oc=5"
+    },
+    {
+     "name": "Hoodline",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN1ltbktSZk1OMlFhdzQtdzhMWmVmb3YwOHBWZTVqc1BmOHVLaWM3VHdSTXowekFyZWFhQVhiRjhnNUZrdFJEaEY0VFBiS3ZrVGVxdDV1NVRTWlhOQzRDVnFRUXhnSkhXS2JHVXNEcjlvYUlManZqX3lmYUtOd2h0VFdMS05sdEMtQ2M1S0RDeVItZ0tid0ZSWXdsNURxcUhZ?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T08:12:26Z",
+   "updated_at": "2026-12-19T14:21:55Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 2,
-    "duration": 1,
+    "duration": 2,
     "coverage": 2
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -542,6 +610,42 @@
    "severity_note": ""
   },
   {
+   "id": "e6c79a84974e3f76",
+   "key": "news:queensland-justice-department-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Queensland Justice Department",
+   "headline": "Cyberattack compromises 11,600 files at Queensland Justice Department",
+   "started_at": "2026-12-18T12:03:40Z",
+   "reported_at": "2026-12-18T12:03:40Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Researchers say AI agents compromised the website and two private companies; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Cyberattack compromises 11,600 files at Australia’s Queensland Justice Department سانا",
+   "detail": "",
+   "sources": [
+    {
+     "name": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kcFdPbXNsQnducFVLU1Q2dUNvUmNaMmpSRWtoRTFTN1hkRnpabG5rY2JjU3FwR0Jic0NMTHdpMm94LWJkc3dUSkEzZU1pZk9BRUlV?oc=5"
+    },
+    {
+     "name": "Transluce",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rdEUtaldZaG9Bd2M4MUlYaE5NNk9ERXZ2amd5V0xuaEdEaXVEUjNNQkxKVWJtbE1FNEthWU9lcFh6UnAwRUhJZTZQYndua0JNdzZBbHlKeXBvOHJYZl9BTFdWVDdvUXBGTUMycjJpQ0ZLU0VDOFE?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-19T14:21:55Z",
+   "scores": {
+    "reach": 0,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
    "id": "7ea9a2805dd78ff2",
    "key": "news:sig-swiss-utilities-cyberattack-2026-12",
    "category": "cyberattack",
@@ -660,9 +764,13 @@
     {
      "name": "Capital Brief",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNektwd3pyLWVNVkl0dVJ6R0QzVjlLVlpoOXJZWC1OVFZFbkpjVHRNRUN1QWpZeEt4Y1dfZ0U1V0ZtZUtlX2NHMlU5blpubEp0Tkg4eHFiNFo3WklJcWJCYnFaQVAzMmE0dE1NeExYelN1cUVfUk5IaFNTSmV4b2o3cVh5ZE1xamY2YXhtNUtZQ1duYm9kRW1YRkRqS1ZGRGhXSHpMMFlmR3k5TmZ5ZkVLbE9pdl9FanBBbVZvM3ZCZU1Da21UMWxmUlRVRzMxYUM1MkNr?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDBIdGpzeW9qNGdVZjhiS1E2UHgwMVlqQkpiQUdvNHBqX0tqWHJjd0FqcnN3Qk5KZ1czZHNCS3Z2cDRVaWlOSUhkUTcyd3ZEYzEtNkZtUERKQzZGYm1MRE1jSURQSktRajJOcVJwSl9jaEtuM3BBektnWTNWdUtaOVNtZzZwTzZnNjEzMHJtYl9KV1lHOHZqN0FSRy1HSDlLYkt6S3FnckstUGVRSU1TbFRTc3kySkI4?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T23:13:02Z",
+   "updated_at": "2026-12-19T14:21:55Z",
    "scores": {
     "reach": 0,
     "criticality": 2,
@@ -2183,7 +2291,7 @@
    "reported_at": "2026-12-16T02:04:07Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Police suspect a data breach at a third-party provider and have taken online services offline; the cause is under investigation.",
+   "alleged_cause": "Customer data was reportedly stolen in a cyber incident; the cause is under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "NSW Police takes online services offline following suspected third-party data breach Australian Cyber Security Magazine",
@@ -2192,9 +2300,13 @@
     {
      "name": "Australian Cyber Security Magazine",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUYyMGwtRmstdnUxbHZuZGFCZ3h1dU5TZHBhNDZCa3FYaUxuWTRzRFdOZWl5VmlJVjkybndtMHNXWFlXNHdjTDhaRUN0WjNfYUFNT0lDc1FYd2toRkp5SFFDVXNuTk5zd3dIOXJGZXBCTGRfTTJsVmluSzR4akxGUnpKN0JlZGFlVm5qVjFvNVFOeXRJZVpla3ZPRGNWdzFMQm1SNjRnVE1HYnNOMzRzZWJac3R2SzBPSGk5UktTUXk0d0dsMGJPZGZILXI?oc=5"
+    },
+    {
+     "name": "Startup Fortune",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbGNPdlVCS0hWcHRDUjRfaTMyRFhrRTZkZ0hBRHgwb0pfb0h3cFBqTnZ5TmRKYUJCcEV4UlZnR0tReTJHaXV1dGszekJad1A3R1lZUHM1d1EtQjBPa0dXYVZfRWJ0NXB5cmdiM0FaaEU5UHNvQXFSajBsaGNpa1NXbUdkWlFodnplUGpGMw?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T09:53:47Z",
+   "updated_at": "2026-12-19T14:21:55Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -3392,9 +3504,13 @@
     {
      "name": "WOWT",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX3JVQnhEV1FwNm51THl4eGl5N2tQbG1NRWYwbnM1Rm4zVGNYak4tbV9sWWNta1VCTGlQbDZiTVhiNGtfb0dBTjRYLWdhN3dVa2RYaURkSG1RMURaQ1VidnBud2h3UEdKeVNwOUhnSUJValp5SlVWVXZMOVNJUFhkM2UtZDBBd29yWDQ2LWczS0pFZw?oc=5"
+    },
+    {
+     "name": "WOWT",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYVNKeVN3YUlDcklHLXRqa3lSWi00S2ZISWIzWW95aVcycXhKUVV3cFRhYlhWS3NrT1lxYUhVV1VZN0VVaUZWcW94bDFydUFvYWdNYXZBZkNHTFlIbVBoRjFJQXp6bEdfVWV3aGVxQ1JmRG93R1lydVRIcVA1SW9iTENWMXNIWktSQ0trS3dGMGxRMkI5RVUtbGgzb01UY2tLbW0zZQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T23:13:02Z",
+   "updated_at": "2026-12-19T14:21:55Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -5200,9 +5316,13 @@
     {
      "name": "The Press Democrat",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWUpGcTI3ZkQzem5TQ0NIdUpwdmRqRm4tMER0RFdjZmprZXV5aG05VjNCTnNJTWhpSDRHeEY3MU5wc2RMREhXTE5nMUFfODY3OW8xQ0tkVW1SZzViUkF5cUhxYzNEa3U4cHJSa1hIbzNlaTNuWmRkbUcxel81VnJ3Xw?oc=5"
+    },
+    {
+     "name": "Gwinnett Daily Post",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPZVdweU8wQXhZeU0wRmtQR3l6aWZDZTlpZkhMWjdNaTltZWhMc2dlMm9qSEN5cktfYmFKc09KV3ZfTkFPQnhUN0FkSFhWbWtqTkNYWHpBOE1vTjVSZE9md0psSnc5ZExUV0tiTkY3MzVGeU9NVDZueFN0MFZzdDhQRmtJTkFyREJWQ3VhcE5SMmRZTU1Dd2M4SnZ0VmZOMkRMYXU4N1pLeEtkRGJIWUxsT0lWQVVWWHdOZnFZaXgxaW5EZ3hFLVcyU2p2ZjZOcU9pZHJSakpOR1lpbEhYQUxsb3ZlbDJfLWpfclZ0V3ZkN2xIZExTUFFNSXN4SGhyUGY0dG1Kb1poOWsyQ3docDNfU3dFLTBRQUt4?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T08:12:26Z",
+   "updated_at": "2026-12-19T14:21:55Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -6000,9 +6120,13 @@
     {
      "name": "SC Media",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUJQc1hhYXFtYjlJVU40Y1JTUEFGU3RFZlFXWnBWWFQ4ajAzOUlpVU4xbGpnQU9hMVVOY3FkZURER0lwM3JZbkE2QUVQaDAzUFJsN19Nd05QRWZuSnFUWVRwZE9rcWg2dTZRRUZnakNESFI5aTVOTENDaThldVFMd0UyNHR2d3RYTEM5QTZyeUVHWEFNclBiTjMwQQ?oc=5"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/"
     }
    ],
-   "updated_at": "2026-12-19T02:20:41Z",
+   "updated_at": "2026-12-19T14:21:55Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -6600,9 +6724,17 @@
     {
      "name": "GovTech",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObVc3N1JEOGtQWHpxZ3ppWThhMmpNblVmZEVkWV9KdVdTVjQ1R3FrRGJjMGFndi1ObTV5UzZOdmVEMDNvMWNoNnpFTDFFNy1DRmwxOHZXVTdIcUptbnl4VDJjd3JYLXB5MUV4ZVYyQ0JlV29vak5US0Z0TzduNW5MckM3RjZWT0p5RXZPZnpJcG5jLWdXLXc?oc=5"
+    },
+    {
+     "name": "Maryland Matters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1ZPdzZYd0RvUm52SXBvOUNDVGpCODlNeFVidHVySmJCNW5aQUhFdDFIeDFKdW9neFREQUFpUXlFYnZCLTJMenJkaXlTdW1TQXptbTV6elhBOFhCTnZXSWlwRWdkbG55bENPdXAyLS1na2dfS1plWThKWkJ1V2YtQnplQU1ZZkFFemJNN2tCdzQyb3gwdHo5eksyLURDemVyemhfNGl2ODAzY01GMUJxSmFhVHNkZHM?oc=5"
+    },
+    {
+     "name": "The MoCo Show -",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3JPdGlpME0yamFIa19MRk5qVVNjWDNKUDc4dGFta3JGaGtVS2lJd0dUdmQ1b1I5ekRveUQxVmZ1bEc4U3d1dzBSVUlGaE9lRjZMOS1CWklSUVpNcFdZdmZVMEd3ZkRVSGZVVXN2LVZKdFI0UUI1dFlXUEM4enlnZWNBcWpra0Q1NFlmZnZnb25nSHJ2ZVVBMXRpV29LYnFCbDFsYlEzZ2U5elJyYjhtWW1n?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T23:13:02Z",
+   "updated_at": "2026-12-19T14:21:55Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -6812,9 +6944,13 @@
     {
      "name": "NewsNation",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHhVdjZCc2NtVkRKd3Y4OG8ySzhjR0p3ZU9vX3hvVVlfOFg0QTluTmVBY2xEUGpLekZZUktPXzcwXzJST0k1ME5YVGxGSmhoNWV5Y09mRlFLcElWMW5QREFGWGJVOVJHZGVzYm1uZGJfSlpJSlVvazQ3R21nWFpFOGlvLVExOWlhMks0QVJtckRYUlkwZjhz0gGcAUFVX3lxTE5RVDlia0dYQm5tTGs2eEwzT1EyR3RLck8yS2NwOHJVSlBaV1ExeldnbzhPN2o2WGJiZjFXclFOU2pCdTVZbk15OFZKRklfZUx5amlEaTI0blhvcXFqMWlYREwzZXduSzdUZU9qYW9SeHF4dG1jZ25XZ3ZYZnB3RW1pbjNtWWt3X2M0LXpielVBYUd6WWxfWTdodFFzZA?oc=5"
+    },
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWJrcXdoaE90ekU4SU4xSHRBcHhkTnlTR1JiRjdmRFJBWndwUnRTaXljVEl2eUpXY2t0NzZQb1RpelBnNlJTY19NS1lnUUwtWkliQWRZVTJHWjQ1LUxxanFjTXVIQnE0UklSMVlSVEdEWnhvM0V6ZlVGRFR0TmY5SUJMcjFzR0drMUNDMXJoX1NzYWRs0gGaAUFVX3lxTE1WUGdrWU5nNTFKSXlNNUdpaDFFdnBLdnQ5X0dnWTBIbG02N0hnTlQzZGtSUXBrMWp6Y2s3SnNaUUwwRE9HNUxpem9SdUF0TnRXRFFoTHpBM0MwQm1vTUJhYWpVdm1mSklZMDliV29UNllndmpPT0xzSDZ2a25fc0xwaU92UHFlWHhVejNOM19XcEV0V25BVzVTeEE?oc=5"
     }
    ],
-   "updated_at": "2026-12-11T03:19:27Z",
+   "updated_at": "2026-12-19T14:21:55Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -7786,6 +7922,50 @@
    "severity_note": ""
   },
   {
+   "id": "67979b8f9b5aed90",
+   "key": "news:oxnard-union-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Oxnard Union school district (California)",
+   "headline": "Oxnard Union cyber attack takes out systems, possibly exposes data",
+   "started_at": "2026-12-08T19:23:00Z",
+   "reported_at": "2026-12-08T19:23:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A cyberattack took district systems offline, and the district now confirms a data breach.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Oxnard Union cyber attack takes out systems, possibly exposes data Ventura County Star",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Ventura County Star",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUk5CZnFBX0pKU0FObWVzeXZla1hVWElmc0xSQjYxa05OYVFDVjhJZ05lOTVpLWdlalM2ajRaWVhvVXRWbkpDbjJ5RVd6Sml3bzA4T2Y4TFBMY0R0ZGpyOEM5ZW03UXVIVnFJNndjNHYtci04UW9Ca2lLaHM5dWV1Q0ZBSnhLUm5RTFhJUG5XTWF5a2o4dTRDU1BMY0ZHcWp1OW9RWmoydG5ScWdiN3NMRGR0ZGpKZWxRb3phS3kzVGN4MVRkalVUdGdEbUxaYVBvWE10MW10aWVWVlQ5QlE?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaWhYUDBQdTAxNU10WndtMTlleHJFZl8yb0hSbEVwWnVmcWVFaGRHRUZXaEV5cEY1Xy11bHJoVGZva3hhemRlMV9ZcDRUQThEUm5qZkJUdlF4Y1lSb1lVRjZtWFpHYnU3Slg5WUFtZDFDSGFTS18xUFhxenlmbzJ6aDM3eGVRc2xvUnl2X253?oc=5"
+    },
+    {
+     "name": "Ventura County Star",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlFUcldiQUx1NnFYOHkyb1Iyd0V3U3BNbTNac1dYajFveEE5OGpnNHRxYXNveTUwTHI0S1poV2l1OGZnbjg1bk5zU1JyNkJTMGxPUE1NX2FnRnllbWh3QnBHdFR1TndBeHA4M0lqZTBCeWlUbE5wTDBJcTlSbmV5NzBzRjF6ejEzbXk5X29vZVVreVhtYjVxVnZhRkZpcmlZbVIxZ0tHX3R6ZlpNUVRlNlZzMDNqUWIwOVE?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUC12ZXJxbi1YQ1Fqa3NsUko4RmF3WHk4YkJNc2RMMHhPVjNPQzIxSXpfUDhwaXJKX3ljSE4tdVlfM1htWkV2MGRIMkdvdmh3bXlvYVNLYzV0cWJ3RXZFckZkR253N21kbGczMEZPU1U2SGk1RHVUZFA3eTJ2bm9lVE1vdDlwa0ZDRVVHVE0yRGo?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-19T14:21:55Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 3,
+    "coverage": 1
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
    "id": "e9e3e29d771f7a25",
    "key": "news:avant-data-breach-2026-12",
    "category": "data_breach",
@@ -8260,9 +8440,13 @@
     {
      "name": "DataBreaches.net",
      "url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/"
+    },
+    {
+     "name": "New Castle News",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxORWlQbl9QSV9CTWVOWmJrRTF1eW1hWTk2U3VLUU1XdHNaREJOZTlvUXZsOERNYUZmY3Jqck14SThwaTlNcW14a054Y1dUaDJTNVRBMGlPUkZyTnJIa3FoUEdsWi16Zkg4Nnl6N09jd25sRUdvdm1CQWpkUnNhTDRKOFEwdFlEaXVRS1ZYOXltMm1EVTk0NjFpbmd4cVNTdTdoUExUanRlNWp1Y1BLdWpNNXNUMVRBd2dIQjREcUo0SUlMcnUwRVdZTzVFZ0FKdGlSVWxYcjZmajFxb1phS2Nmc0JXdjZiLTRsYWdyRkJaM0VHNGkwd2R2SVhWczZUZUNESnpYbEFXbC0tYmU0Vm1Dei1ubU9oaW4xbjJF?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T15:16:43Z",
+   "updated_at": "2026-12-19T14:21:55Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -9552,9 +9736,13 @@
     {
      "name": "DredgeWire",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSmlqM1hsek5oYnB1R25zYjZTUi1SQ0Yyb1g1VUFHMHlkYXR2LTdFLTEyc2xWb0V4Um9TbEpQM0h5ZjBRemRUd1dJTEFJMDkyYTFSNU1yOU1OVFJxX0QyLWhXbkVQVFlwTXN0VVQtbHEzck9EVzlmUi1vZFp3aEY4eW1YdkpLR25XOFktOTg1bzJEN1NGOVE?oc=5"
+    },
+    {
+     "name": "Business Insider Africa",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQlJZT0VHbjVQaWxKTkt0ZWVsQ3lJUE5GTTF4cDcxSU9peGIwSTBfT09FMUktVGpQT2VnSjF4cDJBYTQwaTU1a082MlhzS1g5ZGFXVUdTb292ZHliWC1HY0VPQWhGaGc1TFItZmtUQ2RGRnE3bG9HWElUcmlrNS1xMHY2Y2ZYQ2NOd040OTE5WTRPNVdNVktfOEE4XzhsRzI2WnI2MGx4RC1FVUlIY1U4UV9BRlcwb0JJMHJta29qMmdwWjNCSlI4T0dmTkV3QW9wQ1cyTA?oc=5"
     }
    ],
-   "updated_at": "2026-12-10T10:02:24Z",
+   "updated_at": "2026-12-19T14:21:55Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -33461,7 +33649,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T08:12:26Z",
+   "updated_at": "2026-12-19T14:21:55Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -33470,41 +33658,6 @@
     "coverage": 3
    },
    "score_total": 14,
-   "severity_note": ""
-  },
-  {
-   "id": "5e486ec57f36fb64",
-   "key": "gcp:Xs2XTHzAVC9YnafnPyzj",
-   "category": "outage",
-   "target": "Google Cloud",
-   "headline": "Google Cloud: Multiple services were experiencing issues in the europe-west2 region.",
-   "started_at": "2026-10-20T06:00:00Z",
-   "reported_at": "2026-10-20T08:35:37Z",
-   "resolved_at": "2026-10-20T12:08:00Z",
-   "ongoing": false,
-   "alleged_cause": "Root Cause Facility architecture and background: The data center facility in the UK region hosts Cloud clusters serving the europe-west2-b zone, which form part of the multi-zonal europe-west2 Cloud region.",
-   "attributed_to": null,
-   "severity": 3,
-   "summary": "# Incident Report ## Summary On Monday, 19 Oct 2026 at 22:53 US/Pacific (Tuesday, 20 Oct 2026, 06:53 BST), a data center facility that hosts europe-west2-b, a zone within the europe-west2 cloud region, experienced an external electrical power disruption. This resulted in service unavailability for workloads located in this zone. The subsequent failover of these workloads to unaffected zones and al",
-   "detail": "Multiple Products",
-   "sources": [
-    {
-     "name": "Google Cloud Status",
-     "official": true,
-     "url": "https://status.cloud.google.com/incidents/Xs2XTHzAVC9YnafnPyzj"
-    }
-   ],
-   "updated_at": "2026-12-19T02:20:41Z",
-   "scores": {
-    "reach": 2,
-    "criticality": 2,
-    "impact": 1,
-    "duration": 2,
-    "coverage": 0
-   },
-   "provider_level": "medium",
-   "scored_by": "claude",
-   "score_total": 7,
    "severity_note": ""
   }
  ]
