@@ -1,6 +1,114 @@
 {
- "generated_at": "2026-12-19T02:20:41Z",
+ "generated_at": "2026-12-19T08:12:26Z",
  "events": [
+  {
+   "id": "ce12fb65ccb69ddc",
+   "key": "news:la-airport-radar-outage-ground-stop-2026-12",
+   "category": "outage",
+   "target": "Los Angeles International Airport (FAA air traffic control)",
+   "headline": "Outage causes ground stop at LA airport",
+   "started_at": "2026-12-19T02:50:00Z",
+   "reported_at": "2026-12-19T02:50:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The FAA attributes the ground stop to a radar outage; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "Outage causes ground stop at LA airport Breakingthenews.net",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Breakingthenews.net",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ2g4bjdWLV92S0UxRk9xcjFtSUplOVhVME5aOVpqNXR3X0tjMmdFbC13cWVDY1FvX2ROb2UxTnlnc3pwUmc2Rzl6VDF2ZGpQOWd0WjQtSlphWnd5dWVYaXdPdWI1VlZxak05NHVfYUNCaVd6cHRxNGdpTHRCSjlRWHZYZk9FMlR2YWtOMw?oc=5"
+    },
+    {
+     "name": "WTVB",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX1FTLWFEaEEtU1p4b0p5TTJOLTYybVhSUkhuSkFxbVVmeDRqTl9UOEU4UXVaMW5RUkhBQnhPYmRkazFjRWYzTDQ2MHo5Z3NNZzdSck5XSUVqQy1ldml1eUhZMWJKQzh2N21FaGI0Wi1RdV85T01rQXpqSWtjYjNWd2R4TV9fT2F4Mi1WcHlHMTNUb3VoWTd3eU5TVQ?oc=5"
+    },
+    {
+     "name": "Times Now",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLVJTZXIwMzlEMEpnelZ1QTNXVG9aSmhUenpuMGx2Rno1X3VXeXdJU0VlcDlmeDBuaDRqaEdzNUFUQ3ZkUldWVUN0aHRKS0Z6dkJ4SkY4aVZEWFdPYnpSZl91djJ4UGNMM3E0Z01XUmRBdGhjVnBRMElKU1dkMmJUdTVIVlhhZVU5NlFVMmFTdVdIWXpIYnhqWTJCMXoxLTg0UHJ6Z3lyVk1kU0JFdXhFMGhkaHBPMkxKaGNBcC1ucklyWUJsXzJWeFdn0gHPAUFVX3lxTFB5Wk84bE00S3NLWnR6aEp4NG5RWEdYbWRqM2hhZkQ2OGxpeVp5cTJfZzBYNnF1UUZsRy1IVEZzeWtKVk5Zd3ctSS1jc3k2eWNYT2JRdHJDZnZjTFVyb1NDaVhrdE1kSUtvZ0xYeURuaUxuZFY1S0xoNExqbzBpWngtLVhpcGlrNzl2WVBhbFJ2VElWQ0ZBZl9aUXRLSjhoRk1aTGliVklPamdsN0VQTC15UE42aU9BUi04ZEJWMlc2MzIzVWdmYU41Z1ltTnc5Zw?oc=5"
+    },
+    {
+     "name": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVks0TWZITXdpWXdoWmczOU9hOUY1NjZJT1pJRWtCa2Ezd0lZTkxTNFhDMktJVnhHQlAzVUotdUVFSEZjT2lDMmhRS1VMYUQ0b014ZDhEN1M3UG9xdnRzTFc4LUEwWWlTNzVJcFdzT3FhOVJyU2VfbHNBM1c5N0RUWU9OQTBseWpLTGlpMlBDTGhTeFRvNUJtajd3N3FhNkNfRjFKU3dPc1lJYWk5eHExZlo2MzBBQmJJdzdUXzRTUm56SG9hd0Mzak5jTVhrWUwzQTdqT19nME5rRnhvNmRDTk1n0gHnAUFVX3lxTFBKTWwyMmNScDNKNjZGeEdHd0M0azN0WFBRNEE0aWxTRXEwZ1otME9jZjJIMXlRZ0VtOEpZcTVMNHdVaUpvTFhKY2diQ1FqczV4QmxGNkJXWUsybW1lOW5MMjMtR050YjEyM1VCd3lpXzcwbnFyVjJrT091TWMwaWRLblJRd0laS29hNUprd1pHeWstR01jUF9CQ1BxTnpua3A4TjliR281aUdSbTdZMFFwXzJoeGlkc0l5c1BZWFFma0ZKUVZHa0Y1bmgyclBIYnVMcG9UQnctdHZHdDF3VjhVNThCYkw0MA?oc=5"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTTBvSnRhRFpXTWZqYkh4ZFBmVmVOcllLQnRCTThYYndWTGk2Ti1yUzBwSHd2d0Y0VmRnQTdOb0RyT1RyV0JsVXZWOS03dXRtaTV5N3VNcnVoUHlkQkt0cFFoeEpaRDZuMG10RWZ1SWFOSlp5M05Bc3BWTTdDR2hIbEhIQ1BMS3YyTmNFWVdFYXpaOHdoVFlHamZpUTVMUkxZS1E?oc=5"
+    },
+    {
+     "name": "NBC Los Angeles",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHJXTDhfUWRhSmotWDJPQUtIaVlHeWcySGNOMGc2NFpXaWdPSFA0Q1Y1LTBfUmlHbVZBODhvZExxRnozOVJvT3Rkel80a2kxUU9BdzNubXY4bHlGMVp5VHk3RnF6ZjZBZ1A1czFoVmxyOTkzQ1hXYmlWdEVwaUNQQTQ3UGFXSTloOExpOERxUdIBlwFBVV95cUxPNDJCNTlTcUtqXy1iVjF4OHZvZV85NVhfbnNnS202MmtFbjJGUGhRaUlGSDBmRUE2NVJCTThRa3BNSm9SMEY2MjZDQUxYNjI0T3JDWm1mMzhOV3BUVGlzYUNxMElvN2Q5UlluQ2w4M0RITUVfM28tVjMyelp6c1ZiVXZnMThjbDdHZUg3d0h6Y1RqcXpXNlJV?oc=5"
+    },
+    {
+     "name": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUFphWXVxNVpyYmRmbzJMR3dlOVFKNnhvaWl4VjlHRzlwa3hoUW0yQWpIUWVMUmdSNU9rbDFSRXR6ZDdNMElCWkk2WnAxWW4teXJsX2JnVzBUdUJuY3N2QXFIb002SDBWNU9qYW9LMFA2ckJuQnFfdXdKSHJYY0tGbW9pM0xHeGFSM2dJc09SSEcyTGhJcUk5MzlycXp6ZUdwNE02cjB1R2d1aEdraEZzTE93S1FxOFFnTkhDaVlrSHFvX3pEM1lwbFdmSGlUcGlzZ09KYWZR0gHbAUFVX3lxTE1Gd2g4VWF6VVB2clFfWFZQRmQxQktpdFBxOXRUZFBmU2tTdE1lb0V4MXJ5QlpIUFAtdFBJcGtDVkkzT1hVYXBHUHY5R2lGT0pIZHNFWE9wNndGWnJ4THhGRDZ5cW9kU1NLNzRGQlNJSXdWMTVkdEZES21jTHlWaU9mZWRWaUJ3TzRra3h6WnpzZWx3d1FhOHJQOFFsZGE4ZUFLdG1oU0xUT3VIU3IwSjBfNXBwa1lFSm84eGlVU2xrZkc0M3hPX25SajNqWktCcUdVVHVwV0JQNnQxWQ?oc=5"
+    },
+    {
+     "name": "New York Post",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN0ExbnhYd3pmellXajdaYW9lVE0zcm5laUtFcGxNcThMalA4SUUxUnJoaUtNT0lhN2VlQlJuNXFEbm5MUjVUa2JtYUl4VXZJdFZjVW1NaVNhRFVWVFByNW93Mlh6UXJZX29zWVZVSVRmVW1KUnF0dENPNV9VVHlPVFlheUZBMEI2SWUwMXg1d3IwbUdjQjBQN20zRnptWHBFMHNOSHdTNHpZTWRpclhId09pQTRqX3BlWjdGRGxDZENwdlYwUVM3Ynl3NnJkSE9vbWM4?oc=5"
+    },
+    {
+     "name": "New York Post",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPak01OXNHdWhFQld2bGFNTUNDWG5vV3dlY1J3MFRjbGtiMXZwbndVNm9uMktxUkk4blZrNlNaNVNuNk9wbE5VdnJVeThrSGs3RmxHVGdhNXRvSFJoUmV4cDI5RzhMaGVXWkJQWlo5TkxXUDhqbXhUMERkWmJlV3dweXhpRzFUYl96WXZDSm1rSEc1OXFVajc0M09wX3BMQQ?oc=5"
+    },
+    {
+     "name": "Peradaban.id",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RRWVCQ0pLb3lRdWZOZm54dzNEcERVa20zRkF4Q1g3ZENzejZDQW9zYWgxZzNkSnVWUkQyQmJnMGdtRGgtb0JvUkh6UXE2dXFVYnJZOVR2YkZoOThJVTZzYWYyemd1U1E?oc=5"
+    },
+    {
+     "name": "News Mobile",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM0R5LW8wcW0zWF9iT3UzRFpNbXpPczNrcHJnbnJlWnd5amFHbTA0YzFSMTdNamI2N1Ntb3Eyb3NWcm01dnRoa18xYW1RLTNERkE4bnZqOVRkMzJBWHduVlJlMTI5ODFiUmd6TWxUYVV0Rmg0WEhmck5UdUE4OGkteWpVX280STd5ekFRVjRLc2lQRF9DbHdUdHpXdjViOXpUVTFjSnVKN1VXZzA?oc=5"
+    },
+    {
+     "name": "Daijiworld",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84SmI2bWhaR0M2anZrR3RNQWhLQWdYOXoxYzkyQUNnNVRBWk13Ui1Nc0R4ZTdTNlc1N08ta3d5NEl0Uzg2RjRHTnhuTDVSQXNOZGdkTEJSSGdBSHBneUlQczl1UHQ?oc=5"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcmJJQWJDNWt2MFdzckdMa3NxMi1jMjFNNFdQMFprX08zSlB0ekVWVHpXY29UNTRlaTY1S056aGhkaHRaZmh6V0ozbzJWNEdhRUdnQWI0R3dBNW5BSGE3aEN4WXJtQ012SmRQd1JkaVdJM3o4QTBwZ3ZlaWpuZ2Z4NHVJVi1jejBRdldSbl9NT19rbXlJSlR4cWcwM0hKcUowM1FCYmZzekdoWmNOVmhjWGdZYU0?oc=5"
+    },
+    {
+     "name": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTUlNd0FtN0Z5eVJBTDY1TncwQjE3WWYyYXdDR1YtYUlxS09JcE9kd01oeXVNYnlMZEpmRXk5QjliY3BpS2JSRm9nTElMZE10bzdKakxOMHhmR0ozWkQ3R2prX1N3SF83czk5cHlDTkxLdzJzUy1CcDNtaUJQVUNuQm1Od19Ud0pjblNvazdsb2VGcFhqM21OUmVDLWlFTHY1?oc=5"
+    },
+    {
+     "name": "News24Online",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX3l5UExWdGs1cjQ2Yzc5NklFQUFjUGpiU2tkVDFxcDRoZGUzdXVwbVZGVWZGejNacVB4U2xEWVVDNFFnYnpLeWhqb2k5cURHbXpVWVpqLW9McEVlbFJoOHRNYmN2UzVzSTM2MXZkREN1RGZXcFI3SnI1TGl6OTI4VEhKb0hMWG9iNTdWWDh0UmNPVUJpSTJ5cXBmNjM3NkNWdG44emNuZ3M5QUFGWlhaX3V4cTdlRkF5VTg0M2s2RVVqaGVCaUHSAcoBQVVfeXFMTXNMSUk2THJJWGhKQ1p0cEgtQU9NRzM5aUtMZXpMcDFYeHdiYzZ2SHdnYWNDc1FKT2ZLWHJtS3pSczYzTEh0TEFlcmtMa2diNVpzcW4weElydU83blN2YWRPWGphUXhZNlFoRWhHaE9PdmVEWk96dkVfZFFVNGY5MUUtN1pQZ0kwcmlmWXpBSEU2NE5RVTVqU0tJUi10d0g1RWFMWFk0cFJfNXB3UTZCU1JVTWNfWmgySUtoMlRZeDdBNjhYdGY5ZFVLUQ?oc=5"
+    },
+    {
+     "name": "Los Angeles Times",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTU1X1RJRnhSamVCc1pNY3pSOExoeUxEcDlKS1A5S1NEenFRVl8taXgyUkQtY3lQcUFXcHpkS09VSmhBR3lfTUNndmsxMkFma1V1U1NMMUZ6RlZud20wRUFTZDlIYkxNQ2ZYNEVybDlfMW9YZVdKRk00cVBiYVhTY1BSZnFKakVRNUhlZDBKVkVpTkdHOVh6Q2xxYVY5OEhwcEl6UF9FZkE0aGlBQnNrWnAxQ2lPZw?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYTdGb2JCMGVHOVpQcFpWVm9UMnExanVuUHVFUFpxdkpvSG5lY3V5SV9yWlZ5NHF4d0RBU293REVrV1Zod1hmU3U2VC1KWmFYbTJvbVQteDZUMHNuaS0zNFdwdFRiR0JJeVplNWd4aGd6YTRLYk9BS09QcFVvUmJVSGJhSzIzbFY1em5z?oc=5"
+    },
+    {
+     "name": "FOX 11 Los Angeles",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XUENpci16dmNiRThIYWJESG4wc19WWjFDWGJMeklRelBJRUFnTFFybjZUQjg3MVN2UVktNjl5T3NOanVlMkxvX1lnbWZlY3FadWU4ajA5VFF1dFlO0gFiQVVfeXFMUDVwZXZvWFM0QmdoWmsxYmRzWTd3WlN6MjcyTjNSTlZKX3RmUDlGVFd3SVRnZHNwekdqaEJ6bUxnbHNkcEFKUnRJRE1hOUlkZDRxeFBlNkdyRGc1WHBlTkUtWGc?oc=5"
+    },
+    {
+     "name": "NBC Los Angeles",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbWYzend2YjhTYm5wVUlLX2RkSzhhaGVpMGtmVktfWllIRTZncDVnWkprTFBPeE54VE5QamJwWkdDQWxEbUU3S05RcjczeXc1TkNESUswMWlSdFpUZU04cWdDVXBsRW1nckl1TnVVeG1JRXJJcEdiNm1sb2JENkJrV1FFTlZ3RTE0ajJlak1hZ1ZtNmlhbG5N0gGfAUFVX3lxTE9mREt4VjFmTUo2cUQxam9KVmhtUlAtaEZ6b2RxOWZZaU5EWjQtTWRXTlkxazVNT0FUaE1pNk5ON1dBS0FOeHphWWpETzc0LUpKdVpxODk3LThJZFBCdUF1b0laVXNaV3ZnRUNWQnlydUVuNi1EMjkxcnN4NnVYemNpWTF0d2NsXzNLalhrdHJ3X0tJZnNZMVFUQWp6M3AtVQ?oc=5"
+    },
+    {
+     "name": "AsiaOne.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWGo2MFFISGE4WTNabWp4MW1TOGN0U3p1MlRIS1ZKRXNJTUV5ZG9jTGRURmsyYlJBRjlUNlBXODZNb2FQTmVPa2JwTXBNQ1dRSlNUNTNvVk5XdldyQUpGMW5wM3RhTzZiRmdmRmk0dWx6cVRPazY4WHVhZFMtZi14Umd4d1hERC1kbjhlU3dqaUtkTTR2WUE?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-19T08:12:26Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 3
+   },
+   "score_total": 10,
+   "severity_note": ""
+  },
   {
    "id": "70018f1340c636e9",
    "key": "news:belgium-tax-authority-cyberattack-2026-12",
@@ -68,9 +176,13 @@
     {
      "name": "TradingView",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDVxbE10M21idFpvV2FFNE9zb2RUWjN0RjVHbjNQYjJMN3JzR1BYcnhDWXRvbTlUVEVWckdQblBBQWJWeHFzdVZybVp1UmZTLXkzMEZMdk1qd3FqTW4xTHI0b2tZV3psOWhKLXBjM0tRSTNreDVWOFhYRktpbUFuRENHLU1tN0F1Z2kyRDhhcU1vZjBLM0xxSjNVVTdFekFEdlZWSHMwX2N3eWRCZ25WTGtYbDBYejA?oc=5"
+    },
+    {
+     "name": "ET HealthWorld",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWi1LenV3cmlYWENGVWlyZWFQNGJERjN4bVdrYVc0QkNwRzBlS09yTXZYXzU2WFplWHMtOHRJOTlZS042Qy1nT0VGQlRSNk1pRzJkRTZmR2dJc01oQjllUjV2ZTRzX01GVzBBTHVrSUhUa1d4UnIweEZSUmU4MlZ2Zk5wWmRDSzM5akY4cXVuZGFKTl84LXg3UnZpNmxKMlRmdnREYy14TTdORWxFaTNfOTBkLU5rX25GYmJ1eUJ3bU1qRnd4cC1FTHdRWFZ5d3ROM3J1M291WWN6UdIB3wFBVV95cUxPeXRHYU1kcVZ5ZTV4YzZGQXRjNS02MDNUdk9Pc1RKYWtZZXNYXzl3VVhTRGhQZi1kdm1ZRll2bzVVYVA3X3ViMlVRYUl4bDFnSS1GeGdpYm5kRGdiZ2dzSWFOMDZYMUY0LVIxMHp1YkppY0Mtc3k2T0RuZHM3VFN1eTZkanNfbERxXzdtd28xblZlaWVUbjRTMzYtTTJHS2JPTjlFcHVkNGFYUzdsc3hXdTBtMlBFRE1WWHQ2cHJiMUw0V1VrRl9NSVNYYkMyaXp4c200eVVNZ2txSVdOMm9V?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T23:13:02Z",
+   "updated_at": "2026-12-19T08:12:26Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -196,9 +308,13 @@
     {
      "name": "CBS News",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObGFWd2Rhd2U3Vk8zcWwteXF0WVc1Y0RnTjQzRHZBcUhDUE5aZzZFMUdCLUVTcXM2bWN5dlhtdHVQenpnd3NBbWxUalhWNWVpM3pNX01RRUlmQ0xudW92b2pESDVxOGgzVU52em1RYjJVVVo3QVZkUFF4b1VodG1ZVEFUS25fa0JwclBMZ3FNWWRub1BtVUMyZkQzMmtrOEhmMk9UUUNFV1JKSlRxSmpMR2ZFLWozQkYxTDVkQVJ1cXdBT0pkeU05VA?oc=5"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUVF1SEtUdzRKamxlMnNBR2tOUDB0ODI2aTB5WW9nQ2poNGlldDNPS3haRFlsN0ZIZndTeGZfZGVPX1F4MVllcVBPNkNjUzNlS2QwNzFCVW93TkEwVl8tVmgxSEt1S1U2RTdsVWlwMlAtNUg0V3VVMllmRVVMWTFZOEhqYmh5ZWd1cHVJWTBRYmVsZ3dzaXJHMW0ta1puTVdDT2V6UW53cXlxdlZwUGdtQVc0Z2wxcjQxOExHb09iSE9rT0Np?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T02:20:41Z",
+   "updated_at": "2026-12-19T08:12:26Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -221,7 +337,7 @@
    "ongoing": false,
    "alleged_cause": "Coinbase has ended its relationship with identity verification vendor AU10TIX after a customer data breach.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Coinbase Drops ID Vendor AU10TIX After Data Breach The Defiant",
    "detail": "",
    "sources": [
@@ -248,17 +364,29 @@
     {
      "name": "CoinMarketCap",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGdTaTRhNXZ6VDFPQTdBMDZxNEItejdNN1B1cUlMX1UyQkJiMmplT3BjNFpDeF9tYS0yOHZmX09VQ1dmNzI5eVZGU3RVX3Vfdm00N2hQYXk5ek9EdzNpd3dQZ3dWRUwwZTZSMVVGOFlmeF9MWHVrVjNreXBIR3JITFhSR1ZHRzBGWkM2NE1aT2NUeVVack80?oc=5"
+    },
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR3NaYzZpNFEyNms0MGNDZUJfaFdGbE5WaXlEWkpEdWRDOHBLd1N2Sks5UzdRTEF4THIxc1l6ZGIwblRhc0M5STVTQVdhNkk2aEpldC1YbzZ6X3FETWh0M0YyTVJOckRwTUxSQ1YwYWJnYlJiV3FrbGFqTUhkVHZtNkNn?oc=5"
+    },
+    {
+     "name": "ForkLog",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlh5Z1NMVnlUQkJFYnNyMnByY2s5TnY0RURoNHowQm54ekNqa3pYUDh1Rk93RzJ2T3RnWDVDRnhmc0RUb2NuVmFQNU1QVTJLdVkxN21wOUVUREQ1SXphUWtGUEpQVDAzQkhWUV9VOE5CVklDRUdlR2VIcFk3MzM0c194RmpRTWdlVlVmeQ?oc=5"
+    },
+    {
+     "name": "Crowdfund Insider",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX044dENVU0xjYWg0eHU3XzJZZmJOT2FfSkk2Ty1Wdy1CaEVwZ2RtUGtOR0xSNFBuVXZ6TlRLTDJyQzE5QU5KUWdFVDI3YXJZS3c3V3FHZDhiQXpUTUhUQktWbFVFWE9JYkU2VXJ1YlZnSzhzUF82ZWZucGE1Mnl5YllSaThFczBlZVRVUzhkY2lVSUw1Z2pTNDViM19LakhKRTA3YVVVeFR5aldxMFJMNWg0enJVWXU2Y0hEd0NyUm5PZy1BRWkwQ3pnOEtaeVNsM2tONA?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T02:20:41Z",
+   "updated_at": "2026-12-19T08:12:26Z",
    "scores": {
-    "reach": 1,
+    "reach": 2,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
     "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -1180,9 +1308,13 @@
     {
      "name": "Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRmo5STBDRlo4a0FSc18tZW1GRGlUR0lVczA2T0daeUktdXdjZkEycXdFb2cwNEgtS0lzZldMY205RnZNN24xdkNGbndlV3Y2ektLSGRkcnlGcldxMG5EZ2k5WlUxbTI1TklCbVFqdXpWRXFuWlIwcVVLbHVLckVTSWZwR016MWRlVGdxdzQtQ3NCdU45UGI1Wjlqelp5NFdVSVc0Y1lndmxqbEZoYmQtenJn?oc=5"
+    },
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbjVnQ0VTSXhXY0hBdTQ1YWt4V1R5eXU5UUk2TENGSjU0UlFoRGRZSmt3d2EtZXZQcm9CMjRFX2gtNFZnUkJoTVAxY2NwS3dYdTNySHpKQ0tkXzFUbUtNc01pRUdFSXlmOG1pcVZ2V1IzdTNrVTQwSU9tamVsQm5YWFJ0R0FLc2xJ?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T02:20:41Z",
+   "updated_at": "2026-12-19T08:12:26Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -2008,9 +2140,29 @@
     {
      "name": "KVII",
      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQVE9uUU1TamM1engwYzNvbmt2Ni1EZjNPQzJ2NkNIeXJtLWZVbUszQmF1d08zNXozYjlFQURrQkJrUTJlR1dNazhjVGp0Q0ZmdE9XdzAyNnBJaS12V1BUdnRiVkxpNTZsQU5pRElkUi1Dbi1pc0NKREJyQTZsZ1diSHNtdnRsQ04zZjc4NXNnVjJ6LU9sX2l2NFVYWjJpZ3E0YTY5QnF1MjhaakhSM3dudVk3VlpMX0V1QWk2OFpfZ0xHUkZqS2tkcWNDQXFlejN4S2ZpTFl1WktOR0dUVUhRTjdyTzFPaElBdDdwZkpoN1JYYWdlMTdBX0lWUUZSQWN0WlhSSmVULTBxR284MV9WYm5idGgzYnl4My1lUEVYcmVxLW1mUHJyemd0UzBDT1kybFZNZTJqVGVyd3VmcXhSMWJkaVdGem5rTkhrTkdiTU5McThEMzlkTUZmOTBkaDktenREN01BM1F2eEdaT0E?oc=5"
+    },
+    {
+     "name": "NBC Montana",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZW1FZ0IzVWNDSWxxQ2tGTkZyYk04eS1fd2tfQU1CNWZQLU8xX0FEa0pWQ1k2bS12cEp4M3NoYzYwV3VINGx4aUoxR2hmUjVBTDlRLVZ4Sms2UXA2Ml91SF82RVRuYmVZMEhZdXlpMGRxaWd4Y1hKbG9VbzlIYm1WQnlUUGJyOUwxbXVfaERFM2NEX0dMX2NLd3ZpekJfeVNHaE9JdU9RM2ZIZDZIbWdpQ0lQOEljX3RhOEt4QjBDTEtMWXp2QURFU2Uzb1BEeno5TEhad1VnRHlKVldQTWI0RFE2c1MwNTV4UzgycENZZW5QSmI3eHlsX1FR?oc=5"
+    },
+    {
+     "name": "WTVB",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOU4tZ2kxMHB2ZGoyYm5rSm9JU0d6dzdQSjYxMTlxbWRtd2VaclgwaUcwNm5sQVZlc09OT01faWRZRFI3Yml3UnBoQXNLbk02U2FOU1FUY3hXbWdsMGlINlhLWHpkT1ZrV2NycG50WlM5N3lERHhpVzc5SjNRdDZaNlhZVFo0SUtFMkRVUnJuMkdsSDR3ME45aFVlaEhiZUh5eUE?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5"
+    },
+    {
+     "name": "www.marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMy1LU3pESWZIRVJmSEhjb0ptRTlybEJ5X3J1TGp5Y1MxV2xNOGpBeDBONHBpTHhwMngyYzVLdm51aEtBWk5sWFhteWowUVNRNEFIV1VKMHQ1bTcwb2RNamNEeURPRTNfUWJjbG1LUUp4dE51NjNGMXR4Q2p6TWI0VmZLaUVtaW04YW1BR1FNU0t1emhIa0FzMzZyY2ItTzZxM2F2MmlrRTVHMVpicENyLVIyQVlaZW5FN20yU3JxSXJKRjl4UThsb0FJMVVWTTg1QnhTUzFjNW5wb1N4Q0RsbThjZXc4ZW1iVWMyZ2x6QTVDWTNadTRYdDdKSEZ2TWZScUswcFFB?oc=5"
+    },
+    {
+     "name": "cedarnews.net",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaURGeUJtRjMzR3NJU09FbzFKZDk2UFlXcDAxOHpNMW5kejZIYjdfQ3JCSG84YWItQkpxNlRxaVZTcGNCVWVJbTg4Y3puWHBKODZrMWdmcUFQMWgtZ3RvX2hvODhWMUFGVjZkOTZjQnJvemlPZ2RxbXAxdUUwck8yUENpbGdkODVpa19pMWZpUkZkT0FWcXFkM09hR1hGdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T02:20:41Z",
+   "updated_at": "2026-12-19T08:12:26Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -2416,9 +2568,13 @@
     {
      "name": "Reno Gazette Journal",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcEdqbTNQUnZCS1VDT0tyZ1BOQXBTbW9WVmNOTWQ3ZVlIQzVSQUwwSDRwaEJkdFA5c05GbnJidmRMUFZzTDR5WC1ieDF5SG1CQW42MzRmT0lVZWtYYU55cEFqeExvamtGZHFQN09ra1U1b1dySGxkeHdhREUtMDZmMlBqTEdab1pvVEVZWjNCRjNtMjAxMjFyQnB3SDdEeFpjZUx4TDFGQjB2bWNVckQwcW45cFFVWXV2S2ZsZ3lLTFJOZw?oc=5"
+    },
+    {
+     "name": "KLAS 8 News Now",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3p2S3A5Ykx6RjAzTWIxdEFGX1ZPMjYtTjF4ZjBOWWdEc2sySTJXYkZQaVdUZGZfRjBGbXFOSUFKdWRCSlFaWWlPOEs2Q00wak9vV3JrTTNIMmhINXYzUHVKY1hTRXFnY29mb1Q0ZExfTy1EY0xfb0JlZVl4aVJ4Y1VxZUgtelZ3Y2JLSHB4MV9rOENyZ0lxWWJ0WjBJRUJQQ01rU0tNZm9IMnl0N0E?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T19:50:58Z",
+   "updated_at": "2026-12-19T08:12:26Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -3720,9 +3876,13 @@
     {
      "name": "JD Supra",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0owdkt6dWdYNEw3TGVueUVQV24yWFJiMkVhZ3hCV3RUMjh1TUVIVnJaNjQyTUVPejZTbHdCUzlmeDlIZzdqaF9UUFhFcW5CVUxfZlJ1aWMyOTA4QUdZYXhtb1B6OEFvdW9VLXNrVVZaVHRDQlItUERBVnZBTFpEZUF4cE1yRXc?oc=5"
+    },
+    {
+     "name": "Defence24.com",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQalIyRmJIQjBMUE1Ga3J6QS0zOFgwNFR0c05LWXRLYVE0aTN0UWl2MGlhYTlqWDc4dVRYYWxiblZjRnY4aGxEaGJ3RTNhVGtqQ3g4Rk8yZTQ1RXQ2bWdPa1lUYkdjcU1tWlpJZk1WTGNKUDdiVDUwQUYxOFZGbmVNNGtOSWY4cTRVTnd4R1NPSlNaVzk5dm9Dc1kzcm1iUE82RTRBS0J6QQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T14:40:10Z",
+   "updated_at": "2026-12-19T08:12:26Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -5028,9 +5188,21 @@
     {
      "name": "Rockdale Citizen",
      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQeFpnY1VCYm9XQjJDTUxncTJMZk1Jc1pCTEhaaDJuZnBpdE1KWEVCY0xSbFVBZUNNbU94dmJnVHJXZ21kTGg4Sm9sT1JHUHVLZTBKYUNDTktNWkRMV2FOa1pmNWJPc2pWaUtGTFVuUUFtRjg4Sk9Nek5hcE1NMGFuZEJ1LWJxR09kUUxPcUpWR1NFbU5jVDVoaUUtMUhrUkVpUUNHOEh5emhnci1mVDdCSFZTTzN2RDB4a1pMaUYwajVIOGN0azNqY2FTYkUxQnduUUZwUjNUNnJOS01FRkFmMURhVVVWdk5LbkNJNk4zVkZMZURmVzJxR2V4TzRXWDRRaUNrRjY3ZGF1WnB1?oc=5"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMlVzM04wMHc3ZTVPRjJ0VnZwZ0E0UEo5TWtqdXEzU25sMUwyLUl2RExpd0pGc2lMdi03ZTZsdmpMRUk2SkxCd1g1ZEdsQ1pwandGQ3Z6Sl9EdjBhV28xbUxYVzlFRmd3RW5qbWlMZzVQbHRfbjdZbGtDd0V3aWpZc29MWU1HOFFFQlUyREJSRFY0RjFPLUsyVU5pc1ladmd1VnhnZG9hWFl2TUdRMnp5TWtfUk9zeVdvMHc?oc=5"
+    },
+    {
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdEhEZFdEdVpjcDRwVUpyb0VoRW90aDYyX1FXN3pYQ1ZyS1g0VHVPNTlVSWhES1NwY1VYYUlteDJFQUxLOHdKcnVtUFpDaGs1LVdzdWY2QVl1V3BHWVFyTnFXU0FFVDhDbHZRNUpQbG14cjlnRDAtX2hxQzNRWUZSdWcxT3hCXzVBbHB2ZmpERVlWVW1XTlFqWS10Mm9nN2tMdDctMTBMbk5xQk9xcUFKSkV5eXFsMU96YUJzWXV5UW84cWpXMEstZ0h5TVgxdFg2cE43aV93ZXRLZ2VDRmFGcU1DWERpVEJGaDBjV0JkaDdqbnhTaGI3bG9wNDh2TDdUYVVUZVJkV0VpcFZUaUpHeFVUUWU?oc=5"
+    },
+    {
+     "name": "The Press Democrat",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWUpGcTI3ZkQzem5TQ0NIdUpwdmRqRm4tMER0RFdjZmprZXV5aG05VjNCTnNJTWhpSDRHeEY3MU5wc2RMREhXTE5nMUFfODY3OW8xQ0tkVW1SZzViUkF5cUhxYzNEa3U4cHJSa1hIbzNlaTNuWmRkbUcxel81VnJ3Xw?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T02:20:41Z",
+   "updated_at": "2026-12-19T08:12:26Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -6948,9 +7120,13 @@
     {
      "name": "KJZZ",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbTJpVHNmRmYwMlRRQTdVMzhmU0xHVzk4VEt6ekVoUklSZENoMi1jdEFZLThaNHVtR2tPNVNLQVA5ZzlINHg5UHJoQUw5MTczT3lCbEtIZXFHbzdTTDZvbGt6cFhLb1llQ0RtUTR1bHRKdGUzdnZWR3MzemlXRmZvdXluRFJGTHFOdTBFTTFYZi1QRWJTOWpHN3lMbDZrN3l2M1d2eDBOWGtScHJXS29SYm9jSmtwRjh4YWJjNmpvbEQ?oc=5"
+    },
+    {
+     "name": "AZ Family",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVRJdmFaZERrTzZHa1ZmUDB1VHFXZXdYdWctVjRyWFpPYno5T1g4RGtVOE1RYnVQbUEtZ1JNUW02NVpyZ0RQT29UQ09kS3AwenRwejFXRDhkc2hLUVpybGFTNXQ3TmgxbzloZ2lTczdaVzdKOXJWMzhNeWVvYmZOWkxwRnF0VGZoYUFPLUZJY1NHSDQ5d2k1S001Ul9saF9Ka05PZF96RkdUZUdXRHfSAcIBQVVfeXFMTjJERTVSSmN5UjF5cE5SQ211ek9ZMDY1Y0dHM3RPSkdYamtUcEdWNmdSV2xUX2YxQXBGZTVpWWFyQWlLZXRIWFdPaXdmSzJtd01BRXNBczlyZ0tiMGZlVWpSU1pNaVNFN2xMaW5RZmtDd3NxSm9MeF8yVFVPY0V1TWo2T1NvUUxwMHZuQVJfUllNVWoyN2NVeUQtcmt4MExGZU5VMkxieUdVbmd0NUZpTml4Zk50Z0ZjVkhfWFA5Ymg4bEE?oc=5"
     }
    ],
-   "updated_at": "2026-12-12T10:29:49Z",
+   "updated_at": "2026-12-19T08:12:26Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -33285,7 +33461,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T02:20:41Z",
+   "updated_at": "2026-12-19T08:12:26Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
