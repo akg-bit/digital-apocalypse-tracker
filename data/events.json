@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:04:20Z",
+ "generated_at": "2026-12-20T19:57:56Z",
  "events": [
   {
    "id": "819d3191f7ab093d",
@@ -7,11 +7,11 @@
    "category": "data_breach",
    "target": "Valais canton public employees",
    "headline": "Data on thousands of Valais public employees stolen in cyberattack",
-   "started_at": "2026-12-20T15:42:30Z",
+   "started_at": "2026-12-20T00:00:00Z",
    "reported_at": "2026-12-20T15:42:30Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "A cyberattack reportedly stole data of thousands of Valais public employees; the cause is under investigation.",
+   "alleged_cause": "Data on police and judges was stolen in a cyberattack; the cause is under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Data on thousands of Valais public employees stolen in cyberattack Le Temps",
@@ -20,9 +20,13 @@
     {
      "name": "Le Temps",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbTdTUHNlZVlVR2VpT2dCLTZnT2FvdUc5cEZNT0hrS2djWHZ2UFI0YjlRNnF2bVZVeTFuYmYxem9JRV85aE1xY25lUkJWUVNtTzB0LWJzOW1qbHB3VVJuWE9nTDhhVkJkaTlQcldoVGhuYTB3VW13X29rQWNwdF9RMjk5aUVmYlpneGtRQmJzTzJUM0gyckVFT1Y0Nm4zelBrbEdMSmJLd0RyRmJudUxtMQ?oc=5"
+    },
+    {
+     "name": "The Daily Star",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbG1VakltRzZuMU45SGM4STNPUVpHcExXcEtSLUR3LVNMYTFnN2JVY2g3bW5helQ2SXBCTHZiUjBkdW95aGZvV29zZE9LM3MwbUtuSVBSNGVzVEVUSk9XTzRkdUpoSTVCR2xwX0g5TWlrMS0tYzNKaFl2dnA1aHJYSjFxaE9ieWdYVHlLTDhRWk9kX2szN2xjWGFRR09ta211QzZQNm1n?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T16:04:20Z",
+   "updated_at": "2026-12-20T19:57:56Z",
    "scores": {
     "reach": 0,
     "criticality": 3,
@@ -71,13 +75,13 @@
    "category": "cyberattack",
    "target": "Libya state-owned telecom company and government websites",
    "headline": "Cyberattack on Libya's state telecom disrupts government websites",
-   "started_at": "2026-12-20T12:18:34Z",
+   "started_at": "2026-12-20T00:00:00Z",
    "reported_at": "2026-12-20T12:18:34Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "A cyberattack disrupted online services of several Libyan government agencies; the cause is under investigation.",
+   "alleged_cause": "A reported cyberattack disrupted Libyan state websites; the attackers and method are not confirmed.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Cyberattack disrupts Libyan state websites CNA",
    "detail": "",
    "sources": [
@@ -92,17 +96,33 @@
     {
      "name": "1News.az",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdWdaaGxkdzFCeWVqdW1lRGhKb1ZJRU1vblpxME4xeEVDdm5kcHNsN1ZhcDBxN2RHOENna0tVbTZ4LVRNYndYRlN6bURCcU5hUDBVVWNQdDBZeVpTMjNGbHZNelpDV1N6V0lBWEY3X2tBTUlEUXVIY0JIWGlaTXdKNzMwMDMzVDRIYnZ4LXpYQWpfSWVhSENTcl9JZ1QtR3pHNVR3WTRVanZFMUNEWGJ1OE1LeHhUckxm?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVJLX2hHUThzeWw5M19IRHpQWkNXTXpvYzg2ZEtXRTVkU1poME52WGFDVzNLUWhGMEdKNkxLOWQ4OXhtcHB5QWJSQ2tQbzA1UThxY0pmRUpIUVlnTkVQM3NNSkt2TFZoSnU3WnBXNXoxQWxfT0Jab2tWZ3drSldNbE1aSUgwc3NtbEloaWhvUk5TUUpqLXc?oc=5"
+    },
+    {
+     "name": "StratNews Global",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkdqbllmd2VQbENTaHp3ZzdGckFZVHlrYjNjczlwQXcyQU55ZDladmN3c1pHR1lWWm1FY3JWeC04XzFZNHJhMUVfZkY5RUFlVFgwd3k5LW9uaGxweGpiVzhXMzhyWEp0MEVsbzQ2TFQwMXYxR240SFJ6azR3Q0lrMFJESk84TV9GdXBBQzNlN3M2WG0tUkhrNg?oc=5"
+    },
+    {
+     "name": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObEpIbnhFMFBiQ3o1M3VGNzg5LXRpRU81M25ienB4N2RZSElkTlNvRUFWamdzMy1oZV9CVUVkeDZmbEZKOVhfbDdMMnNETEdSd3g0bDJROU9qV1owdGFucmNXQjFnR0dWV2lIOWZXVFVncTNFMWljcEhwMEhWUTc5dUlsTmxtU2ZXTmxIVlg5YWRaRWo1Yng0SGZ6c0pGTnlqTWxFblRlaWtPcEl2TXhPRHlteWk3MWYwQWtmcEx6S3BRWThFb0pIX3d3ZFhWU0hYdFlkQUp4VklIQUtjMUJF0gHkAUFVX3lxTE51R0xCLUxWWklqQllvcjJrMVZvbmduN0k5T2xFTllJNEVvOVJaVmJSU3hwZlNUc09UbDVuTEtaUHUwRnYxbURUU1pJb0p0S0x5cG9hRXZjeFNFZ2F2ckR4RGd0MnVHS29OOVFoVk9yMXlwU0xJd1JfZE43N2VQNDVPWVFyZVVGLVAzeUJHLUdKcEdJTDQzMnRBUWtLMTlMNWE5V1hBNV9ad0JURVg4UnF1X3FuSVZlTWFqNGx1TWpQOEFjMTZLYzlNM0t3bUpHQ2VralhpX29GT01UM1NIU3JIa0lwRg?oc=5"
+    },
+    {
+     "name": "Libya Herald",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UelBCZVlMNWp2VGVISlVpdnpSWU1HSG0wUnhUZWlRc2R6YUtYTWhrRmdMcS1paExPazZ2bW9ITXEtcmVpVWxfWWZDdzk2dVY1TV9wTjFPYUVSSFpYSEJYbWNPWjA1eEdfd0JJT05VN3oxUnhaaVhoRVppMGc?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T16:04:20Z",
+   "updated_at": "2026-12-20T19:57:56Z",
    "scores": {
     "reach": 1,
-    "criticality": 2,
+    "criticality": 3,
     "impact": 2,
     "duration": 1,
     "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -336,9 +356,25 @@
     {
      "name": "Taipei Times",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10SjN6Y3d4WDlqa0J0MUsxRXVEd2lWSWNXV2ZUTTcxdExlbUFwbEtQMXNnT3lxRGJQWmRFSG1sVGtZYk1aVThiVkVvMURzM29DelFXVWoyMUljVEx0eUxucU8zVHRJdUxHcW9iTFAycWRHWkxRZzV1bQ?oc=5"
+    },
+    {
+     "name": "The News International",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSHBVRDBqQm41cjRhXzczQzF4bEhrTnlQY2pqRXpHaXNCZk4yTWQ5QWdYSWNZVTkxYmVITW43Y2o0aXZqeW5pYjRJS1Z3amtmdEFzRlE3djV1bVprcDF5OW42SEVwcU1aanFJeEVBb3JyVGxIQVd1c3lOQnNvaWFqOE9Tc2lNOUtZaFhkMDhZSmIzcW9fVXNiZ2FyNzZfNXNMTUtpNWVCbHdQcC1SWFk3bWc0ODY4WDZWS21YTEpjZ3HSAbwBQVVfeXFMTUhtai0xU2E3WHhhaHQ0VDFXaGhHdE5ubzhLYlBTempTcjJXYTZOMUxESEc5bm1tRzlPYTlwdkViU1A4bDk5QmcxUW9vUHNDdDdnTTB1VVhoWGxld2NTdzlmYkh0OGNNbXY5OEFBTWtFU0RzdGROM2s2TnB1OU1NYkNRTTRaMmE1Z3A5WER4ei1EV2hhamJmY1FZeTNsU2I4MF9wTzk4Y3g2ZnI3eXBBWVRJSDJ6RmY2WlF6M3Y?oc=5"
+    },
+    {
+     "name": "Morocco World News",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVm1XeGdnTDhWOEVoYTJBZnJhNm95OUxtZHU4MlBEaEN1RlhpMGRnZFNwa0ZwMUxZY0lRU3BLRjVUaU1vbjMwd0l2Q1JMZ2lfclI5YnZSYVB0Rm1qMGRqNXl5NkpoeDNCem1LRWRZV3JPR1ZJaUIycW5yb3ozN3BCRTJEUDA1LUdRaGRFRWFtaUx3YlMwdXBQQi1McE9fYnVHSFEyNjVQYWFkWUxRYXhIeTBldFFPcFk0bnJtR013WDMtN2g5ejBtZWZIQzNFRlV5ZVVr?oc=5"
+    },
+    {
+     "name": "Capital Brief",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUW5hbU1nWmlEcjQ2M0p5RnA2cWFQZi1ZWGFkTjAxMFlScVp2OTJvenp4bFU5eF8xUDB3d2lIc2o3cDMyYnJFRXgzQVhPN1VqUnZUck1zbHhtdVF2T3pUb2NJbE9WelI3SDRrN19hcXhwOHNCU0o2dlRMbVNnRmVQcy02OW9oNGwwODljeFYwV05PNmpCLXY5S3NPQ0VtODFSMkxDaHlUM2JmemRDWTJMUndVWmlfMlBUS2RiU2FkVGRmckd2TGliWEdVQU80dw?oc=5"
+    },
+    {
+     "name": "iTnews",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXVCSjVCcEZFUGZNLXVuc1c5aXFWVjY5TlJCZlZWTlptcjdWMHJWYlFZcU0wX3VXcy03WjY1VW5PUGwxRE1jSGhEQXhuZXBUZEcyZXlkQ0dTSm03SFhwbWVrcXExUjR5SVZ4WGtFbnFsVjRUR29BUVBORlozdHN1NmlMYWtKZ2lSMVZxVlZmY0R2NTBncDFoNVZfdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T16:04:20Z",
+   "updated_at": "2026-12-20T19:57:56Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -589,7 +625,7 @@
    "ongoing": false,
    "alleged_cause": "A source alleges a bank vice president was tricked by a voice phishing (vishing) call.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Bank of Maharashtra Reports Cyberattack, Says Operations Remain Unaffected Gujarat Samachar",
    "detail": "",
    "sources": [
@@ -680,17 +716,21 @@
     {
      "name": "The Hindu",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOakV5VVBFQmVvRnVJZW1tWmVuMGY4R2JIdEg4Q2ZFNHVGOTZHMFJ0UDhIaHR1d2NlVnh1SUtyakhMeDl3VC0tQTBmeXZobUJHVDNpQ2h3WE5sWDZUU19jNHZOTk84RXFLRW0zU2NTMVo2VFloUVNzWnVYb2xidmJFaVQ4dkMxSklicGNtMGVuTnQ4S2Zpd0F1aVRyMzUweDhjZGwzV2lldGF6VnItNFNkR0gyZGhkTmZTdjFv0gHCAUFVX3lxTE91aVBrWlFiVzd6MFhEM1RHSnBZY0w3MGRtSERjQzc3MnFFbE9XNF9kR1BVTmJ4eFNMUFFOU0t2MlR2eG51VERfdHNlZlotcGlwUHhwcWtSbkxjQlhnZnBqemhTbjBlVk16S0tKZWhKV2tid3ZyQ083aWlGZ3lYOHAteDFHVXY5RndyR0dKOFpxeUlwQ25uMi1lMFl4WE1RMUR1VFhjakxrM1I2Z3FDTmFMdDRfTTRVLUktME5XV2FtOVZ3?oc=5"
+    },
+    {
+     "name": "NDTV Profit",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWYwcmpERE1TRi1wdzZMdkJxVkVIbHdIT0gxZUdLSExYZ3RPZ1hydmw0YjVxNDEzeDdTblJFMVhjbHFLbzZWeTZsYXVQQUw2cFFjRm9RLWJqQXBRaS1PTk42aWMxREozM0U3LXJjZnMyYnpNVkZ0djZfaHkxbEV4X2Zoc0RCVGlMU3lMOHdZTFJHaFFEc1o5LUgwQjZSV3o4MEdiR2tTVGhZYW1ITjEyZUd4dU1wNUZEeG1zQ3d3WFRvU2M3OFhqOQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T16:04:20Z",
+   "updated_at": "2026-12-20T19:57:56Z",
    "scores": {
     "reach": 1,
-    "criticality": 2,
+    "criticality": 3,
     "impact": 1,
     "duration": 1,
     "coverage": 3
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -952,9 +992,13 @@
     {
      "name": "Magzter",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN004REY1Vm8xeW5rWUpfYXludkNOT3JiZk5ZcEdYcnNmcVh0OXJDLTdickdMLXVoZUtKcGpSckE1d0dsMF9OY3dGbl9xWkFmYTFzUmlzc253MlgwWHFEd3hfdjl4RDAyVXJXNVJNZlplalF1c01iWnVWa3pkS1M3RVl2dWx5ZVBhZXVBWGJYMFMzRVpFSkczRDZFLWJnTzllQ1FwaW1IY3Q4d1d5VUZLcg?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMFlGRUEtUjVYWWRjNDdtMW1Tb1dkU2s4M2dYV3gzc24xZGhhMVc4ZXpCX2x3UnowV2o0UFZlX2ZxLWxYeFU4a2pOMFduU01jZlJOTGd5dUNreDU0YmRhX0M1S2pYWldtcFVCZXl5cERfeGMxdlk4Z2xlVzhYTGxNemM4ZmNqRmM?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T16:04:20Z",
+   "updated_at": "2026-12-20T19:57:56Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -1044,9 +1088,13 @@
     {
      "name": "101 WIXX",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd1VvdVBkM01rVmtBM0h5c1EzQXkwcFZGMmV4SlNiNzJMUHNqclRINWVHVEYweUdJNkRoZ0Iwc0ExWWdCUlpGUm1xRmxmalRHYmlEdUdwaUR4TFlrU0RhUXoxY3BHcXZGSmdPUXJHekdSYnZIdE95dTJpTzRaNTVKVFM2ZWZWRHJQN1V1NFJPUGpteHRoUzB3UUtfLVlhM2kwdnc?oc=5"
+    },
+    {
+     "name": "Hartford Courant",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTkYwenJLWGNaeGZhMS1qaVltSUdjZEVRaENkLVZCUG9jUlFfNVdheExXRHhIRG9zdEd2R0dFN0czVnZqQUg4dWNtbXBKZEVCTU4tWUt5U1UxZFpNSFZVMW1aR21iNTRYSjZ0ejF2eWlvWVl5YzkyVUwyNGVQVHlFLVNRTUM0RE9YaVpQc0JUZVc0Y3FpbkFGZU9FQmhjTF95c1lhd0FR?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T00:09:46Z",
+   "updated_at": "2026-12-20T19:57:56Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -1948,9 +1996,13 @@
     {
      "name": "LinkedIn",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU21OT0xCWDBXWUNOcFFqS2tFYzlQS3AtamRrSFRLUEpCU2NoLXpkTjk4LU9qalhKMVU2dW8ybnhZV0VrX0o2ZE1DUmVnd3RQZE9Ec1JGdDlzR0Q1UHVtZHd6QnZQeFVPOEVTUlNIQy1ZMFkwSGpFVVFDRmlMV3VkdExNYzJPbUlYYXV1TGNKbw?oc=5"
+    },
+    {
+     "name": "NewsNation",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdXFOZ3NxUHEycmJvb2lKTjBINW9LWVI4YnZfQ0dUY213R19MYTVPSWcwUndwQTV0MTJNT2Y0cUljX2lHX0VLZDlBLVZ0UUpBYnNVcUpWeEpYRE9odl9WZmU2azVhV3pZSVRSSGdmX1prX1pSd1FZS3kyQVRKSVczQ0I4YVNKMnkzSHlLY0wxb2RUZFdXd2NZYmxyRUcxcW_SAaQBQVVfeXFMUEZMc2FKb040OG5hNkJQdlRVdGNWNGV4TmI5bDVFTVlqQy1rVVRhZDJMOHB1MllodnJleGJuV285S2lBd2Zia0MtQUNmYXRfdnFtdEhWTjdfYkxHdXJ4cFh0eUgyZDhsZUhLOElyaWk1aldYX3dXZGdBSDN0ODZKSDdxME1wTGlXLWRpYk5ocUJTdHdDNzU2UGlvODlFNENmVm1tUzU?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T19:50:58Z",
+   "updated_at": "2026-12-20T19:57:56Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -2716,9 +2768,13 @@
     {
      "name": "Daily Voice Of Asia",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUUNKVVEySG5ONTRXaks5TTRzWGdMZmhTRVdOWVVwcHlfcTJlVndxSlJDVFNmNnZXSEZaWFBmVXVrSjZXLUhGajFKRDhDbFVUT3U3cVJTQkpPMmRZVWF0Y2xHNTdmOUhTaVR3dnN4YmRtWnRVbzRLNnVpN2luR3FtamdtSmRUN0h1THA2dmZn?oc=5"
+    },
+    {
+     "name": "Edmonton Journal",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMFk1SkpHOFlTQVhBeTA3STkwQXpnaXVCVXZjSWdobDZzRVZnV0R1Qm5jY1dhei03Uno3MHNzM0hyeEQ4TE5ycDNSbzBtUmJDLThiY2JicjdMRHRWS1Yya0JQRS0zNUxNUkV3SVZYVmZ3Y2lFbDZPMjJ1ZmF3OUdsY2IxbHJGQkZqS3dkeGJuVU9mRmlibDU1em5QUktWd2lwY3lnajNyaWF1VWkwUzJtRXpucw?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T16:04:20Z",
+   "updated_at": "2026-12-20T19:57:56Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -3131,11 +3187,11 @@
    "category": "cyberattack",
    "target": "Virginia state agencies",
    "headline": "Cyberattack hits four Virginia state agencies, prompting new security measures",
-   "started_at": "2026-12-16T10:10:17Z",
+   "started_at": "2026-12-16T00:00:00Z",
    "reported_at": "2026-12-16T10:10:17Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Cause under investigation.",
+   "alleged_cause": "Officials say hackers got into state networks; the cause is under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Cyberattack hits 4 Virginia state agencies, prompting new security measures WTOP News",
@@ -3144,18 +3200,22 @@
     {
      "name": "WTOP News",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNamg2YU4xWTBBSHItZUFSalFKZnVjSHJsanNGY1JpRk1kaXdwUkhCOEdraWlZeE44SjJRVjRJN2N5T3NDNmphNDZ4TVVRR0RJbUd3ZDBqNm9PTjNlakwzY05hRkVQcjVaT2VBc3dvMjNPV3ZxNzh1TU1SS2NqRE15SktnZ2dkQVVsX1g1aloyT0xBV1cxaThzR0FoODVYOG16Um5Zdlc2RURLSVNvX3c?oc=5"
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMjBDdDE5bDNHcmdwbGF5VnJvZ0lmdTlETHJ2OGoyNXduUlFfQU91RWlQazQ4NklFczJ1eVNmc3F4LXZLaUZWTmROY0F5UWR4NWg5NU9TYnlTczJTYTJKdjhFZFFmNW05dEkyVXJuQTVDMnBrOHZUSEFkODFZcV9WWXZxanhhQTFkeFNjbUdrUnVENm44c2tZSFdmUkE?oc=5"
     }
    ],
-   "updated_at": "2026-12-16T19:53:26Z",
+   "updated_at": "2026-12-20T19:57:56Z",
    "scores": {
-    "reach": 0,
+    "reach": 1,
     "criticality": 3,
     "impact": 1,
-    "duration": 0,
+    "duration": 1,
     "coverage": 1
    },
-   "score_total": 5,
-   "severity_note": "raised to 3: critical system"
+   "score_total": 7,
+   "severity_note": ""
   },
   {
    "id": "dc4b3f8aad114df0",
@@ -4660,9 +4720,21 @@
     {
      "name": "WOWT",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYVNKeVN3YUlDcklHLXRqa3lSWi00S2ZISWIzWW95aVcycXhKUVV3cFRhYlhWS3NrT1lxYUhVV1VZN0VVaUZWcW94bDFydUFvYWdNYXZBZkNHTFlIbVBoRjFJQXp6bEdfVWV3aGVxQ1JmRG93R1lydVRIcVA1SW9iTENWMXNIWktSQ0trS3dGMGxRMkI5RVUtbGgzb01UY2tLbW0zZQ?oc=5"
+    },
+    {
+     "name": "Omaha World-Herald",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVRLeXYwdzc1ajJzeTBJdFlBZTg5VlNrcU1HUEQ3V080aEdmX091LWZTazFWcDl1VEw0ZjU0TWJ3dmhSbzI1eHl5Y2ktdE5nUWItQ2xEQ1RnTklNV3dFWDgyUHhTT3hWS0FfQzB5UjVBVktROG9nbzV1U2MzdU9EMTlKZkc?oc=5"
+    },
+    {
+     "name": "JournalStar.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeVFpVFpNaGpCYUpGR2sxUHZnXzhLSzhZQzlvZTc5WkxBTFdoNjlqcHA2TVJJa08xblFRV1FQSVZvemJkTUpTcW9sbWVoZ1dveVZzVk1HNE90VjA1QlZBdm1vWGYyRVh1QmJNd2RjYmU5amc1MkdYaEt0YnFOdXlhSFEyaVFucGZFSmpTaHRWVEgyMFBGeTQwRzJjZ1JkcXo3ZUFVeQ?oc=5"
+    },
+    {
+     "name": "WOWT",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWUZsRmJUYjB1Z3B3R2dxMHRNSnpzU3prSEl3anhHR29nTFpQa2pqelJKT3Y2bm4zMHBNWjJDc1QwS3ZONnc3akZkaDdVV2x6WHpiUjkxMTJxU0U3Y2ZSMW1NQnlfdDFoWVBnTVgxN1B3aVlRRzNETUIzYlR1aEVaajFpMFN4aTRIcjhhVVFzcHgteDNjOUt6Sk82ZzBJTDR2RjRUZEpESW96bWcwOWc?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T14:21:55Z",
+   "updated_at": "2026-12-20T19:57:56Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -34841,7 +34913,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T16:04:20Z",
+   "updated_at": "2026-12-20T19:57:56Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
