@@ -1,6 +1,54 @@
 {
- "generated_at": "2026-12-20T19:57:56Z",
+ "generated_at": "2026-12-20T23:24:30Z",
  "events": [
+  {
+   "id": "b10f45dadf2d348d",
+   "key": "news:eurostar-hack-2026-12",
+   "category": "data_breach",
+   "target": "Eurostar travellers",
+   "headline": "Eurostar hacked, travellers' personal data and bookings exposed",
+   "started_at": "2026-12-20T15:46:01Z",
+   "reported_at": "2026-12-20T15:46:01Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A reported hack exposed travellers' personal data and bookings; the cause has not been disclosed.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Eurostar hacked: travellers' personal data and bookings exposed FrenchBreaches",
+   "detail": "",
+   "sources": [
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOFZzQVlINGZKdWtFT0prTTBfMzN6NldFX2xQZjN1QWhoNm9KMzRYemY5MWkwMzJsTFMxNjNXOE1FcERaSlFYSHp4WnVnLUpWQ0kzY3JBV21xU3hhYTNqOWt6dFA1c0FzSVBsM2lGMl9STk5kd3FJRzZDUjBFTTRMb2xGb2dqeGV2eE5ia2VsYXVrSzV2SHNDYkVhNU4?oc=5"
+    },
+    {
+     "name": "The Telegraph",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcTBoSTNybnRDNHd4ckdwdDdSQjM4Mi1vMUcteVdyemZfQkJFQXQzTll5WmVfY0wxNzJHNF9CcWdyTFV6Y2RpaVljZXRMSXNsY21ZV3Q1MjR2Q0I3dnFIVTQxYkwxSnpqcllDSXpQdkZnUlJjbFloWkN2QXBrdkRsc3RtOA?oc=5"
+    },
+    {
+     "name": "US Muslims",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTXpGSFctZ0ZpVWlVNWlLRjN2NTNLMm1EcHl2ZHB0Z0FTU213dVE5VWIxcENuRm9aYXNlNWNZalNZTXBEbnFBdGExQkJwVHlxS3Vmc3JHR0p3WEZXWVhiWXJIOXM1YlY5d1MzWldzRFNWVmtEUmRUMWtXNXd1dVJvSEtGZFhEQTlEU0EtUTRZYUJGSi1paHpJQ3QwdFJOOW1pZENLMXNzal9zd1F4Y0Q2dXVkSzB3VWZMSmfSAcoBQVVfeXFMUEh6REN4RGZrWjY3VzZIOWVRbEdPbkdRSmtBWG5yV21ZTnFHcEU0UTJVNDR0ZmwzWW50RDlYYW9CczhZNnFGWTNJbGpfZWVFRmJURlc1ZWVVRm9ldHBnY0YwalFlWENjWlJiTDRIZzQxUVR1aVpvY1JiYm5wMTBVRlg2eEc3S0RYWDFJZmVzY2tHSWN3TUtmRE1ISXozemNLX2dIbHl6X3lUT05mZ2V5dUFGLTBYWjBNMWFIUGlEdXpKc1hFcnhiU05rUQ?oc=5"
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXhIR3pWc2tnQTVUYTNzQzA2WFlsbFhVZ3U4SHl1WnBHdmxVbU93LWp3MDVXVTlySnJSMllkZy1kbkhBMHdXLVJRdko1TE41MGI4ODdfX3F5UEJHTjRud3Z4ZXE3SkZuMGt2X0tkbXUtNG9sRDBjaENxWjdHMi1vMV8ta2xvRWNDSzBlZVVHX3BIaTZRUlZ6VUpjNHgxRDFUZDFYeVhERkFtZw?oc=5"
+    },
+    {
+     "name": "The Times",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTGRsczhIMkUtU084YV9fSERYQ1dub05mTVVXSFhKWnF1Z3k0T0VnQlBSU0xIN0w1REk2Y0c3NWZGMnhySE1uQVNEdjh1Q3RpcnVPT2lPNzdJbHgzbF9fRjlLbHpzZzlZdFFCeHY2Y2x5eVNXck1jSnNvYmhDZVY2Q2xPTDU5N0Z6RHdRSTln?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-20T23:24:30Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
   {
    "id": "819d3191f7ab093d",
    "key": "news:swiss-region-police-judges-data-theft-2026-12",
@@ -112,17 +160,21 @@
     {
      "name": "Libya Herald",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UelBCZVlMNWp2VGVISlVpdnpSWU1HSG0wUnhUZWlRc2R6YUtYTWhrRmdMcS1paExPazZ2bW9ITXEtcmVpVWxfWWZDdzk2dVY1TV9wTjFPYUVSSFpYSEJYbWNPWjA1eEdfd0JJT05VN3oxUnhaaVhoRVppMGc?oc=5"
+    },
+    {
+     "name": "US Muslims",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVNJekVyRWY0TjRfZlFKbzBfZjE1TGtidEY0X25IOF9rZ0M2aW5VUUhKeUpnUzJwdTFsN0RaWkJUN0pROV9HTC1ubjJ2djhXc0ZhZVM0RXp4TWlSUEg5Y0cyekN1ekM1d24zVGpRa213ZFlDN29aaGxjMGhyQ1JCQXlpQmMyU0R0ODlQODNhd0hwSG9oMzRTc3l1bXJmZ9IBrgFBVV95cUxNU0xtU3I1Q3NPQnRNb0RwV21SU2xZRjB4S3VYRGMyVmFxUnBjZzZ4bFVpaF9HazBOdEg2dVJxaWxZSVM0UjA1Mjl5N0t2aFNOcGRScHhhV2FCNUNHUXZJREJjUTVhd01TQ1p5TWUtUDBQLU1fenFqbEpxZ00zb2xwS01tb3BVa0NrRTFtQ3VWcklYZVJCb1pwRWJvRVlkaEtZLWFKVnE3T2hIZWsyMFE?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T19:57:56Z",
+   "updated_at": "2026-12-20T23:24:30Z",
    "scores": {
-    "reach": 1,
+    "reach": 2,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
     "coverage": 2
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -372,9 +424,17 @@
     {
      "name": "iTnews",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXVCSjVCcEZFUGZNLXVuc1c5aXFWVjY5TlJCZlZWTlptcjdWMHJWYlFZcU0wX3VXcy03WjY1VW5PUGwxRE1jSGhEQXhuZXBUZEcyZXlkQ0dTSm03SFhwbWVrcXExUjR5SVZ4WGtFbnFsVjRUR29BUVBORlozdHN1NmlMYWtKZ2lSMVZxVlZmY0R2NTBncDFoNVZfdw?oc=5"
+    },
+    {
+     "name": "Yahoo News New Zealand",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmY0d20xcVlCNDBJLXpPaDIzdkFBN3V3S2M4MUJEWHpLUnZnZ2RSQm1BY2NncHZvWEdOYmxmZVhKdUJQVDhYbXVYcDB4VmlzdjJsU3I1XzRuOG5nZDI3Z2ZVMlZlcHREYk5Ma3VLRDJjSjZ2X29TVWgyN2QxSEptMl9xVDk?oc=5"
+    },
+    {
+     "name": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WOUI1eFN3cGU3Y0p4bjZtWlZ3MWhZVTg2dUlzMlBZNG9nNHRPU3dSa0Vyb0JkUXF6RHZfM3UzSFpNVlQ5ZkM0eEZyRDhvZ1daVXpv?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T19:57:56Z",
+   "updated_at": "2026-12-20T23:24:30Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -3616,17 +3676,25 @@
     {
      "name": "Oil City News",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMzB6b09TQWtpajhZcThfcU5oeWJQT1htekI5NVdlb1ptb0M1cHlWWDBwZEZZMGdIRW1GUU1zNHNEaEV4MkM1VUZ5bTI2ZXdOeHBTVHJ1TVpZRHN4Zm43cWRTZW5EOEZ0Q0djNXdxakM3emFJQWtjVHR4MnMtWTU3b2p3Q3l6QWxhMVhMV3NjaU00dWpEbWxtUjMzSTVwNU9nRUUxeGQyMjJCblZDVnZibVN5emR1RndJbGVDcGN2MmdKWEVRZmpYdlVHY21GdTQ?oc=5"
+    },
+    {
+     "name": "wyomingnewsnow.tv",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONnpTUkZvN2h1U1RjR2dyWmFQaG1RV0lyNXpRR3RmbFlHMjlhaFNjMmp4S1RZMHdjQlM5aVRLa0h2NkhGdXJKNDV6VVhxeEhZLUNSa2xqa04zT3BfenlReVJodV9hQWNXNjFobWE4MXRHZ3gxam84YTNlX1FUUlEtemRTMVVDODZOYzlJUldwMk1iZEE3c0ZBRVotNm9RLWF2RjZqc3ZMbUM5TEEtT3RraVNFM0tNLWoxd1pVYzNjMmNRVjBHX3BPWWF2RFJEX05zeGowTEM3My1PSnQ2czNhQldydmE?oc=5"
+    },
+    {
+     "name": "Cowboy State Daily",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUs2bjBBand6dHc5R0FLc2cybnVzMFJfNFN1Y1cxVV85U0tabkUtd04yVEw2SzU0S1lYU0pwTEpGOWNMRXdQNGhHY1A2c1BVVE96MEJoT3NnRDE3ZjJ6cURZaHpBcjJ0VlRveWFCbW5TcWtDMURtekRKZ0J3VkthZ3pYakctc09ZbVk2bVhvRXBLc3laejFaNGZaODZaOVlMbVBtNE03c3hGZ29sZU5oRU9SUE8?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T15:16:43Z",
+   "updated_at": "2026-12-20T23:24:30Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 1,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -4732,9 +4800,21 @@
     {
      "name": "WOWT",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWUZsRmJUYjB1Z3B3R2dxMHRNSnpzU3prSEl3anhHR29nTFpQa2pqelJKT3Y2bm4zMHBNWjJDc1QwS3ZONnc3akZkaDdVV2x6WHpiUjkxMTJxU0U3Y2ZSMW1NQnlfdDFoWVBnTVgxN1B3aVlRRzNETUIzYlR1aEVaajFpMFN4aTRIcjhhVVFzcHgteDNjOUt6Sk82ZzBJTDR2RjRUZEpESW96bWcwOWc?oc=5"
+    },
+    {
+     "name": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeW0zLUs4TktVb2dWczMzM25PcUppNnRaVDJBcFlCXzhSLTVaY0dQWW5kOXFtQktmTTdhaEpPZE9wMW1LY3I5eXRuZEplU0hBYUY2S3gyZmNjRDNkVi1QcXRHd1E5WVlfY2RENXg1Wk1jdzBSbmpxYzgwOC1UcDB6R21UYndUVHNkRW1ieDJWQm9ZZm9JZm1XQkxPU05IRW5OTlFaa0wtcEtKSUJvc19ORFBlMkZCOHJvem9zVGVnck4?oc=5"
+    },
+    {
+     "name": "KSNB",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzZwNWpOeWEtbU1uX0JyRXk5bWF4UHphOXlEdlFTWVNxRFAwczFFMldoYW1ONVpYNGVwZkdsN3pVZVhkWnR0Vl9pQXNfX3RBS2tPSHBoRUVsbWZ3Rzc3OVl4RzBSeHRUeXExM2VneC1MSEs1WkNxcHVoUlVoX2wyN05WcFRoRklOZ0pLZnFFQUtpajByeEZrUWdpTkJLd01jTkE?oc=5"
+    },
+    {
+     "name": "WOWT",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUxHOGlsR3VIcDEtMU4xREtocTBkbzM4TlFxd0RTSUZZYUw5b2dPOWNWQWZyUm1STk5aa2hia09hRjB1eGhCZzNGNldMOE1qQ2xob3VqUGZlbk1zOHRVWTUzNEZkRTNrdUFoYUFGVjZxcjFpQ0tDeDY4SlZkN0dsWkNDUVJHSnNUV1h2Q21iN0o?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T19:57:56Z",
+   "updated_at": "2026-12-20T23:24:30Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -9708,9 +9788,17 @@
     {
      "name": "1News",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMVdiVm1GQ2xReXVNOFA0U3h3NTQ2dGhOOHdEQURDY0RDYWhWelFIbHlvc0tud1JwUzYxMG9YVTllYWYwUXk1dV9xSTJJYWcxUG5vbms4cE9CNUNTOHR1UU9JMTFRcE81QjFXMkZrVnZKOVpnU2FrcFdma2R3cUI0U0RJdHdiNDJWNFVCaWItV3BaQ2ZJVk5KYWIwS2ctS3M?oc=5"
+    },
+    {
+     "name": "Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNakJwNElLaTRNLVotaFZuYlU5VHU3TUhtX3VRZTdyVGFkR0hEY3dxNmQ3UlNnX29LbUFIQzlNSzZjUVZTRkVhaVo3U0ZYdFA0LTl2cWl6MHNlend0dXN1bWdJUnk1WDhBQ09lNEZRc3kyTkpYY3NaeXk5M0ttMTgzMWdoYlBGVXh2MF9wbE9jVVAxNUQ3eVdPelBYbw?oc=5"
+    },
+    {
+     "name": "Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMV9ySHh2Q0hOX2ptMFp2aU1kRTVicmwyaDZ6dVowTXdTSG9jQ2MyZkVGd2NQeGpJRnRqYVZwNjRVMFdGcy1xVDJic3dkbkdHdjR6UUtlYUh2WGx0WnNCUmtHNV84Q19ZTzNLelZwMjhIVUhhY3VGX0ctSUhmNWUyNGhPRDhEOVVFYWZtSmx4aEVjMDA?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T00:09:46Z",
+   "updated_at": "2026-12-20T23:24:30Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -34913,7 +35001,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T19:57:56Z",
+   "updated_at": "2026-12-20T23:24:30Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
