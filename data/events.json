@@ -1,6 +1,122 @@
 {
- "generated_at": "2026-12-20T00:09:46Z",
+ "generated_at": "2026-12-20T05:19:22Z",
  "events": [
+  {
+   "id": "f55d1d6bee7e3f45",
+   "key": "news:australia-home-affairs-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Australian Home Affairs department (online services)",
+   "headline": "Australian home affairs department reports cyberattack on services",
+   "started_at": "2026-12-20T01:52:00Z",
+   "reported_at": "2026-12-20T01:52:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A cyberattack hit the department's services and several major firms were also targeted; the cause has not been detailed.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "Australia’s home affairs department reports cyberattack, several major firms targeted The Times of India",
+   "detail": "",
+   "sources": [
+    {
+     "name": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZi13TXVGQWppUldVcWVCdS00cHlOVHJNQ21jY3o3eGw2SEtOWG4wRWhhNmF6c0ktOFpFZmFYZVpjdC1Tb1RwM2tFV01YX1g1NXViVUJLSHpTWGVLRG1DVzZFRUxHazhxM2dRMHJNRlN0Qm1fbmN0Ylltc2FwYzQtY3I1VC1MRmhhbW1yT2cxR2xKZFZaWFN6S2JJMVlmY3JBakpOTE8yM3B2dVNhSVhkWDVxTDhzZDhRcEJrcXJJaWlFSzRiOUVLd2RsZUE2cG1LeWw0ZUM2dlJoT1lPV0NYRHBMS3R6eFdXdFlRVlN2TlFhQlp6Ynp3Q1h2ZUJFWmItcjBn0gGIAkFVX3lxTFBlY2dld2g5Q1YxRXJDMW1nYnhWQ1lNUWdlQ2RsTmx2eU9hMlVYendiaTllbHc5ZjBDdEk3Q0xNNjFKcmZmSVhuVGVxdnY5MThrbkF5QmVLNnVGUks0OFhWS1BVWDBuTjc5UXVtbkdYeUtaWS1SU2dSMGF3UHJmMy1mSEthSXlVelFIWV9ZZHpMWUFjcjN5RTI2czdWV1FhcjJZODZSYlZmY0ZQaWhiY1cwMDJGeXM1Q3ZXd0J1elVxQTAzRTJEX1dhaDhTTXV3M1FoR0szVnRkMFJmQ2FzUkkwYThERG56OWNaUGE1NExEdzdOZUh5NUc1UzQ3alhOcEJ3YW1zZVFrZQ?oc=5"
+    },
+    {
+     "name": "The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd05zSWc2WjVkRjBmcjlYRXpvcnczSGpnWlpvWTVsQl9BNGFRM2lZaFdSVHdYem8ydjlyOFBNcWZSNDFEb0s2NXNmdElrU0JKQXJhcEM1cERzUjFfc3B2Q3Y3OXB6X3ZkaW12dkxMMFFPckt2czJMNjJpTVJONl9TR08zeEJEbkJRMEJqYUlobjJxcXVXbDZMTmtCUGxjQmNlbEJBWVBiclRWdFU?oc=5"
+    },
+    {
+     "name": "Breakingthenews.net",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbjN0d21qVGRyUFQ1YzRmSmRXUXh0aUM1ZWNSeW8wX1lXelZOX1lHbEJaSnhRbTVZa3g1YUdjaE9IWng4ZzZJRlp5dFFyUFh1WFJvM0lkRTJ3NFptTjBTa2h0VXhFUnZEeW1lOE5sMUVobzM1OURaUnktRUFUS2JXWXkzUlNoVThiTWpSUlVISEJPM3V3Nmp6cw?oc=5"
+    },
+    {
+     "name": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOTTNwck9UdjVPWmc4dFFDaUFJd2xrOEtYVVlKX2RmZ0hyZGlmVE8zaXQ1LXQtdGx5M21kSnFHa2Jya3Z5RzhjMzU2Z0MwVGp3QmNZOGxKakRCNEZtS3ZTWWJfUnRFRjNpdmM5WU01ZWpMRXVVaXRaRFVBX192VXdCaDcyOThiSWEzSG5Bc3AtSHNMdDBwNU41WFZWcVNQR05QZnFET01BUk42NXlpbUwwV2JmTlZYbkhzRlRPTUJ5TmpHUl90TzE0U3V4elZkSlBJVlZNZ2t0cVBFYUk2Q01wRTQtSzNJQ21aZ2hUTDBwOFI2Ylo0OEJsZkVB0gH_AUFVX3lxTE1jdVZMTWJheXptb2syTG42YWpTNjhNQVNKX0JEN2RiZlhMcWlMYXVKcEtIMjFCZ1UwZUZaYmFfYlVUdXl5Z19LV29oZWdVVnl3ay1QeHN1Vlh1dlBYY0JwRFBPUWNJUnRhZ2ZNVlN4Z0F3QTlqaE5sdjMyS0NZM1RlMTJ3cVZXSVJndlBUekE2THBKdGZYT2JyWXZ5UktfWHpwYVRiYnp3VEFPX3BmUko0b2JSRFJrY0JIWjlXdzBRWXppLXVVdGw4aEVjQl9xY0FFMXdEQjBQT00yMDNDaGRRaG1fMlAyNmxTX1JwMGFsNjdsRWlDWVR4REczeFQtYw?oc=5"
+    },
+    {
+     "name": "UA.NEWS",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVU5oYk83ZGV4cjBEMTVhY0l5YnktTGdwVEozaGd2T0JQelI2dVh4S0Q3R0hQRGtsNkI5U0xOcjk5RW52UTFnTmJKWUJlcUc1U2JydGlqQUNsT1lZNHdoUE1lTlBvb1B6aDA0VnZQc2c4U1hyZmw3OVlfemdyWmhqdWF1MGJjd09RcjFYTzFhLVFaMVFCTjNSdmxscldQekEwb041UUcxUnhHWmh3ZnpFYWx4aUc4QW9jd0k4WFZWVF9wXzR0alJV?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQXVJajUwclhtSG14T0Z4bG1IdnJwcU0xSkFDbTVxb2Vlc0tMWlVzN2diazBHamdCNGlWZFRsM2pTWUozbm53YVV2TmhWSHl4Z3g0RTlYUVNTQ2pTMkhLQ1ZTLXFjdDFwX3B5S0NpOGxxMWFkdnJWZzdIWEZ0QmlnY2NQQnlJVUswVkUwQVJGQzFUTmE0Z2pyeElxVWo3X2dJVzE5c3pKY3pXRjJw0gGyAUFVX3lxTE5Jc1lHVTczSTNOTUs1ckE3Nllka3VTRlJZRW04UjhvakFYSWxDVktYd1FOUkZmT0tVdTZtOGhta1YxcV84WmtPdkJVYXRPbGlERkJDd3dneGpIcUdlZVhBRlRXU2pOdGZadVBST1FYQ1l6eXR5LWFkeWdQM1MwZC0wZXZudVRkTi1mMXFEMlRJdjRLblRQdjJPdEhybDJBWnlnZnVoakhrN1dGMVBDOVU5eHc?oc=5"
+    },
+    {
+     "name": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBab3ctNGtycTBtbjRueDNkR2lpbXN1ZEtpUWpjTExTcXNSS2YxdnB6VDZ1VmQ1c1lQZHRpTmIzNHlnZjNDbmNnc1FYMzd2RERUdF9JcXA5OUhDaEt2WS1BV2RHV2k3SjjSAVxBVV95cUxPc1Q4V2lRV3FrM2ZZRGR1M3NUZGZEWG1ycHBuSldwZzR3dWxfNlJ5dTZyT0l1WWVJSzdZUzNHWloxMG1fZXFPS3M3ZFBSZU1sU25pR1g1aFdYQ0xDXw?oc=5"
+    },
+    {
+     "name": "联合早报",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTHpVMjhhTVBNNVFwcjNkTG80dUxudV9tWE1CVkYzY3lVbGNmWWpEcGFZaldGQlNKSFRnaEpDVlBQZ1ZrWElnZmViYll6RV9hRFE5RkFST2pGdUJFMHJPeDRPeTIzclAxdmZkTV9VYW9TNzkxWmNuRjVRMDIzT3BaLU9LRmJxU0lWckc2S0JDX1d3WnNPaU9wbmxZOTZaT09MZXJxLUxpV2VYVmUycUZhLVdrdkxuSGh2eGhyN3VRdElfZVYxaHVTdzZaTld3SUJiLWc?oc=5"
+    },
+    {
+     "name": "BusinessToday Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWU5FNjVmTFpJRWhMUjh5UDh6V2Vzbm1GN1BNS1ZhYzlSNVZETmw4d2tSUWpMem9EM0hqMmQ2RHhtTGVNWWlvaGE5MFJST3JuUlVXNk5Ta0VJa0w2VW0ySm92M2oxeXhtenpldmJBTFJaZnVCZFVCcUNaOURlbGxNdy1sYkt4NjF3czFZRm5YOW5adUpXaV95eC1lWEV0YWo1TkJOVVJmTFJTQ1gyYWt4aXE5LXl0Rnc2bW5idHlkWQ?oc=5"
+    },
+    {
+     "name": "Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tUl85UGVyaV9hSVMyQVhFbFF5bmdoN1Rad2ZnQVlwbDhfMXFOSHowV085Z1ZOYkVkWEprWE5qVkt5cXh3LVNoNnJtY1A3aHQybHlmdkhuS05BUC1WenN3ZV9HZ1lkTXQ2LXRpWHc3bjJEeUtJQXF4blpTbUJTZw?oc=5"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oVVBnUVpVRWdRdjA4aVo0dzJlb1lCa1VzZzdfR3l2aGp3VEQ4VkdNZkFUdkdDT2NFRngzMzJ6YUxMN1ZBd3VObGRsYWs5ZnJzOG4xem85MGlhUThpRERqZ0E2X3J6cG9nbVc4M1pFSGZZNFE1b2c?oc=5"
+    },
+    {
+     "name": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUzJibk9kOG9uREhqOGJydDJLZEpSVTNRRUgzQzlSV2V5Zks1bmo5YWZ4MVJRMVRwTnRNYk1UN1FkelY5ckJwNnlKSHY1dkJOSDZNRV9aNHlCbXBYS29SckkyN3gtNWZWV2VsdzdqRkhnT05sa253RUZXSGdDaU1uOXRhbEo0azhxb2o2NEJFcmRqNlpjd25DbzIxZ1FDOE9BVnJsbGwxbFRGNmVKX0NMNA?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-20T05:19:22Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 3
+   },
+   "score_total": 10,
+   "severity_note": ""
+  },
+  {
+   "id": "d3de6dbf2e883ca8",
+   "key": "news:rolex-data-theft-switzerland-2026-12",
+   "category": "data_breach",
+   "target": "Rolex",
+   "headline": "Rolex reportedly hit by Swiss data theft wave",
+   "started_at": "2026-12-19T12:20:00Z",
+   "reported_at": "2026-12-19T18:50:57Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Reports say Rolex was hacked and customers' personal data leaked; the method is not disclosed.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Rolex, the latest victim of an unprecedented wave of data theft sweeping Switzerland Le Temps",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Le Temps",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaVRQVk1IMlRVejhkRFUwQmF2SFFLd2Z5eWw5dWFRNVpoNExxTkh1c1U0a1hYUW5QaVVWRkN3UUdVTS1PbGxzblBGSzhDRkk0N3pVMUFSNG44ak1IZXphUXFIM0N4OHBOX0E5RDE4WVZtRlQtQUtndXpCR20zS2ZYaXFwODluMGF4RW5GNm5Ob0VhcFFjakhZM19CbUJpOFEtT0VTVVhVS1VLUjRkQjRUN19VQVB4c1lDYk5mYUVURTF6cVpfUzZMbA?oc=5"
+    },
+    {
+     "name": "WatchPro USA",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52RGpYRDUzb3k5d1VocGJGQUREWUU4NWRmdE1fRElNTnRiOWh3Wm1oenJ5T0tNOHFaempPaUZ5REhNRWZBbC1GYUlRZXR1SE0?oc=5"
+    },
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN0pHcjNxRUIza1lYMDlLQUQ4NWhBNVlqd2JaMjVNYWJKRzEydVY2Q1VNS0w5eHRBYkhNbWk2bEJqblJXdGRFUExlckh2Tmxfc3dLNms3Sm5NWVk2Ri1Kb0VQRGxaN2g5VTZqdll3ZFkxdC1qQmNBUTdOc0I4WU9RMGx4RG16enFCakd5RGxwckZCSDBlYk9HZUVn?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-20T05:19:22Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
   {
    "id": "814381bf2166eb8d",
    "key": "news:red-es-cyberattack-2026-12",
@@ -109,7 +225,7 @@
    "ongoing": false,
    "alleged_cause": "Kmart says hackers reached customer data through a vendor.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Australian retailers Kmart, Aldi disclose cyberattacks Reuters",
    "detail": "",
    "sources": [
@@ -124,17 +240,21 @@
     {
      "name": "Beinsure",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWlVsTkpBQlZGaXZQNU9yTjBEWDhiQlhDQ2lNb0UxaW1nelhJRHJxQlpTSHplOXlVSnctaVZIQ3lUR3ZxUDdXSUdMajYtUW9kOU1FR2FQUS1qVzhrZksyRG1KYm5Ba3dlY2w3d28wdjZuc2dpTS1aQzEzUDR3a044M1pqeTBuMXgxNFA0YlZTd1R4TGxCd2RfQ0NMWTdMYUg0?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T18:39:11Z",
+   "updated_at": "2026-12-20T05:19:22Z",
    "scores": {
     "reach": 1,
-    "criticality": 1,
+    "criticality": 3,
     "impact": 2,
     "duration": 1,
     "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -328,9 +448,17 @@
     {
      "name": "Hindustan",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9pTVFXWEU5V3BoeFVaMEFlUk1QN3ZOLS16aUxLV19UN19ISG5mbXhxZzdKdWdQa25kOFJJZV9SbTFadG1KNXIzWnNnV3RtNUFpWV81dUxab1JqMTdQeEhFRUJVb0Y?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeHdyQTJqb1l6djltMGtUNTBoN3VnbVU3clRMN1BIaF9hSTZwNk5JSjRNWkY5SEdUT3ZIS0toaDBoUlJJOEpqRlB2dlExdU9VeVhkM1hYMVpYbXpHbE0zRkFyUkdpdWVjOG0xWENQY1BUWVdNaDg2aHliVFkzaDd5dw?oc=5"
+    },
+    {
+     "name": "VOCO News",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMWlmSU9UZTFSbEUyNV9pS2ZaakpVQy1JQTFqcEliVlktYkY3QXN3aTNpM1NXckNCN1dDT2d3YXMxYmZuZlpRSkFBTF82MWtjTzVRdEllbzBzMzA3Y3c2V01IUlFaMGRHYUpOMFhZWG1ZcDlDOUxhMkZmOA?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T00:09:46Z",
+   "updated_at": "2026-12-20T05:19:22Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -568,9 +696,13 @@
     {
      "name": "WFLX",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeEY4bER0WnZzTF85bFVRY3FMa3M0RkFPd0s5MkxlazVsOFpiRklYNW5mZ2o3bVBPWWFTUFZPT2Z2aFY1REFiTnVTX3dWcVNHWllWbzF1LXlUZTU0M3JzUWJ6R2FmbEU5bU53cVdxRlUwemFiblowVlUyb3NJSkhrRGMtblNjbnBfUWFuaEg5NzdXTzktdFhCQ2k5RTI4UQ?oc=5"
+    },
+    {
+     "name": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUVZCYVhCU2YycmN6eklCRzdiU2sxaFMxNDdNOTd3RHJuMWp6UGNSQ1JLeURheXU2ckI5bUl6ak90SUp6alNHc2I2VHRiMThXX2MzaEgtclk5T1VmUTJBSU9UNkNiOEtzaVZDdmZIdEdNSElOLWxnQzJvYkhHWTk2SkM2ejlSbXZ6N096QUhrUmZYaXlIdW54Wm5sZWJwUkhWUjIwTjQ4bFF2NTVPSTdYei1ra3Jyb1NoUy1DdEF3ekNRbmlhOGRraGU5NnMxYldhY2NKY1J2VFVZbzd2dTRBOA?oc=5"
     }
    ],
-   "updated_at": "2026-12-19T21:45:51Z",
+   "updated_at": "2026-12-20T05:19:22Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -1988,9 +2120,29 @@
     {
      "name": "CBC",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1POENVRTVtVFQybjNRTndSVmZCcjZQV29vLTJLb0lvWTlwbkNVT3FoSTIyRUxCTXdRVWVWMHBHM1NTSjRJSG5ZRm50Y05Sa1paalFJU2c2N2xMUQ?oc=5"
+    },
+    {
+     "name": "Airdrie City View",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMjBYSnhObHJPOHlRd3VoVHdvN01GYlRmTEpiOXd4UkJKOXNQWFYzQk9mLW4yc3ZiTXJKMDJmMmVGS0pCTF8yaWR3bXlmMWVGc053bGRtOGEyazhHbWw4cEJuLVlDT0FNMGdUTXJCV0pGOVRpbzQyZkR4TFUtVXBDT3NRVkozMjVMUkVfdUVIZ0VTTDNtcVNiNC1aM0pXWFpOMjNXNTlsbkxmSlJ3TDF5bkJ3VzNqQUhZOFoxdzJ3bTVHZERwdTM4Xw?oc=5"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSEVpMGNBbWxzUHJzaWdQQVNtRHFOQ1ZkVjlaQnNLaUFvcWFWa2FxWUp0V3laMV80RUNOdDlMRHR6Y1JjeEpockFpa1F0eFdWa0RhWlR4MEhONnk2OGdjcGUzajlOSlh3MTBsMWU2aXV5SEVmU21aMmpRZUdEYzBUMW5mcDJvZmlRQ0Z5TXJoMGxsUXJMUVZud3BjQlFBOHUwemt1WllNWDN4ZVdjR3dwem9zblNaSHJoNmhlOFNGSkdTOXNucmFaXzhlV19Jdw?oc=5"
+    },
+    {
+     "name": "UA.NEWS",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX2N1Z3hYQVViRVdydmVjTlFvSW8ycWRHTEs3RlRyMFZleGVhQTJsdHBpeWRQTDFSSzVVSWRwQ1FySzd0bS1kR1phYjE0YXdad05FTjBVdVVXRUNSXzZvMl9JRE9feGpXc3J3dWhZRFVMZWpEV1Rmc0ZmN3Y4blpaa2k3ektTenpYVUpNYU10VkdHRDR2RlFCNnJFRGw?oc=5"
+    },
+    {
+     "name": "Culture Alberta",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZTlyaUJwTl9JMUVMV3JDOXBPWk5CR29YVGdIc0NvMmVGS1Nrd3VtMU91NFpUY09DTmRya05IMnMtQkZMa2ZYM0NmMkxKUG1Ea3A5UTJKZWJ1WWZDS3o4M2kzVmM1NkJKVzlEME82MGlrRVNfV0pDWlg1NDQyRnU5aFdxbE53T0JheXNPaE5FQ01rOFo4UERUZkhSSVc5UDVUREtkZmR2VDhjcjZkcktKM1M5dTNCdmp5TVVoMkFkck9DeGFrbHcxcE02TnFWNTc0bHdPeG92RQ?oc=5"
+    },
+    {
+     "name": "Free Malaysia Today",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdG50bU02Smx2aDFfdU1yM0Q3WUlMaGVNZTdYSlpnODZXUHRFOW5yYlZsdXZmV2tNYXdDUTZ6bVNhdFhEdWkzTGFfWUNwamFGTFdnaEc3MmIxazU1UC1PaDdXV0lnRHlZZU43S2N5QmhoY0xob0lubTN5Szh3Y0pLbThTa01tcVk5d3N3NjVVUzRSUzJubXZMZGdrMExsZHp4N0RxQXJQMzZjRG84a3BsSUhn?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T00:09:46Z",
+   "updated_at": "2026-12-20T05:19:22Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -2655,6 +2807,82 @@
     "coverage": 1
    },
    "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "04c14bfc9e594878",
+   "key": "news:mercor-hack-2026-12",
+   "category": "data_breach",
+   "target": "Mercor (AI data supplier)",
+   "headline": "Anthropic data supplier Mercor hacked for second time this year",
+   "started_at": "2026-12-16T00:00:00Z",
+   "reported_at": "2026-12-16T00:00:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Mercor was hacked again this year; cause not reported.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Anthropic Data Supplier Mercor Hacked For Second Time This Year The Information",
+   "detail": "",
+   "sources": [
+    {
+     "name": "The Information",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXk2Z2NtVGY4WEVKeWRSZko0SFFiaWt1eFhlQ1pLVzAwcWNUV3p5ckdmWlp2cFNDSkNLZldmeFJqNmxELW5ZWXJQbkJYYTRxbHJzWmVSbnBsQW01dDdjQjE4R0xVc2RHNHhrQnJkemtsYmFWd1JhRGN6eG5SdnlEWDRjdEZGOFR0S1RTX2kxUkhKTEFXc09LcW0zbw?oc=5"
+    },
+    {
+     "name": "Forbes",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4enJjLXRrdHBOZ204dmQ4dFJYLWE0MTFkTUpxN0trdURYSlZVNm5OV29Ed1Fwdm9KME9NTUZaNW50SGpRMXNQM3ZzZ3k5UzZ6QW9kU0UzS2FpcVhYeTd1Z1ZBdjVRbGhleWk4bkJNTDRyUUszZW5lV29B?oc=5"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmRLVzg0Z00ybVdXcEFmZ1N3TnVpU3lCTXZVWmppejQyZDZFVTFINUhfUkVlcVpHYkhZU3dXNXVvaXIyc3M1UG0wUEFQVUxZQ3B0TVZhMlV1LXJyci1DRFFFNjNPeVFibmRXUk9uS0RJWDVxbU9aN2IzX1dVX2VkRG1ha1lLdVl5MzktSXpCeG1XdE50STF5ZlFsQ1M3cFhGbGltTHFKbmhNbGQ0MTFZWWZ1YlVkQU5fcXBfZ3pubkFfbEl1bkZkUGFMTV9BUWPSAdQBQVVfeXFMTzN2OURnZnZSUmsxeHBWZGN5M2s2WFZNemFXSTk0VDhmeFBRekY3OUVsQXBFcG15a1JSVGlTMlozNkV0OU1EU3hSdjRlOHBtTnRTZkFXd1JCT2hCNHBYNnNxajFTN3pMLXloN1hLSHp5UmVtX0xFNkVhZFg4SnkyajNXNlI3NnduNy1hcWpRTktlTXpGZWJ6Q082cDJFMk5jVE9xSkZoZUtOTjRNU21fRFJTLTZKdkR0UG1OTWZveDJUMmI0eXBpdkVKY2NLWXlubURFeFM?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeUkzREEwLTZtc1RQSHZ4YkwyZktpWG5VWUdLUkNNSUJLQTFEZ1M0ellSYUNGaWppT0VvOG5aNk9heklkYnI0bTgyS3ItUEY1LUdtTnc4MjJMS210a2dzSDFPVDQ0RzdWbWRlV1RfbFF2RmRHQndBZjNaTk1idUxjRmN2UHBYampfb3NHX0FQRFBNQVBVYUI1RFo4aXJ5QW5mZU82N3NyNktVUHdvbmwxU1AwUGJLRkg0cFprXw?oc=5"
+    },
+    {
+     "name": "Unite.AI",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb2Jkai1kVDlMOV9FY1FmRkRVRXBZUE1ULW5RUXh2Q2JPcWREamhWbGtiRTZDR01MN0J2dEFuRWxvMmRLaW5DX3UwdGhZRGdkOXRGNlV4ZTJUTGIwRU5qVHpaa01jVkVFSDRqZWxLeU5wY09ybm5TZGJGemlIV0ZFQkpIeFhUek1C?oc=5"
+    },
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96aUdsbXc3eHJrcmdyaTZjS2VuMjhqbkhvT3FURmpUNUNTbHY4bi1kdzk1Y1A1VGROdFo2b3gwU0NTX2RWQzhQaUdXamNqN19DbDNPbVpZQmd1QQ?oc=5"
+    },
+    {
+     "name": "Cybernews",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsa0tXWjhiY05wQWd0bE93SlFuYUFFT3dabHBNc3pxcU9VT3k1M0VTRElZNXpBQ2JFeVpvbnE4eGc1ZnZxMGg4Rnd5M2FZdHh6Y0ZRM3NmczhqdjBHNk5kakVLZFEyLUgzSkxHUFBKUDgyQkt1amo0dUZ0ck8?oc=5"
+    },
+    {
+     "name": "The Lufkin Daily News",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQjlJc19YcDByMlhrRnhNYlNNZ29ObXF4Z3dtV2hRcXpvUzZwU29YalNIM2dwMjhKVDFWUVBXbmhkRFFvNHF3MUJra0xSc2tfWTRKWnlwQi1hWk9DZkhxLVpGQW1oUzZ5SnpvQ2RFYS1qS2ZiUXRKZy1DaGJQMVhXWUdCNVJJU0Q3clFiaFRjVW0zaUpQeHRFRGdWTW10cmtFR2U4YnI4TVdvU0pqQkFUUElkWHhxT19RaU9CLWh1OVZXbXVOYlJ6eEZSMFNCODZKeGNKUjF4SnNqbHFxZWpqTHhuZkl0M3dmcTF4bGtvSUN5aVZNQTZBYUVIelNYTW9kbXdsMjY5RDE?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5"
+    },
+    {
+     "name": "WDEZ",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3dRWGFQc1pSLU9tZE45UEY1Y1lrZ21MdmlFWFp2VzhFcHdUZ0NHTDliVDdKRVJUODZQYkIydlJVSUxkYUNsZlR0NWplZnh1b015VDRyaTUxUXprYUJySnd3UG5CTFJZVE5UTTRyay1nQmIzVVhGajdIbm0xRFNEWFJCRVlBazVINzJEN2s0N0hNLXhDbG9ZOFpVclZmQzRMTGZLMHBQTGwtdw?oc=5"
+    },
+    {
+     "name": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWnZMQ0d0Sno2MmlXZnFXc2lxRXNXT0VTdEdRY2FMWnl6cFlVaDFMZ3hEdEh3Unc0R0Faa09VdmMwYS1wTGFPSkVXRkdGbW0zb0FvMFRtZGJhcy1zdlZ5WVp3RU1RTHJsZkxtRUVaY0ZCY0IzNERMTW5vWWpacnBpRUQ1YU9SVFluUHBDVFZpTVVTOHFqRXNPd24wSi1PeXFMQ0VZYjVhQVlUT29qTTB3UkNfSmtybHp0Zi1tOHdNVXZreXEyU3ROZVd0VmN5bTM5LTVmVw?oc=5"
+    },
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR1NKY3NNbm96SlY2elBIQUhpUGx3WlZaT2FfbHdpb3puc2tEbUFXa1dwU3JjVDVjWWNEcVFKSWZiX2JWUS1HcFRGLXVvWklzS29TTWk2ek9QYWphOTMtMWtMSnhwUzRZeEJEUkd5Wkg1bHZNWmlwdTdIeHRQaVlxeHFmZw?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-20T05:19:22Z",
+   "scores": {
+    "reach": 0,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 3
+   },
+   "score_total": 7,
    "severity_note": ""
   },
   {
@@ -3588,9 +3816,13 @@
     {
      "name": "Norwich Bulletin",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZmw4RGgyV3VnUVdWWFpUNHpQdldHTnVldXY1UmNuR05LR2VSSVNIelNzbnRyMm9YZWJhRi01VTVXTkxtZS1obEZqeS1yTTl5SWhqbXBMODhOdThnTkVkWWdMV1ZPOFIyV1V6YnByWWVnTXdqM0ZETE9vR29acFNoV1FXWVBnSU9PQTFQck9POWVBY0FBUUxFanJYbnM0dld0Q1Uybl9qOHRzWkFzOW5YQUFlN21paXdhMFRpN0V3RkhxdGRNOEtR?oc=5"
+    },
+    {
+     "name": "fox61.com",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZm1lb1FnU0JrbTJYZUxkTFRtUFRKdjIzOWZRQ2FnaEVncHdORmpnbS00RExCbElrc1F6WDlEUFNidGFUajJfd2xGQ3lvRjJMVlVKSUpSUloxRllyOHBPeS0tTlVZaWp6UWFGRDlwUjkwOXBWMzY0V2FXcTFldFdvcFJjOVEwby1jOWJ1dHhhOHV3NWRJcURBY1UyQ19QT3B2SGJLRGc2THpJN2lnV2dxMHM2SG51bDVZY0hZdHBzcmFuWVJUV1dYckllWGdORFphdHZsMk1NQ0RBSnZ3N19zdlZRLVFxbGZ4UWFVS1U1ZXJ3Zw?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T19:50:58Z",
+   "updated_at": "2026-12-20T05:19:22Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -5315,9 +5547,9 @@
    "reported_at": "2026-12-13T11:47:22Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Hackers accessed customer details, according to reports; the cause is under investigation.",
+   "alleged_cause": "A cyberattack exposed customer data; the service was taken offline and has now returned.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Pick n Pay ASAP! offline after hackers access customers’ private details MyBroadband",
    "detail": "",
    "sources": [
@@ -5332,17 +5564,21 @@
     {
      "name": "novanews.co.za",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16N2RvdFkzcjVfTFEyekVLaDRsemo4MUJmOGpiS1pld0swM0lXZGVMdktoa245dnNBWWIyOTJ0V2xlRjhEZnI3Z1NzWllWeC05Y1ZlbzM5YkVuMU9mNEFHSWNEamp2REpoQTVtY1B0XzdzcUF2MU5F?oc=5"
+    },
+    {
+     "name": "African Insider",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRU92OHRYS0dvWFVOSlFzMk1UUTRhamNDLXFQT3lzYzVUdXJueDlPZFl6UXNPNGJLTTBVeVZfLUJkcEtDb1lNUFNIbURkTHVaLUdHd2ZKRU5JS0toazVzaXNZNFhtaUtOQlo5TW5iUVVDSVhINXdocHA0YUQ4bDE2ZWp4dl9JX0d2THNkT1Bzay1PaGE5Wks5YmVWbmdWOFJqZzJMcTFwbzA?oc=5"
     }
    ],
-   "updated_at": "2026-12-14T06:33:26Z",
+   "updated_at": "2026-12-20T05:19:22Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
     "impact": 2,
-    "duration": 1,
+    "duration": 3,
     "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -5668,9 +5904,13 @@
     {
      "name": "6abc Philadelphia",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN1JZSHNDVVNtU2hDMDVPbUhtZDI0OEZOUVlvYmdCcEVJOF9NdUJxZ213STY5WWtuM1RTME96NlozeWp6alVKakM1RWJWc2RjZGMtRXhZU1M5WXdSX1U0VEpzaENpekFEbUs0bkpiMmN2TmtxX2VhY3lWYXN3UkxhWHJNNDVkczM3SFpxd3VIeE83MnZoZjVmU3dGTkFaZUxsUmtvSmdodkQtVXlLcVlzZA?oc=5"
+    },
+    {
+     "name": "ABC7 Chicago",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdE9hOTM4RWRqTkNMeFVvUjMybENCakJxY195QzhERGxBNVg2UVlPaFJTcmpfNEY4YzVGajluTGsxWDlJU21Pb0hsLVY1X0VzQ2FpRDFBdXlNbXJ3SXltYlpjLVA1cEp5d0RpdGNIS3J5S1pLY3pkYW9qY1M3UTQzVTJTM0lSRXVZZU1NZXBSN3ZvQ0N3TFJLOXJjNmlubkRCcFQ2TnJWOHFqTFg4UVhONUhoOFR5SHZwOUE?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T00:09:46Z",
+   "updated_at": "2026-12-20T05:19:22Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -34009,7 +34249,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T00:09:46Z",
+   "updated_at": "2026-12-20T05:19:22Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
