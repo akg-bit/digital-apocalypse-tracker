@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:24:30Z",
+ "generated_at": "2026-12-21T02:35:47Z",
  "events": [
   {
    "id": "b10f45dadf2d348d",
@@ -36,9 +36,17 @@
     {
      "name": "The Times",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTGRsczhIMkUtU084YV9fSERYQ1dub05mTVVXSFhKWnF1Z3k0T0VnQlBSU0xIN0w1REk2Y0c3NWZGMnhySE1uQVNEdjh1Q3RpcnVPT2lPNzdJbHgzbF9fRjlLbHpzZzlZdFFCeHY2Y2x5eVNXck1jSnNvYmhDZVY2Q2xPTDU5N0Z6RHdRSTln?oc=5"
+    },
+    {
+     "name": "Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMkkxbDdVTFU1V0QwSHhmNnZGUmpUODJoU0NYcTZJek03T1R4TTUyc0liS1dnLTB6azdyLVNPamw3WHd5cnBsUXVWaDdCdHVxbHJRYV9VdXZqbTd1ZHdha2gyRjhqa1ZTcnotVUYta3N0bFRmUTUzNnhTWWhnRGZjSExn?oc=5"
+    },
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmFqUmFqcnhUMU5OR3kyeXQ1dk05VXp4X0lhXzJHOTJCcl9EWER4bVVKcG5CQTB0UkwwVEJMQjk4eVJJYjE5SHA4VTEtZEgwYXpPN1Z4MTNUQUNIVUE3djk1ZkItS3FydURRSzlrVnh6MXVPbGEzSjE5cTdlOHNWLUdhOA?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T23:24:30Z",
+   "updated_at": "2026-12-21T02:35:47Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -164,17 +172,25 @@
     {
      "name": "US Muslims",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVNJekVyRWY0TjRfZlFKbzBfZjE1TGtidEY0X25IOF9rZ0M2aW5VUUhKeUpnUzJwdTFsN0RaWkJUN0pROV9HTC1ubjJ2djhXc0ZhZVM0RXp4TWlSUEg5Y0cyekN1ekM1d24zVGpRa213ZFlDN29aaGxjMGhyQ1JCQXlpQmMyU0R0ODlQODNhd0hwSG9oMzRTc3l1bXJmZ9IBrgFBVV95cUxNU0xtU3I1Q3NPQnRNb0RwV21SU2xZRjB4S3VYRGMyVmFxUnBjZzZ4bFVpaF9HazBOdEg2dVJxaWxZSVM0UjA1Mjl5N0t2aFNOcGRScHhhV2FCNUNHUXZJREJjUTVhd01TQ1p5TWUtUDBQLU1fenFqbEpxZ00zb2xwS01tb3BVa0NrRTFtQ3VWcklYZVJCb1pwRWJvRVlkaEtZLWFKVnE3T2hIZWsyMFE?oc=5"
+    },
+    {
+     "name": "Sada Elbalad English",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qTVFudHVZQlV0TXhFMi14QU9vcFllbkdQU1lsMU1XY2tNZk13RHlrdDBfS3FPVTJ4bUlXMHJwcGFRc3hqb0RPVjY3R2hiTXBQYThRMFRENW5uTHlXejBpa3NENTlVZ1dIUmdMZjBTanUzYm13UDd0Y193?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU0VWQkM0azlmaENRWncwRFcyc0E1WktqM05fY2V2MW5uNFVRcm5vNkpRcnVod1I5ZzB4dzJUUkZEN0p3d1pQcWtMTTJEa0VpRWZYcmNWWHJ1RUJOQk5GUy1ZMFU0UnE4cTlhOXBlUHdXeUVxSEE2bXYzbi04STBjUVUzR3RKR2NJb21Hd2hsRjFVY1ZaeHNqNEY1TWd1ZU9PTm1IQU1kREVLUdIBrwFBVV95cUxOcU9nQjdQRVVoSmNoUUs5a0ZQTkNWVFFvd3NOQkZ4aVFuaUdOZ3hfdmV2YjNacHRobkhWWjhBSnlJUkV2SHVtWnZMT2N0Y0lFREFKN1ljRmdQNG5JV2xNdTZ3ck9nTWZCWHh2QjBfR0hhWVEwRzR0MFhVVTlJMmRVd0d5ME1rTmZ6Y3p1WUNOVlRuS0VQblIxQVQta3NZZE5MWi03RGtOUTVZVGp6V0ZF?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T23:24:30Z",
+   "updated_at": "2026-12-21T02:35:47Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 10,
+   "score_total": 11,
    "severity_note": ""
   },
   {
@@ -432,9 +448,17 @@
     {
      "name": "سانا",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WOUI1eFN3cGU3Y0p4bjZtWlZ3MWhZVTg2dUlzMlBZNG9nNHRPU3dSa0Vyb0JkUXF6RHZfM3UzSFpNVlQ5ZkM0eEZyRDhvZ1daVXpv?oc=5"
+    },
+    {
+     "name": "Ticker News",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSFVHb21fRkoxbXN6Uk1vSW5leEszRnZnQlUwT19sdU50SXVfcmdUelQybnNQUGo1NEx5ZkpIQzFleFBZQTljeXZJaEU3dUNrcXNSc3JTenRuYjhSX1Q5clZIQkFzVmUxNGx4eXhCN3JET3F5Q3RQRHlPc1VQdzg2V2lxbGU2VEJVVGtj?oc=5"
+    },
+    {
+     "name": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVk5vY1k4TjQtbmd6MzFYVFJvUXFyclhXbERNS2EwNkFNLUVLdG5FZmJzenVsNE55T3o0ZHduMGxEU2RZTlpFeGd6OGV0TDROZlM1Q0JxcU90LVhUMUliRjRkN2tOMUtPTEFfUlRBd2w1ODZCTVNwXzEwYW52a2pnYWpwUWhoNHRVdTE4Mk5Vb0ItcXBiT2hOa2pVNkJqUzNsdlhFSmtacFBtT01pbVFZ?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T23:24:30Z",
+   "updated_at": "2026-12-21T02:35:47Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -1152,17 +1176,21 @@
     {
      "name": "Hartford Courant",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTkYwenJLWGNaeGZhMS1qaVltSUdjZEVRaENkLVZCUG9jUlFfNVdheExXRHhIRG9zdEd2R0dFN0czVnZqQUg4dWNtbXBKZEVCTU4tWUt5U1UxZFpNSFZVMW1aR21iNTRYSjZ0ejF2eWlvWVl5YzkyVUwyNGVQVHlFLVNRTUM0RE9YaVpQc0JUZVc0Y3FpbkFGZU9FQmhjTF95c1lhd0FR?oc=5"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUVINUo0SUM4TDJCQ3JDenEzM0lmVW9IZWJXUmhnLXJxX3R2N05yNGhBYVdtSXUtMDBSTEd5TEUxWjVPUHhRU3lKckp1ZGxQUExodlBnUl9vcEZtX0tPRlRyRVNuRkMxZlBpTlgyd1ZPaGVGYm1TXzFwUl9ZLURLVGlLcXJIVEc2bERjZW40M0tjUTAxUUF5MWZWNVRRWXF6X2c?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T19:57:56Z",
+   "updated_at": "2026-12-21T02:35:47Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
-    "impact": 2,
+    "impact": 3,
     "duration": 1,
     "coverage": 2
    },
-   "score_total": 10,
+   "score_total": 11,
    "severity_note": ""
   },
   {
@@ -2480,9 +2508,13 @@
     {
      "name": "shattered.io",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd21SSDAxMTZleHRBMUM3dV9udjVPNEFLMDU0b3pDbVEyNjh3RmpvWVlUOXFvYjRVaUh6Ri0yVUYtSXZpZ3dkalN2UllXemY1MWVqbHhRQXZ2VWx5UVpLa2VqZERsMHkzblVCWnYtRGJDR1RiZGpqb00yNkktMEtHaDM4N25VUWs2WHZIRzNycFdfaTRm?oc=5"
+    },
+    {
+     "name": "WEEX",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1ZwWFJIczhWVXFvX2J4Z3BkRmVSVVMwMnlyaWlyWm0zdEdkVGdHUjBUNmxBd2JVa0ZONlhlMzBjbFc5ay1CeDV6SEEtNGFhZnJYeV9GY3dNU29QM0REYmgzTlNZc1NSUlJONUpWeDM4T21RVzdNc0tNS2VTeUoyUHdjSGJ3d3JCbXM0ZTJfYWY3dVFtZzRFN0pwUnhTanJPWS1UZ2k3OFBVdGh0REJSeXpGclQydFM5Z2ZOdUExVlZRMmJ3?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T10:57:16Z",
+   "updated_at": "2026-12-21T02:35:47Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -2832,9 +2864,17 @@
     {
      "name": "Edmonton Journal",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMFk1SkpHOFlTQVhBeTA3STkwQXpnaXVCVXZjSWdobDZzRVZnV0R1Qm5jY1dhei03Uno3MHNzM0hyeEQ4TE5ycDNSbzBtUmJDLThiY2JicjdMRHRWS1Yya0JQRS0zNUxNUkV3SVZYVmZ3Y2lFbDZPMjJ1ZmF3OUdsY2IxbHJGQkZqS3dkeGJuVU9mRmlibDU1em5QUktWd2lwY3lnajNyaWF1VWkwUzJtRXpucw?oc=5"
+    },
+    {
+     "name": "GMA Network",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON3FXM0JDdVRDQ25fbVBxTzZGSWp5eVcxUWdJWjBJNldLNDVlMkhfek9SekFZdnFZQWdjckcwUk1lSElObFdVSUtFeFFQZC1KVHpyYm1fZEpqWnNBdVMzVTd0V3NCMXBKMzNGbmw2dmdFdTVuY0M1UXdkYnMxY0JvcTlxVTkyNUROT0RvQkp1VVU0OEFMdTNIVzl6aUVoYnR0N1U1UnhFYzIwVW03X2JnOW5pbzFza0VBN3JpTkZWYzJHSFlxWnpmeV90N1p3ZzjSAdQBQVVfeXFMTmNuYnUxMVhzR3U4SURveHhTUmV5V21SSGZfTDRGZnZRSUFKMi1FaXl4OFdsSlo4ZVQ0S1N2RFZYdnNjVEwwQjkyVTR1azdjZVVseFZ2eVpDNl9BcEtyYjhLaGVzcDQtRXk0b0llai14UktNeTJreTgtVUFSZFk3dXc1Yzk1RDZPVkYwcEs5ZG1yLV96bE5jNWVyRGw4cm9NbUFSNDl1WmZ3YmpuWnRKSUxuQldpYVB0UEJEd2NyaS1VS0dBcHdnb2ZwZEFaQlFDYlNiU1U?oc=5"
+    },
+    {
+     "name": "Global News",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMWdPRF9yWFlGaG9GblJLSTU3OGJMSElRay11LTFjbTRDM3dScG5OZGNsQzVzUllMWUV1c1VhdlBFZWF2Y3JtWlFwNXNOeVhfaFVyVjd2OFUxRnNlbXJHaHFQYWNqWEFXUm1mQ015ZFNzNld1cVdXNF9pNEVCNGJBQ3M4Q1luek15c002UUtKeHBWd3EtdHdSaG1YTm5JNjctSXpNbUppZ0oxNWxpaHFfQzRJY0VwWEU5MmM5eVpmX3pUbURRdkg0cUxjSFoyNG1kS3ppNEVsMGk5QQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T19:57:56Z",
+   "updated_at": "2026-12-21T02:35:47Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -4812,9 +4852,17 @@
     {
      "name": "WOWT",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUxHOGlsR3VIcDEtMU4xREtocTBkbzM4TlFxd0RTSUZZYUw5b2dPOWNWQWZyUm1STk5aa2hia09hRjB1eGhCZzNGNldMOE1qQ2xob3VqUGZlbk1zOHRVWTUzNEZkRTNrdUFoYUFGVjZxcjFpQ0tDeDY4SlZkN0dsWkNDUVJHSnNUV1h2Q21iN0o?oc=5"
+    },
+    {
+     "name": "KSNB",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSGxLcUVFWEVSd1oxaFd0SjlrbnJwTW5JMlZGY0Z2VjB4QzJsdVhHa0ZnY3VXZlozeTRiVldQRy0wVGpKZHV5b2RKdFdfQVJlcXpmWEU0RXdtc3FXRWxEdmNfTTBIWTRncEhJa01QT3BTYVR0SzlPVVhiOUdsZnQzMTRZTWk5aUFscDBZSHJTSWpJR2R1M2JFYXpWVGV4QW1JRE5fTE9VZjlNMGR5aHdiRkdtZ1kzRElJNUFmNFdOdmpGZkxvaEZMNWdMNUVxUjJBdXEwQ0FyTUk?oc=5"
+    },
+    {
+     "name": "KMTV 3 News Now",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcElZQ2trSV90cDRHMXpoc1FmNGtlMHpYZDNoeXJWdGNZVlo2eXVuTXM4ejlIYWRTWWlpbGVxaGQ0cHBPeXhNbG9jR2NHWHVwbTBrWmdSODNZYnNfNUdpT1RUblNLamlSVUVUTGJ1OHFqeExScGtzNHdDQWxpSTJRQ1AxbDBzNzBtUS00eUdGQk9TTmlHNnNVbzRnakQ5bHh3czRFdWtjajRESGVHLXJrakdlR3A?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T23:24:30Z",
+   "updated_at": "2026-12-21T02:35:47Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -9500,9 +9548,13 @@
     {
      "name": "KATV",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZDJKckJLV254SWlvcWp1d3poTWZXQXJTcjFGc2JUM2lLOS1XcldFZFJkcFZqeFhDcG13dFFKVHFnejFYV3RRRWtoTWhOT3ZJTWlFMndTX0tvV1VydmxjN25RUmU2SGxsSktlT0FWTmdFTmppSGVVa0U3Zlh6QmpWUFQ2S1dfZGVwckJINFV4bGJTaUhMaWZRdmM0dy05NGY2amVkbVBBMHhBNlFlOWtJQUR4TllmVm04MHdVd1llcnNRdm0tQ3JtQ01haS0?oc=5"
+    },
+    {
+     "name": "The National News Desk",
+     "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOaWhlWWdhLUF4Vm51RWxaS2J2QUJka1BJWGNrZHctNG15UXViSXpTM1pmOF9PazNaNGVXMlphUVF5YmhjTFB4VEVaZTBLYWF1S185d0Z4dTVaS01sLW02YlpmWVVibFU1Rkx1Zy1WeUVpZFp0VEg2MjZqZFlLcE5nQ1NXRFdvdmVQLTFIYkZ6ajZUeU5ZTkgxVFdacWhOSVBXczZqdEI0YWs1S2VjWlU2NUoxMlI2eG52dXQ2YWxhQlJhdmQweS0yWXNxM1hpYjlZSDdZZkdLZmFJbHVnZWhWZUwtWHYtOGFnUmJsUWFsOWNMaE5hcV9wWTJjcWRMTjhvbnQ2UkRBSGtLNTQ1ajJtRlhTNkVWMzB6Vmt3S0FpTl9yVnIzSmVPTXVBd1lwZTFKS0lVZ0lyekJ5UU5aOUExak8tS1dZVGRHNWJwTkxiZk5HV1NyUlREY3RMUmliN1dkRVRsLUFoRzgtV2pMU3B3VVREYWREZHFYbWdVYlVmaDlQUHNFMDRuMnVkQjJEYXVfTElKMjNib2d1Rm00R2tRdTA1bmpPaTM2RXktVXRUWXU3ZXpoM2EwXzNiZmduY0NKQWJhRXZ5Wkc?oc=5"
     }
    ],
-   "updated_at": "2026-12-18T08:29:13Z",
+   "updated_at": "2026-12-21T02:35:47Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -35001,7 +35053,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T23:24:30Z",
+   "updated_at": "2026-12-21T02:35:47Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
