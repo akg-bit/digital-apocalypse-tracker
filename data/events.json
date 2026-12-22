@@ -1,19 +1,51 @@
 {
- "generated_at": "2026-12-22T01:49:43Z",
+ "generated_at": "2026-12-22T08:03:24Z",
  "events": [
+  {
+   "id": "ac4a6ea02d19a1ad",
+   "key": "news:gleneagles-hong-kong-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "Gleneagles Hospital Hong Kong",
+   "headline": "Hong Kong: Gleneagles Hospital suspends app after data breach",
+   "started_at": "2026-12-22T06:05:08Z",
+   "reported_at": "2026-12-22T06:05:08Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The hospital has not stated a cause; the investigation is ongoing.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Hong Kong: Gleneagles Hospital suspends app after data breach Healthcare Today",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Healthcare Today",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMDhzQXllcWN1LW4wMUlkRW8wZjVhdzhLXzROdmwzV2hIbGZSNDI4dVAxSlMzWDRmRHVOaFlOdTJ5eGo1M2dVYkFkZ3Y4U0VDMEVEMEl2Y2tTT0IyQ3JCaThscEFGUmdDeGp2QXNoeUNzdk9sT1dhRFZzSzVHVEFWNGU0YnVGREFzV3c1cUw1QjBKeGxyZGpuX3ZESGU?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-22T08:03:24Z",
+   "scores": {
+    "reach": 0,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
   {
    "id": "6a9d23aae522977d",
    "key": "news:wyoming-state-websites-cyberattack-2026-12",
    "category": "cyberattack",
    "target": "Wyoming state government",
    "headline": "Wyoming takes state websites offline amid additional cyberattack",
-   "started_at": "2026-12-21T21:50:13Z",
+   "started_at": "2026-12-21T00:00:00Z",
    "reported_at": "2026-12-21T21:50:13Z",
    "resolved_at": null,
    "ongoing": false,
    "alleged_cause": "State officials took some government websites offline due to a cyberattack; investigation is ongoing.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Wyoming takes state websites offline amid additional cyberattack WyoFile",
    "detail": "",
    "sources": [
@@ -28,17 +60,21 @@
     {
      "name": "Buckrail - Jackson Hole, news",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbXRfRjdsTUJweTdPbXo4WGZSZ05MVk5iaHpvXzNNZjJVSnBzN2hpLXJFeWxiZ0E5VEN2N3NKclVxeFJmamtCUWFiYWN0dUtaZlVQT1JhYUdZMzhZa1Y3Y2FaYmNycXFWVkxXYzlWM0R5aTVmZzBLN0JOakxNQ1c0eFZXdw?oc=5"
+    },
+    {
+     "name": "Jackson Hole News&Guide",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdFNfOFRub185cnVDT2dJRk85cmNaRHZJcGVQNVBwYWZobEZnTU5WdGRaVVhqc2tWUGVIWDhzLXlnTTM2MjdaZVc1UjRoMkNFZ1owTlNHOER1R3VDQzNnWndjVk00NVVIUkEza1R2NXlSVF9Yb25aUE45VjVUeVZRN2ZCWWlaTXRUaDhoZ0FaQ1Eya0VfaXdUR1hrdG03N3RBbE96dWFzMDVzRkprbGZNeGhXSzlqUEhXTFhwN1VSbldYMDU0UDFHWlFqV0ZKdU5jX25mckJ5Yy13azlXeXY0R3RYcnR3NVhQQTJWSGpFWC0tT3Rv?oc=5"
     }
    ],
-   "updated_at": "2026-12-22T01:49:43Z",
+   "updated_at": "2026-12-22T08:03:24Z",
    "scores": {
     "reach": 1,
-    "criticality": 2,
+    "criticality": 3,
     "impact": 2,
     "duration": 1,
     "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -71,6 +107,42 @@
     "coverage": 1
    },
    "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "806d4a0f0cd41d64",
+   "key": "news:ivanti-itsm-credential-theft-2026-12",
+   "category": "cyberattack",
+   "target": "Ivanti Cloud ITSM customers",
+   "headline": "Ivanti suspends cloud ITSM service after credential theft hits Microsoft 365",
+   "started_at": "2026-12-19T00:00:00Z",
+   "reported_at": "2026-12-21T18:53:31Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Ivanti says attackers accessed a database of customer-shared credentials, which were then used against a limited number of Microsoft 365 customer environments.",
+   "attributed_to": "Storm-3429",
+   "severity": 3,
+   "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+   "detail": "",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    }
+   ],
+   "updated_at": "2026-12-22T08:03:24Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 2,
+    "coverage": 1
+   },
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -320,9 +392,13 @@
     {
      "name": "WPXI",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbjhyN0VCVlhlaTBKb2xRUzg4VGNqRmRaOTN3WHhpUzZ4N3luTzA0dUhRajdoa3pkdmpWaXdNMkpmay16MG8tNjBfcW8yWVdfZVVmOUZOcE5leHFDc0ZQUnZVMThUdGEtd25ycHotX0ZnNFFRQmhGNnBjUk8xNTQ0ZDJudWlZRllvcGEzVkNXaGpzYVBRSXFlaTdyLVJDNTdHWFNFRG5VLVNBbE9wRDBVWllUeXk2SVVHdnfSAc4BQVVfeXFMTUN5YVNScTFHOWoxclpoc2xEZ2NLU3hnQnZDbl9KMzhKWktoN3g5WVd2Q2pkdmhQN01NN1NnaTZ2X2ZyWERDZGpmaTZ0VENnWURWc2RfT0FTZTd0TGJqYjJWWlNEQ3JvNUtWXzRuMWE3eW9VcUlNNmtnWldxRTE2ZnVWZzE1T1ZQODI3VnFKY3dWdVRfbTBucDFGb2t1aF9zTzdsbzM4c0FJUl9jV1E5TFptSVlNWWNjT0ktNUN0U2ZRdlRrQUNCNkhvc19fR3c?oc=5"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRWRUMDl6ak1RXzFGWlplMkc3Y05QSVBWXzhQVTJoSmNWMnhRU0o4S0VValpWRmZWQ1VYQXFSbXlQb28yZ3BpQ2E3UHFtd2o4c2ZFOGJFbE1vNFFING9CT3VRS0NobjBYcnZwb0RPMHlFeVlmZ1RnMmVya1BHNE13UjBKek9iNllabklMZUdZdk14MU1mOVUyTC1LbnctT3Zj?oc=5"
     }
    ],
-   "updated_at": "2026-12-22T01:49:43Z",
+   "updated_at": "2026-12-22T08:03:24Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -520,9 +596,13 @@
     {
      "name": "www.unian.info",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOXzl5dFB4YWk5RmtCR1pSVkp5U0VRZ1kxQ0xiZDRlNUFlOVJhQjNoODJqU1VveUdDcjRoUzEycXZCamFZTndNUjNJbTY1c2Rzcy1ySzRSZGZ6ODE1ejhLcFB2ZmI0dGN6SXprUXBvVzJoWUFCSHZBV2xjUUtBTVVKMEljSndiS2p0dEg0bWY3S0tYUG1tck4xWlVfWU1uZU0?oc=5"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1lPdHMySlRZYnZYRUFIMzEyX3JTUHZlUHM2UUlnTXBvTkFFOVdIWDFnYm5LUjhhcUw0VWxOU3pld3c3d1NXQVpIUlNoclNhNU5peEhjS0tob2pZM1VsMVR3Qng5Y3Bmc1hNTndCcjVVTHNjay1fTWxSekNDQmF6c1pUd0xQWFM0T2tFb3czVUNJQQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-21T19:32:39Z",
+   "updated_at": "2026-12-22T08:03:24Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -1095,7 +1175,7 @@
    "category": "data_breach",
    "target": "HMRC (UK tax authority)",
    "headline": "HMRC data breach reportedly exposes 8.5 million records",
-   "started_at": "2026-12-19T18:27:04Z",
+   "started_at": "2026-12-19T00:00:00Z",
    "reported_at": "2026-12-19T18:27:04Z",
    "resolved_at": null,
    "ongoing": false,
@@ -1116,17 +1196,21 @@
     {
      "name": "SecurityWeek",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNlBDTzlPOVVSb1NqeHZ2TlNMQkhMV1R0TXJuY2RCZUlUbmlUZDJsYTFqNmNzeVdFTHpvSGg0SWZGUjRVU3Y4bkVDRklWWU9zT3VsWWJScnhESEdsR29PekxSNWN6Vkc1cTYyby1qU0hwb2RmekZ5WFpuWXEtNWNWWmstQ0M5WmPSAYwBQVVfeXFMUDRNazJBYVZiNFdpZkdBWGRFV25hQ3BGRXVwSmZHWnllVkZac3A0RnM5S2ZJWDZzRFBMalJwcGI2ZnhMczBBQW5rUE9EWU0yQ1hneHVqclJXXzhiU05PMlZBOHRGUURUS3FNTExRcDRkTl9UWUNOTmtyZFFuMGZHR1lDNUVBZHQtVHE3SmQ?oc=5"
+    },
+    {
+     "name": "Digital Boom",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xWkxyeE5YNUdyRS10UXRvaFBaSm5yRWxfNWNHcGhTdndwZnlPc2Zib2djXzRfS0hVemctVloxTWpJRV9iWGd2SW9JaFhRcFhiZ1lJZA?oc=5"
     }
    ],
-   "updated_at": "2026-12-21T19:32:39Z",
+   "updated_at": "2026-12-22T08:03:24Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -2279,7 +2363,7 @@
    "reported_at": "2026-12-18T14:20:45Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Officials say the unemployment portal is down amid cyberattack concerns; cause under investigation.",
+   "alleged_cause": "Cyberattack concerns on the unemployment insurance system are under investigation.",
    "attributed_to": null,
    "severity": 4,
    "summary": "Georgia’s unemployment insurance system goes offline amid cyberattack concerns WSB-TV",
@@ -2296,9 +2380,13 @@
     {
      "name": "CBS News",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaW9XRXNndjZnOXkwcU51OXBtSEhVU3FUbVMwSVBfRVBWdDF1ZGIwZDhKX2xVSE9LVHZTYzV1WjFCSFBaYzdXdFpjWng1U1BfMTBWMFVCRlNDNWtqbF9GcDZSVjl4eXhJYXRfRjdZRFJtR0VjMHFVVF9LOEdLeWtnSzhTNHFFSExnd0dJd2Y3UE05YW9hNTJRZk9qV01Kbms?oc=5"
+    },
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcEExZnpySWNsX2cxOWxIYWc3cTVCZi1VeFFqSnJNX3BwWHBCaE5rb3V5a1lyT3hQMnJGcHJYT0l1WlM2aHZDeEJmckZVcUxfVWx2TDlRaHc2M0otM2NSWjJRY2J1T3psSWZqMkRxYXpDUGthazFDQVpOaDdXTm1oQ2c2SWM4QnFCZVNnUGNSN09seUt3?oc=5"
     }
    ],
-   "updated_at": "2026-12-22T01:49:43Z",
+   "updated_at": "2026-12-22T08:03:24Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -8844,9 +8932,25 @@
     {
      "name": "KWCH",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa2hkOGZCam4xWG9ETS1wWE1GakdWTzM1bms4QjhNTTB2MTJWcXFCZ0tSalFiazBCMFhGQ01KckR5aFg5aE42Wnh1MjgtTmZueFpFbkNud1hXOFNUeTRFWXFMdHFKQmE2UkRpaHVfYkJEcEx0OF9MZzBLcE1rdmlqdGYyaWdNa3IwUnlIeFFScWFiQjREcEJFVVMtNA?oc=5"
+    },
+    {
+     "name": "Spectrum News",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS0I3a29Qb0pGa2t2dzFpUjNvc2xuOHAwdnlad3pydTRlQUFoemR1WVJQMkhJelRhc0lfYUtyc2g5WGJ1QjhBaGo3NS02R0phMHFfUTNGOFR3RHJlRkxfTEJOZzNFVTRnRHgwZHNubklHVU1RQzlpLV9yQUtpVW0tRFFzUHJCMy1aRWlrdURYbHdEZVNpXzFjTFhOZC1oQWZjRlZTZy1mMS1hT0lpazVwWlR5cGJON3dIakJyTDdjMTVzZEZEbkNr?oc=5"
+    },
+    {
+     "name": "Lawrence Journal-World",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYmU2UnZ2NHN0OW5uaUhUTkNWOGtuMlZfNVNCdmZLVjFNVnl2R3VnLUItRlpMWVdKYTZlTnduY1l4cHVyWklILXBRN1VRQXZWMzB0bFZIaVBKTUM3MVdrQzdkZkNNWUdMNUhXSVFXMmFRQVFzR2pNcjZEREt2dDRIZnFvcDdMa3JLRXdlRk9kYkdGNWRfLVdKSGlVaTJkLWdfQkpfSjdwQnM3dXZoMW5hRTVRWlJyT3RLd2FfcEVCNW9SRzROVFNtc29PdWlpb2N2VTBKbFAycTAzUkp4c0owT1NPbExOVkU5ZmFaZ1NXTGxMdEZyX1gzdVlsMGlXbm5QclE?oc=5"
+    },
+    {
+     "name": "Law Commentary",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQThWWV9hMHhBR1V5WDI0bGtVcDlpcTY5RzMyQ3hHY1lQVko2LVJLZ1RBYUhkOTd2dThlU01fNGMzalVDVkEzUE15VVhxODQza3pqV25YdDhlcENJUml5RVNuM29RN0NOR0ktV1B0REkxcEEwQzlaMm80TEhUbU90UU4zb2s1bDY5cFlXR21TOXdDMkZ2bERkLWZYcU1NMHYz?oc=5"
+    },
+    {
+     "name": "KSNT 27 News",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeS1UUkZhdTJtZUVtRlhJN1F4cF9nVFlXQ0IyVkVoUE1INXZQaUEtUjktalNyMXl6Z25STEhaVko2TDUyU1NTWE1VVlBTRXN1ckRmUE1yYmJQT0lVRlpKOFMxM2ZvdXBKVkJOR0wyQ055Z0w4ejhKcHBPSFJGZUx5THBfa2NVSTJLRW54Y1BOODNrTWZhOERQT3l6dGVyNmFVR1hLcDRKYkNER3VCOTMxYXNQeVhqUHEzemfSAb8BQVVfeXFMTU5MLU5MSWNpVEIzbDZTcWU5M2F3WXc3WmhEYUcyMTBYLThfQVRYbkh5TXFVRWpEUjhYRVR2VXpid21IVnZZMGZrVTlSOWF1WTZHWmU4RzF5c0E2QzF0S3JjRmtjRnpPTVNGSnptNHh4TUhDSVdJYnM5aV9qTjhpcURZLUdmX2M3OUQ5WHR6SEI2MW9Mdm1RUWFYNnJQTEEwLWktdmtPZ2Zqdmo5emxfLUxHTncyYUoxM3h0LV9kakk?oc=5"
     }
    ],
-   "updated_at": "2026-12-22T01:49:43Z",
+   "updated_at": "2026-12-22T08:03:24Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -35937,7 +36041,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-22T01:49:43Z",
+   "updated_at": "2026-12-22T08:03:24Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
