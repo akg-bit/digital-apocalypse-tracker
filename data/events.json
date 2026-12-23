@@ -1,6 +1,206 @@
 {
- "generated_at": "2026-12-23T07:23:51Z",
+ "generated_at": "2026-12-23T15:09:08Z",
  "events": [
+  {
+   "id": "b69a66d803ae453e",
+   "key": "news:total-waste-solutions-hack-2026-12",
+   "category": "data_breach",
+   "target": "Total Waste Solutions and 143 Belgian municipalities",
+   "headline": "Total Waste Solutions hack exposes data of 143 Belgian municipalities",
+   "started_at": "2026-12-23T12:56:50Z",
+   "reported_at": "2026-12-23T12:56:50Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Hackers compromised software provider Total Waste Solutions; the cause has not been disclosed.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Seen on the French Breaches website: The hacking of Total Waste Solutions (TWS), a software provider used by many Belgian local authorities, has taken on considerable scale. The list published by the Flemish authorities counts 143 municipalities. Names, addresses, dates of birth, national register numbers and identity card numbers are among the compromised information. Several...",
+   "detail": "",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/"
+    }
+   ],
+   "updated_at": "2026-12-23T15:09:08Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "16c1e842efbcdcff",
+   "key": "news:visilab-cyberattack-2026-12",
+   "category": "data_breach",
+   "target": "Visilab",
+   "headline": "Cyberattack at Visilab exposes health data",
+   "started_at": "2026-12-23T12:50:00Z",
+   "reported_at": "2026-12-23T12:50:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A cyberattack exposed health data; cause under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Cyberattack at Visilab: health data exposed French Breaches",
+   "detail": "",
+   "sources": [
+    {
+     "name": "French Breaches",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSXMxWWZ2TndvMXRFSE93VTJlMUhHY3BzWHlJTTM3Tlpabi1GRnVqMUdGMTNscTl3UTdpUlVXLW9EMU9ULXBGUndweG9FYmM4LWc3S0JUd25IU3lSWVk5eDVweE9pZEJteWdYak1IT0tKbzA5ajJaZnlScWgxM1VlUTlOcmtJNG9kNTBWOThmT21sOWFOdlhLWm1yemYxcmM3M3BNWHZyN3dyOUlob3VZeU1WT0VkeXA0OXJOdlZZalJSQQ?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-23T15:09:08Z",
+   "scores": {
+    "reach": 0,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "845b50057f6c5f02",
+   "key": "news:bangladesh-banks-cyberattacks-2026-12",
+   "category": "cyberattack",
+   "target": "Bangladeshi banks and financial institutions",
+   "headline": "Servers at 13 of 14 Bangladeshi banks found non-functional after cyberattacks",
+   "started_at": "2026-12-23T12:31:05Z",
+   "reported_at": "2026-12-23T12:31:05Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Cyberattacks targeted 14 banks and financial institutions; cause under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Views Bangladesh reports: Servers at 13 of the 14 banks and financial institutions targeted in recent cyberattacks were found to be non-functional by Bangladesh Bank inspection teams. However, some institutions have begun partially restoring their digital services after conducting the necessary checks in line with directives from the National Cyber Security Agency (NCSA). Bangladesh Bank...",
+   "detail": "",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/"
+    }
+   ],
+   "updated_at": "2026-12-23T15:09:08Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "7dc6c4c32ecc7a95",
+   "key": "news:fidelity-uk-platform-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Fidelity UK investment platform",
+   "headline": "Fidelity's UK investment platform hit by cyberattack",
+   "started_at": "2026-12-23T08:47:40Z",
+   "reported_at": "2026-12-23T08:47:40Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Fidelity confirms a breach, and Australia blames criminal syndicates; the cause is under investigation.",
+   "attributed_to": "criminal syndicates",
+   "severity": 4,
+   "summary": "Fidelity's UK platform hit by cyberattack Citywire",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Citywire",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWkpZMjdrRG5xTS1iRzNvRmgzOWpmSUZlM3UwdnFLdUdYVVBKa2dsVDJRZVlUeEdZcFpXZ2tNbWVIajlkVjNXNUt0TzgxbmNkcWVad1J6Qms5bGpPdDVXZ09jME1pNklOQ0lEZG5MblRvbGZOV2FuWU10VG55aVdUaGlXWTVzNGlETkQtekxyUmRPTy1TdXo4Uw?oc=5"
+    },
+    {
+     "name": "Scottish Financial News",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZVI0S2ZSb0phRXE2aFpxTmhZSlBmZkdLQ05EQU9JcG9yM1I0NWxvaldacE9ITVJldzA2Znk0alZEcGRZeXI5RUY3OW15d013T2g0cUY3TG01Y1dhVHJyZHpaYWdneldQV1JwYXFKZDAxZVd1ZFJsRWtnUVExMVhPbDQ0c3RwekI1R3BzNmhhdXREdzFWd01PSV9pOUVpbkJ1MkxVTDJZX1lDUWNfQ3BpRURYUGJ1cG8?oc=5"
+    },
+    {
+     "name": "Portfolio Adviser",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWGtkRnBDV081MlZxeWJHNlljRjNIVUI2U2s1WERHSGNyeVhGaVpQaFZ2dndNdVFFa2VtNFhZb2Z0ZmtfYVprRE13d3NLNzNaSU96MmlUWWhMWVdqVUg0Qk1XM0ZfV3d1MUxiOFR5YlRHbWVvU3NCcGVMX0M3SDcxQ1V3bC03ZnZqQ0E?oc=5"
+    },
+    {
+     "name": "Money Marketing",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTzZ0dDhoRE5HZVIwdmR6a0lWc1R4SC15N0ZjVmRreGNiZEVvUzBocDh6VXhqWGtRT0RMemVhempxQWpRdlczTnBIYzNWODJUdl9ZNEVQV1JuNGdQVTlXZXRMNGtvYzVoZTRvdWM1RDVTYzFsM256ZmYtaWhkVm9MYktHaFdId3VmUFN2YjdBRWEwa1dUd0VZdA?oc=5"
+    },
+    {
+     "name": "The Times",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQby1LMGlUbmJHTWZNV0lLcy1aVXhFQVpIdWFueTFEdE1uSjV1OTlhaUs1b1huVjhKU3R1bVZ4Ym5LdERIQ09IU3l6a3VMTXFhMHlsdm1rTWg3NTVFdWQxdWFuSXNBWXpOaGlxbkpOOHhEcnE3X2RRTGlLZThfcUNnZl9kZmtVU2dTWFVQZUt3M295STAzRjNlamhLbGZmWk1PNDFYdmM1ZEN4c3dDWXNHd01zajhFV1BlQmx1cG1UV1lUZ3RqazJlRUpORDI?oc=5"
+    },
+    {
+     "name": "The Telegraph",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPekp6Q3RGSTVLYWl0dzg1RkMwSjY4UWdYWjJ1bkJkVFZpbGZkQk5aZ2t5TVJRYnVhd0lzQ29GMm9RTFBtZmdVNXZreENmRmJheElUN1hYTTgzYTgtNzdzLTB6YnhHRnIwYV9PazA5UFJka2FIRHF5Q2k0Mzc4NVBvRjd1T3BNZnQ1dk11UjN3VF9oTWl1dlRWVjQya1k1TS1nTUNxclNKRUtZSm1UUkNZ?oc=5"
+    },
+    {
+     "name": "Computing UK",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRl81Sm40WUZvN1NvS2lGTDRKckhURkFTNXNTenh0em5hTG9GQnQ2VVlFWVl3Z0tZOFdiSlZFbDZ4OWcwVDNjZjRLaDdjTTAyMVhhZ0lWMjRhVzUwcDZIUWU2MmRjV3JESmhWZ0tNR0F3YkFNSmt0OGl6QmVyOXFsRzZ5S3JxWkVUc2ZVaDJoZ3Y2OHdYREk2b3J2WQ?oc=5"
+    },
+    {
+     "name": "CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1abFZqOTVkRVRBeVRjTUFpVVVkRWNCc2FFSmNPWWRVYVotZ0Q4bDByYW03dHdCZXhWU3ZxLU02R3Q1Si1LT29JRFEtNU9BelZYOHhiSm1HN2N4WFhreDNseC1iRmdlV21abk5WcWFVcjRlUEHSAXhBVV95cUxQbFZrWW1UUlpRNUZ2OGdxWUxxUmUxWXJzNVlqNUNtaUJ1Z0dKbldwMDI5TTZybWs4TmxVTG83cm9vRGpaU2tkOXRfZWVOYXM3aHg2U09qck15bUVBellXWk02Xy1NNzVrOXN5ZW5xS2xWVnktbGpmNHc?oc=5"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2tmWVZJSlEwSUJrNEJLNV9ZaW1oVTZqU0FmQXl0aVpPQXBVMlR3WVlhMWlzaFcxbGRSYzFMVzFROG1EeVh1WnJZNWUzVXh5UEk3SEhZcW5teVQ3TFo0bTc3OXg4Z0xwOUJqSFV3UkFPblJFeXpzWDlvMk4wV1BPVDhwWmZTaE1XanJGM2hqWno1X1NNb1VhTVJLakxaa1RpaHlqM3hNa05UOFgyYWVV?oc=5"
+    },
+    {
+     "name": "City AM",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObTBQd015WmtkMUQ1OGFHVDB4Umt0dDRIYk1Cd1kyaDh6R3E5czVJck1HTlZySld3RElXU0ZlTXRlek5wWjJkaUJOS3BzNDc2YzZRVm4tWjRDbzRGM0NDb3lFVzkzejVNTGxidy1Sa2VkaTVuRmE1UzMzTHlNN19KUmhKVFE5c19pZElmQXBtaktMSW9RRXAyVVBrVUJzbk0?oc=5"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRzFBalpKZkotSXVEbF9YWjk1T2VPUEhtVmU3VjJUY3huczVFS1hRSGtKQ3F0LVFMRGJVcS1Va3RYaVBHSDFGZkNXclpyR1A3UmFwYU90dEhJelRiQjlGNnJibm5IQkc0SzZMNklSVERadmZtMFpZWTM3dlk4ZjcyMmwwY1pva18zRlQ4TFd3?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-23T15:09:08Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 3
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
+  {
+   "id": "db4e11cb13a41543",
+   "key": "news:eu-commission-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "European Commission",
+   "headline": "EU Commission hit by cyberattack, details emerging",
+   "started_at": "2026-12-23T07:43:33Z",
+   "reported_at": "2026-12-23T07:43:33Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The attack is under investigation; the article gives no details on how it happened.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "EU Commission cyberattack: What we know so far pandasecurity.com",
+   "detail": "",
+   "sources": [
+    {
+     "name": "pandasecurity.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbEdqMDRsbXo5R0xCd1Z1c1Z5aGx1WDltaVEtT3FYa0pEbjBoUDRxYnBjQjRhM0hyVldMQzVKajQ5VUFONWctMDg0QnVxeTR6Vlo3MDdhMXlpR0p3RGoyWXlkNHVpRXFxbWI1M3BPLTdDRTY4N2Z4Mm9iRldYQ3BOMk0zSnUxdjc2YlRZbDYtallVQkFWckE?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-23T15:09:08Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 0,
+    "coverage": 1
+   },
+   "score_total": 6,
+   "severity_note": "raised to 3: critical system"
+  },
   {
    "id": "6a32d29dbb349a89",
    "key": "news:poland-grid-operator-cyberattack-2026-12",
@@ -27,6 +227,38 @@
     "reach": 3,
     "criticality": 3,
     "impact": 0,
+    "duration": 0,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "f83d2af3e34531c9",
+   "key": "news:apple-services-outage-2026-12-23",
+   "category": "outage",
+   "target": "Apple services (iCloud, App Store, Apple Pay), global",
+   "headline": "Apple iCloud, App Store and Apple Pay hit by widespread outage",
+   "started_at": "2026-12-23T02:44:54Z",
+   "reported_at": "2026-12-23T02:44:54Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Users report widespread problems; the cause has not been disclosed and is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Apple Services Hit by Widespread Outage as Users Report iCloud, App Store and Apple Pay Problems UG Diplomat",
+   "detail": "",
+   "sources": [
+    {
+     "name": "UG Diplomat",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTkd6QU9SV3hDZEZfR3VYaFBzTEpzaEhxYmtRRnJhS2w4Q0JkaUJaRE9lVmg2WlJlbkFoNWdiVnNEMElBMEFubHczaHV2cXVmWTdXaTk3R0tHQzhjd3ByaTVNb2RSX3NteTVnWTNuX0JGYTlGdml5SlozTFI3OVV4QXBkVndVRHZjOGRqaE9teDl6OWxzNmFsVEdoeGhZbGluNzNCVlM0aWlWNkFyRlJhN0pOd3R4dnB4Z1M4aDhlUy1hd3k4clE?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-23T15:09:08Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 2,
+    "impact": 2,
     "duration": 0,
     "coverage": 1
    },
@@ -111,30 +343,54 @@
    "category": "data_breach",
    "target": "Sompo Japan Insurance",
    "headline": "Sompo Japan warns cyber incident may expose 27.6 million records",
-   "started_at": "2026-12-22T22:32:06Z",
+   "started_at": "2026-12-22T00:00:00Z",
    "reported_at": "2026-12-22T22:32:06Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The company says a cybersecurity incident disclosed earlier this month may have exposed customer data, and the cause is under investigation.",
+   "alleged_cause": "Hackers breached i-entry, a customer survey system run by vendor Scala Communications, exposing Sompo records.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
    "detail": "",
    "sources": [
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+    },
+    {
+     "name": "Intelligent CISO",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOElZbEJManJuTFhZX2h0ZmRFMWFudmJMQWlzTWlZZmxqeDFEbHkweUFIZU10TmlsQ0c0MXlUOGcxWTZ1b2g3al85STVoVk05d1NMbENHcjVkN1NiaUhvc3dUaTVQMkdkVW15R0lCMS1hMmxaWFktM2RLUTFxRnM2UW11RFNSNHVyQjQyZWpoZHBYMm1uU0IzODBuOXlBd245UjF0bkJ3ejZneU9ucVViUmZIWEcwNnRaNTRpa3NoUGtvYWRP?oc=5"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb01WODNQU1ZJU1preENQR19qTkR3a2VtX3lsREFRZXB6VTZYTTdEVTZPMmlQdmZLWHBiMk55ekZxR3I5dEREVktsMjVURFNEdDZiRzNyZncwTm9TamlqU1BtVjNSajFkdENyRzlfLWJ2VEd3cThBTDRIVlo2WThtcXVVdXljaHBWRXJBNVlyX0RKWXdo0gGaAUFVX3lxTE1iUWsxWUNuMGM2MUNtZzFETm5kRk9ZeGpyWnJQTEtRZ05NY0t2eG9uMHNNNjMxM3NjVWROMmxGTHBSdkZpZFVSbzhDU29XTml1aHQxS2VlQ01IWTRxT1B5OTBQY1pyUUdmbVBDdW02ZXphN0FLRUF2OVpKeVlLc19zNV9JRzZfczNFTGRHMFUwaTFVOFMxZVBIUWc?oc=5"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRnZiWTR5a0pGV0ZmS09OU05hSENGSlRXR1Y1TUloWmJuZkhtQ1VpdlNhTVJPSHlndzZ6N2sxUXpQZGVjaTZrNGhhUHR2b09qQXhIcHBOM1BXMUxTM3lvMG43Yi11QWtBVjJkTGhQSVgxRE9uTG9FOW9kRHhPMEZSTklBQURSZGNra3pFbloyNU1XQTNUdTVyS3lJTG0xTm9SY2U4TVhvcXUwSDI2eHlr?oc=5"
+    },
+    {
+     "name": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiZjZZdnN6OFc0OUhyMlVVaU5RSUpQRGJ2XzB3Zk4xNGlSY0NCQ0FaTkNmQjF6ZTEyU2k0b3JDOGZ3TkpCOFNUbnRKRUtSbXQzcEtnc003aV9ESmJQVXhidElaOEdnY0kwendpbzR6ZkE3RmxLUXdSZkhER0c?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T01:18:42Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 2,
-    "criticality": 1,
+    "criticality": 2,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -179,9 +435,9 @@
    "reported_at": "2026-12-22T21:46:56Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Under investigation.",
+   "alleged_cause": "AI-driven cyberattack on the Kansas Department of Labor; the governor issued a disaster declaration and executive order suspending rules in response.",
    "attributed_to": null,
-   "severity": 4,
+   "severity": 5,
    "summary": "State of disaster declared in Kansas following massive cyberattack KGAN",
    "detail": "",
    "sources": [
@@ -216,17 +472,69 @@
     {
      "name": "KTUL",
      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPUUJrMjBETmJMd2NOOG5ZZVZ4S1dHVmpUSDRNWHNTUDdFbUEtWVNRZEJBVFZMbmZDY0NzcGFCbHhnWFd3bThJZzE1Ry1laFc2d1J5Vkx4ZGZqbUp2UVNkbXNYdTBnVXlSMlFFanRZeWFJNzV4ckVhLVRRUExUYjZCUGZyaVM0blQwNWtBa2ZBRWNsZHNiYVVHcmNVQ0JUbThPMlZKVG5XOUtZOUlaTHA1b3ZZeWVIMmxqQmZrRmFYRlJVWTcxRmNxZ2wwbnJZQllzcTJjdTJhUlFZYy1RZnZXOHpOUlNvMGRxT2lEc0dWcHFDOC1USVRlLVJjUXBzUzBpR25NN2RVZnZmdEtFREk5SXlUTndRR25tV2JjWUNIQkJRTHlPT1E?oc=5"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/"
+    },
+    {
+     "name": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOa1pybEhiYkNYRHJMWmhnUlVway1fMVE2X18tQmxkSXltU3RzbHBRV1JOczl5Zm9rQ2VCakUzdndUeUxBRWpUZTVXUUF6Sm4tMWRqZGppeTV1UWIxamxmeFhSR1haUlRBYjV5Z3h4RF9pX2FUOElJakhlQ3hLTHVwTWlvN0JiOUI4bnQxcldBanFhSnEybTdsYWJRNkNWbWtNNEJGR2dCNFlTZ0pEanlZM0tqU0U4QXcweDhjMm9jNTl4cVRWYVcxeDA2c2tSM19xN1ppaUtvWjloZzBrWDQzWDFfb19qNm9Tbmd0S25Ib1pacGthaTVaamlTTjl6Y1Nwdk55RTc0Sk1pbmVjcm9wdUJfTXB0Z18wUWszUjhoU3JwMnZFemV0QXdRVS1DQ21lM1daMGtfcV9jMXRZZlNSRjB4OVhnenRLZmpONzlNcUV1UW11NXpxT1lqZEtrS1FpbTlFbzNB0gHrAkFVX3lxTE9FT3NNYUR4Tk1zY2c0WGZrR0hweUx0S2I2NGZuZFNEcTlLLXE4VVpBRWdGWmZ4WjdvejNaSFZiRFJ2UkhKWjllM1k0cjg2dmU4NERQWkk2VS04Wm9TWFFQdXlpOGwzdFVZRi1YQmU0WXdFTm5oQzN1bHZ6YzVkZEwxdHdibkU5cW5ub25wbFhDQWZxcnZxakpVSjM5a1JoaFNsNy13MUtoSW5jUnFRc2djNllmQXk4RGRhOHA2ODJmTklhUFJ1cENlQzBodHJ0VUZnWm96M3dTVGhqeXRUUURycHNFZ19FMkVHWjhGdnJlOFk0a1k3RDBYV1h0dFlhZkd2WGlmeG45Zl9tODlNUzlMQm9OQ3lpb19KSXpJcjl4aThjbU1vX3FuaVJFLVlBc2VPUXhaX3diemlhM3RLZ0g2NFZLUGRlZUdMQlpJNTZOLXhTdDJmV3h4a05WZmsyVTlJVjdSUDJfejllOA?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T07:23:51Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
     "impact": 2,
-    "duration": 2,
+    "duration": 3,
+    "coverage": 3
+   },
+   "score_total": 13,
+   "severity_note": ""
+  },
+  {
+   "id": "cd4cbde931b46009",
+   "key": "news:dicker-data-microsoft-csp-breach-2026-12",
+   "category": "cyberattack",
+   "target": "Dicker Data",
+   "headline": "Hackers breach Microsoft Cloud partner environments at Dicker Data",
+   "started_at": "2026-12-22T21:25:12Z",
+   "reported_at": "2026-12-22T21:25:12Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Hackers breached Microsoft Cloud partner environments; the method of access has not been stated.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "detail": "",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVd1QjBoQ1lfaXJIaE8xWVdpUVlCVnpoc1NWbnRNVFgwODRsOVhtS29FRk9WdjZqWVUyMEppcGM0cjlEcnUySnJJbDQwM25KLU1GZmVTODRrZWpIZ0xTdFZrQnpGRm01Rmh6alVVZUo1bGVySG85WFRfMVcwX1l0ZWs3YmpzemIxN2RxQUo2a19YNF9xU25PU0x1SFhhdnpWbGxlWWoyTDJ5aEpvTFdVcmR1Q2zSAboBQVVfeXFMUG90TlltdXdUMkdtS2k5SldIeF9HX3RzM0N2WkRYcjZNTzF6ZWNybDdjTklsYmdydkI2bzhBSnctN05HdDh6SDBNOXFMUURTNWxMRnpXb1hzMDNyMzg4ejUwcExKMnVQcFZiS0NoVDB5cjEwLVBfX1hyV2tNV1dxdjBjUTNhdENhd2xDMjZ5ZzI1NjNFUFhIMXRNTW1qbFJfN2VrU1VMbzBWVGMwT0JyZ1JKOW16LUlMcjhn?oc=5"
+    },
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX19XS3pROU1ueUVyNTBUTVJaZ2tOX1dma2FvNUZkQlVsc0gzVFhEc25ULW81RzhiWU1WU1ZaelVhczZKTTZBdE1DX0w3ZUw2b3FCVmR3akl3MElNNVhwdnlfWEx0Z29wdm1KaXRnOUNURHgyMVlfWmttQ1VLU2FEODJOMkNFTWhGZFFSSzhPemw2YTM3eUpaX1FhYkl3OGtkaUpF?oc=5"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    }
+   ],
+   "updated_at": "2026-12-23T15:09:08Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 1,
+    "duration": 1,
     "coverage": 2
    },
-   "score_total": 11,
+   "score_total": 7,
    "severity_note": ""
   },
   {
@@ -267,13 +575,13 @@
    "category": "cyberattack",
    "target": "United States Postal Service (USPS)",
    "headline": "USPS says it contained cyberattack after suspicious server activity",
-   "started_at": "2026-12-22T15:30:00Z",
+   "started_at": "2026-12-22T00:00:00Z",
    "reported_at": "2026-12-22T15:30:00Z",
    "resolved_at": null,
    "ongoing": false,
    "alleged_cause": "USPS says it found suspicious activity on its servers and contained the intrusion; The Cabal claims it stole customer, employee and financial data.",
    "attributed_to": "The Cabal",
-   "severity": 4,
+   "severity": 5,
    "summary": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
    "detail": "",
    "sources": [
@@ -312,17 +620,33 @@
     {
      "name": "shattered.io",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWmpJMTJyS0dtM0Rvb3ZCTG5mNGJuTVRTYVdyMWp0cXBURkpvYVBvX0s1Y1Y5SHpNdVZ1cHltemx5QU8wUlFjSWFKdHE4RHE0ZXEzQVdsbXJjWEpmNTdQUU1Hd0JHODNmV181ZEI0dFFCaHBYMEkwbXNuUUtYdnhZTW9Pa2V0cXpaRWx6VHI3aw?oc=5"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2RuLUJFU2lrLUZDWnV5ZC1DTVd6Y3VaMzg2eloxRXN5S2IxNFl0RHR1bWNMc3FZSnpxOGl5VVZ2Zlh0WXRxWkZvWlJscDdaY1FybURidHVFc2hHaWhkNmpDM0xKRk9OdURBZWcxODU0R010NHNxUVlFZExSSFdyaTMzbm1uQ213NkVvVERoLUNMa1dSRzFlcg?oc=5"
+    },
+    {
+     "name": "Homeland Security Today",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOblN2a2ZUMmYtWURBN1JhblQzcEdtNWV4dzN0VTk5cklhODg5cVY4bnlwRV82aEU1WFBTT1NpczFkMExwd2lDejdDNHk0clhtN283emtSNUMwaEtqSnNBelota2VocU5BODN5bzFvclpFb09XZ0d1MENLM3pUMDlGUjd3UDhWU0M3TmR5alNTTzJRc3Myaks5VThBVHotTS1KTjhNMHFfZkZpSGlaUFNrZy1yMURKd0Zjakt0ZjRDMnZYMWRLNF9FZV9hd2lBOHRlSkJoag?oc=5"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdVdHT2RSQXd6RU5OVDRSLWh3THZsOTA3WmxzRTJpVm0zUXpjcFNTelEyaXRZYUtFTm1LckdNLWNNUVE1bG9RRXhqTmxwU0paMnZvcTBUcmxCZDFPWnVOYl80VlIxbHZQUksydmxqOXRpemtXQktrNVB6b2V1Uk5TTGNzOUotazlXWlFGSEpUYTk1cldtYXIxS3FSVnZhSnVGM2ViSHB1QWVNdklXNDV5R0dHaURSV3dOSEhpcWxyNmkwRm15bUE0cV9TS0RxNUdqeUNkdEI3czY?oc=5"
+    },
+    {
+     "name": "dukagjini.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzFpMTBzLTFxUk95NkZSOXRZMnphYnpJQ2JmWEtWNWZ0WXlfTnhxbGxad215NUx3ZHhjV0VsdldTNHhiNVhlMHJZV0o5TFFKRXZ5WDgyWjNoT2hJTGZMVzEySnNnakJfelhHMjF0Vm5NbnVMNEY0cVVZYUxKV1Y2V0w5RjZiaXlFZlRTZjI1c0theWVvN2lpSjItTzlMZnRUWk5oQWZlZVBlZlU?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T07:23:51Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 11,
+   "score_total": 12,
    "severity_note": ""
   },
   {
@@ -371,30 +695,42 @@
    "category": "cyberattack",
    "target": "Cegid and French banking customers of Qonto",
    "headline": "Cegid hacked; Qonto suspends certain bank payments",
-   "started_at": "2026-12-22T14:42:00Z",
+   "started_at": "2026-12-22T00:00:00Z",
    "reported_at": "2026-12-22T14:42:00Z",
    "resolved_at": null,
    "ongoing": false,
    "alleged_cause": "Cegid reports being hacked, and Qonto has suspended certain bank payments as a result.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Cegid hacked: Qonto suspends certain bank payments French Breaches",
    "detail": "",
    "sources": [
     {
      "name": "French Breaches",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOHdWS2tCdk9NRVRsM3YzeXNyak54UDZ6UHl6RFhWNkQ0SzIyWUJvREUwcFdqMGRDc2xYd1pfMG9fYUdsMTZGSnF4TmlUSlFXVmFVN2EzWUhiQVJ5djVTdmwzLXJvVTlYNm5uY0d0eDFpOFlQSDBtOFRsbE15dWhIb1hEc1gwM3h2WGZacXU4ZWVYZXY1WlBPSUJ6cVJwNkdQNzAxSFdoVQ?oc=5"
+    },
+    {
+     "name": "French Breaches",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc0Rqc25ZQzAyTGZYbjdZZDdWMGFQY1JhXzBXYkNTOVh1YWpNVzhTeWcyYXBrTnk4cFptMUV1NF9GdmdZSHF2OWwzM3I5NnpwaDc3UnZIRW00bUVlNHVMMTl2YV9uRjNYT0xsV1pER1FJMHVNNHE3NXRhR0NkVHlJeXV4Zw?oc=5"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+    },
+    {
+     "name": "The Record from Recorded Future News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDVlNF9HNGpwUDgxaHpOUVN6Z3I4YjA2MWtQYlBpSERvTExZZkdTSzd2VTBrd2dwdDhlUjhZZW5ZVkJWZ0h5TnB6SktxYllfLXpud1NPVFVhc1ZCZlE3MHZ1UVJwUGJ6d0p1bkFFeUVKbUpuN01PYXBSaTVzVnBaWGhWUW5hbFFVTGRwZUNtNVZnODlwT2NqVWlB?oc=5"
     }
    ],
-   "updated_at": "2026-12-22T15:48:00Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -475,7 +811,7 @@
    "category": "outage",
    "target": "Xbox online services (Microsoft)",
    "headline": "Xbox online services down in widespread global outage",
-   "started_at": "2026-12-22T12:11:08Z",
+   "started_at": "2026-12-22T00:00:00Z",
    "reported_at": "2026-12-22T12:11:08Z",
    "resolved_at": null,
    "ongoing": false,
@@ -612,9 +948,17 @@
     {
      "name": "WACH.com",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONmQyUUJVOE5XMzJySlBJQml0TXlheS1Yc0VtNFVTdFd5R2hnWW5tZWwycE1iQUM4X1FhZFZxRzhFNEZVSS0xcVJjWF96Y1VHZEZ1WHAxdWZIcEJXZDYtNlVHODhiWHBVYlhKZTR2OHVpMnRvRVZIbnpMMTVNTDE0SUd6TkNQckU1VjRHc2N4Z2JFUC10U2djXw?oc=5"
+    },
+    {
+     "name": "WCYB",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZGJsamRsSFNzZTFjYVgtZ2RMa2c4M2JibkJRaUV4M2wxNm9XRFRGUEtsVEhiRDd4eHczQU05TGYxaWZLUDlteC11aUZES2V1NERRellIN2ZoQlY3VUtqZFVtbXU0NUpiWThYNk54QkhDei1SbWc5ckh5cE9RbUlaanRNTFlFMEhFV3V5dXBnMzRWMkJobmV0YQ?oc=5"
+    },
+    {
+     "name": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWGRYSWl5VlFEYkJpQ1VjVEphSDFlZFNZYko2NlpzU3k2elI1MjRQVm1fR2NmbVRqbk5jaTZWRUVzYlVwemZNS3o1eHNXaXpmQjFvSVhDbXlJM3pnMjluVGdHcVhMOExiZWRreHZNVHRJYThiV2FCNlJvVmh0MzB1TF96Vi1ydFI3WEdBeWVJczVySTNqWTE1N084c1BUV05td3ZsdzlORXM4SGFnSHVjTkpBWDdUaWM1dC1HckhLd18yQ2VzYXc?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T07:23:51Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 3,
     "criticality": 0,
@@ -780,9 +1124,13 @@
     {
      "name": "KOTA",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWcxbEFFZnFfUEVxMUZ1cTRjT2FVVjVjUllmU1dyajB4WkJ5bmc0R0VqZjJjWnNDRHIxOWhtUENrQzRKRWxyX3VDQ3hlemlFa2ZmekEtTGpBU1Q1bm5jWkNyMEFrLTNlZi1ScElyV0hJcF9lR0tDYTdjaWhpcl9VNE9xVW9Dbnp0SjJncXp1dHVwN0I5eFJBZkFFcTByd2MwS1g3cXFwTQ?oc=5"
+    },
+    {
+     "name": "WyomingNews.com",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZFRSYzFzSTJFc2RDZjlWeDlDR0Z6d1hxd3N1eDdjM3NxWHVIajk0QjFaYm1pNHF4aGprVHo5U0VyQ2oxMEtaN0pEN29HWWUzQzFIY0l6Y1RVME4td0FWOF9Ldm9HNGt5cWEzd2tDbE03MUk0X2dwZERlZ2lFMFBoZDd0ajBxcVUtNGJraGVjMFdrRk5BQVpnWUJGa0M4YUdDN2lrRlk5dXFLTk5hNW1QRzZVLS1uUGZvLTAyNUlub2R2V0ZYd1lPTW5MeWRqMU05S0FHOWkzb2V3TU9saFJramRzdl9Jc1E3YzBsUDFFYjE3RF9KdUZF?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T07:23:51Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -824,9 +1172,13 @@
     {
      "name": "NDTV",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUU13dDR6ZDRXcTllTEhBTmxaZ1RSS1VMS2NiZUVSbGZXdnFVX3NodndKZWhEbnRVRUF6T1pUa3FMUFZTdzdyMVlaZ0JudVN5V3JTV3IzV2x1elo3M2oyU21aYURnTjRiZ3cyY0RYZWxYWFBRdUw4cUxBWEJRaUx3S2dxekVWR1F6SGJ0OW0ySFhvVFBpazNsS1RpODBvb1k1R0pvVmlOSTNFT21xa1hWTdIBuAFBVV95cUxPbTl0NV9yeTJ5Nmk5RGdvY2I5YTUydVQ1UFFSRjI5aUpha2IwTnZ0UGhYNUJZNEdoVTFXYm1lcXhkbGdPVDBod2V2YzBFNWVMTjF5aDczejJjcy1mVndxQ1VLZDdmRVczY2xaWVF2SXdYZ25ha0loamJsRzI3SWZjNWtrV05NUVRwc3dubXBuVHJuOXBqUC1GN1N3Mk1VdVlTWmFUZFY5NVphYUZ3SHdLTWZlOTJVMDFS?oc=5"
+    },
+    {
+     "name": "Digital Journal",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUlJGTEh2dVZZSXViWEhfU055QlVLREk0TG9tUWhJbzltMjdXRGVHbUMxMUxJcGgydVI2b3dfMzBrM21pZXdyZkt3YlZPUmdTTTB1Z1hjU05SMDE4RndBb2ZiajZuSEhpRGU4c1VpMU5ZNmlPSlRIVkNkZTJKRklFbGF2UTU3LXp1TU5KczFCdEtnNmFITkZGbVB5aEZBUl9kUk9Weg?oc=5"
     }
    ],
-   "updated_at": "2026-12-22T21:05:58Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -849,7 +1201,7 @@
    "ongoing": false,
    "alleged_cause": "Ivanti says attackers accessed a database of customer-shared credentials, which were then used against a limited number of Microsoft 365 customer environments.",
    "attributed_to": "Storm-3429",
-   "severity": 4,
+   "severity": 5,
    "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
    "detail": "",
    "sources": [
@@ -888,17 +1240,37 @@
     {
      "name": "DysruptionHub",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoMjVlZ1VNZjhEa1lpa2VRRnpGQk5vd3NTTFJDdjJ0Tjc5UE5McndXM3dpLXFEUml3RldBNVM2UUNMNWVSNXZ2bGZuWkE0MUU0aUtxR3N0THBUQzJFWHhuRC1lcldvR1lQM3lUdjBQZU4?oc=5"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0otaFU3enNkQ3owQm9vdUxHQVpNVm9IUVVBcDAyV3pvUkFJMzBTcTNubUZ4SXdHYnItZ3FtTjMzU1NSQWhJM1hoRXZCWHZsVnpLMFV5SzZKdmhNNGFmNTdNbnZpRnZDLTVnWHBJZmdOUDh3em1jck82Sy1Ld00weGtiTQ?oc=5"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    },
+    {
+     "name": "ClashReport",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZEtMb2ZlYjV5Y1ljSVNhLXJ3Z3JRWllQYl8yMm9qU3lBNEVvRmVkUG9kSkJIWWltcUh2Qm1PcEtaZzJkN0ZZUTl4enlfTkFiN2dQOF9TNW9teUt4VU5JV2k0dGd6N1NvelhfdWV4bmZyYmk1MHlvbUNaLXE0MkpFaFA5cFZTS2ZUbmgwWk9PU2h6TXdHSjJKRXFyTnNfOUM0QkVucEVMLU1sX3h0UDl4UE9ROFhtdW1GRjRyR2FHdTJPUQ?oc=5"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/"
+    },
+    {
+     "name": "Intelligent CISO",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYVVZWnI3a3lUQU1PWmdNWFpUU2xUS2hWa2RjSTlRNzk3elltUjhGSVpZd2NfajV1UnRZOVgyZVZZNWU1UFVuYWJ3Zk9PaFQyQk4wdzhDelNGX1pxaHVDNjJfNTFFZGw2WEZJeWVRMVJGSlpmbGk3X3BuNjUxUGRrc3VBVUxHTDBrUUp3TEd2RWM3cXRraGNYdUJ3Rk0ydzdPTTZLckpUTTljVENEb0N4cFMyQW5FaHUzbXBqVmFfTVhFLUt6b2lOVVNudGdGbTA?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T07:23:51Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 2,
-    "criticality": 1,
+    "criticality": 2,
     "impact": 3,
-    "duration": 2,
+    "duration": 3,
     "coverage": 2
    },
-   "score_total": 10,
+   "score_total": 12,
    "severity_note": ""
   },
   {
@@ -1059,6 +1431,46 @@
     "coverage": 2
    },
    "score_total": 9,
+   "severity_note": ""
+  },
+  {
+   "id": "57fda84669fd198d",
+   "key": "news:international-paper-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "International Paper Company",
+   "headline": "International Paper data breach potentially exposes Social Security numbers",
+   "started_at": "2026-12-21T15:26:47Z",
+   "reported_at": "2026-12-21T15:26:47Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The company has not detailed the cause of the breach in this report.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "International Paper Company Data Breach Potentially Exposes SSNs ClassAction.org",
+   "detail": "",
+   "sources": [
+    {
+     "name": "ClassAction.org",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV1UtQjN5RFpjRk5GLVhac1RmMUV6Rk5BWm5pWUhESi1EeHY0U2ZaU0Zsd2xCTDNnbEFvdy0xWmM0eWluRWJmQUpVSTVtY3dOazZoZHBPeUE3V2h3MVI4Yzg5SVBrdjRBWlEyeWM2VDRkNHNQTUVvX0FxYXIwY1B4LWxscG1jdjZlVTl5VlRLOC1GeVhy?oc=5"
+    },
+    {
+     "name": "Claim Depot",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NODNwVVRfWW92NEhQVlVocy1yTTI0UlVFUS0tbTBad0RocU41d0FsYmYweHN5MVQyWTUwUmRYVE1RRlFKYVpITlVsM0dwcEhLYTJWOGdxQzJNLXVzOGxVdEppMFhNbWhLMDlILXdFblFVUWdi?oc=5"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+    }
+   ],
+   "updated_at": "2026-12-23T15:09:08Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 7,
    "severity_note": ""
   },
   {
@@ -1227,6 +1639,54 @@
     "coverage": 3
    },
    "score_total": 9,
+   "severity_note": ""
+  },
+  {
+   "id": "640b65519932b6b9",
+   "key": "news:nestle-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "Nestlé customers (Swiss food and beverage group)",
+   "headline": "Nestlé data breach exposed information of 1 million accounts",
+   "started_at": "2026-12-21T12:56:24Z",
+   "reported_at": "2026-12-21T12:56:24Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Attackers breached Nestlé systems; Have I Been Pwned says emails and personal information were stolen.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+   "detail": "",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGZDWklRWnJ3Sm93ZmRyNG90eUx5cG5ZSXVWYWQ2LUtnMnFWckt1ZmE4ZzlSN3l6MnM4bnB6Ul9qeDhwLTRQRjlCam14LXpiZTlfOXhZdVNmRGJCczVfTjBuT3MwMFFKLW9WUDNVU2pyMHRzdXNNYlpMbVNJblpFUFJYc1MxMXhMTktvY2QtVllrbEZVX0VGbFhUVEZTaU9XMDRfczY4TzF3X00?oc=5"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGNkNE43MkxWMlRpRzJyX01HdUJVbHNocmRXTGdTamFsR19fbTVMX2RUTGg4NjdGS0I1aEdacnZZbVoxUjBRb3BMaGhWT1F5OXJUY0NJR19KLXl4SzRpVWtuLXFKTlZ0bXVoNEtrTDl0TGhtZ3RocFFDQmJyUWJ6MW9VeXltVS1SQ1FKWm1B0gGTAUFVX3lxTE9Zci03dFdmVkc1b2txRjUyZk5KdGtEdnA1MVdiYzlIMXhEYkNvVkRBNHBQZlpqa1M2eDhwR0ZSWk14NE9neGRJNGt2TkRmcTR4WmhoQW82YVVDVkNBejZtNUNaS2NxZUNPTGZCQlAzU3kxdXRXRXZIOE9jWXNfT2xRWGVESGp2cjhjSW1ZS05MTmdQOA?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BNE91Y0xhNXRPTk5Ya3hMZlktZUFjQXdLUXlQT2UwSUpjbnJSTUFlNUcteFVHcnhFN2FXbFlpOGVUYXJaRXRKRDcwMXBpRDM0OXRWVEFfU0NQTU1xTUhwMnQzRHE?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-23T15:09:08Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 7,
    "severity_note": ""
   },
   {
@@ -1708,17 +2168,21 @@
     {
      "name": "CEO Economy",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMlpqVE5zLVlJMkZHMkpGeWZjUzZzdkpHeWdwb09saTlycjROQ3FuZVJDMmJfU0xGc3Azd3BnZ2xOeHNkUmdPZzNwVUk1SUlmNTJZSElrMms2dGtjZlRWQUVOdUlJdDJTS2xPLXVWbFN5SThFUzI2TExhS2p4TVh2LVprTzkzdk1oOEZjckZkQnJidzRvbzRyNmJCYkJ5TGdINkhN?oc=5"
+    },
+    {
+     "name": "Korea JoongAng Daily",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM0t5QjJ1am5HazN2NU9rNHBHek5oeGxTLWJCTV9ranNOSHBpRjJqdzRNQy1ieWtvM2ROeDdENXF2R1hxX05PZDJ6RWhaa1A4ZGl3MVM1ckRPcUJVRXdiNjBaNHpEVG5fa1dEcXpVRUNJcFROanlvSFE2SjY3dWE3TDlzQjF2TUtwVlpsdnA4ZmFMTlg3QVZSNzFYcjJycG5teGt1emF3RzR3VEtjQlQ4RE9xRm1JX0U2Q2xpcHFNZ2xLcHFTMnM3d3FMNmoxYnotR0E?oc=5"
     }
    ],
-   "updated_at": "2026-12-21T09:38:10Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 0,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -2330,6 +2794,50 @@
    "severity_note": ""
   },
   {
+   "id": "0dedacbac3a17c27",
+   "key": "news:bpost-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "bpost (Belgian postal operator)",
+   "headline": "Bpost unable to create shipping labels after cyberattack",
+   "started_at": "2026-12-19T13:43:35Z",
+   "reported_at": "2026-12-19T13:43:35Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Bpost says a cyberattack left it unable to create shipping labels.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Bpost unable to create shipping labels after cyberattack The Brussels Times",
+   "detail": "",
+   "sources": [
+    {
+     "name": "The Brussels Times",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdnBRYVFfYm9odHdYVlJWcTRTUzVVNW5XQWVXbUxVR3pMV19RaXlza0N1blNqZ1QzR0x3M3VISWp6a2FpOS1INk5kdm0xZm4zSXJ5RE8yQ3FyMVBERXhZaFBzRUMzb3hFdlhuUFdHN055ZVFfQ2dnNDJaYjRLOERLRmVrTnVRNnRtOHh3VVVnV2ZCc3JoNXpiWHFJN1FCangzVHhtamNR?oc=5"
+    },
+    {
+     "name": "The Brussels Times",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYXp6T192OEF1VndPclZZZGI2MDhsamNaaXR5T294QTZ4S0dGcU1rNGM0ZC1MTmxmZUNGUDBwRjUtMjNwRVhyQkVxazBJS3JobDI5d3dWOXZvQ0dDRVVzXy1kakVyWTlIdnVON1FSbHNlQ2cyd3VsaHFrWFlxeGpjWDlNQWVqd3VjejRyeXZpZnJjclNwNVpndmpB?oc=5"
+    },
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM1ljbzRUQlp6LTVtMEREcFpmLXM1QkxTdWJNTVpRakRlZlZDeXlvcWJrMFpQNi1ROGNkNjhMdjZlTVRrRExuY2wxa2hMVHd0TGZIQXFfd0w5MFNXeVczbm11R1AtVFd4RUVoa0xnQmJtRDRrazhvWGVRLVBTTVItZDdZUnl6Y2dT?oc=5"
+    },
+    {
+     "name": "French Breaches",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQWYweWNaTF9oREZRUDhSc3JrMXBoTkpXbGdZZnJSNE5TeXA2Nko4NGxQOFpCbGZnb3lWZU90LUMxY2dhNWhpY18zOUROeGZSRmZuZ2taT1Q2VWp0ZE9QaWszS0ZwWkFtY2RWM1drYV8xS1ZheDd6UzhIa1lmVWdIQUEyZjY2OTN3R3NmeThPbmFrYUZkT252MVRPNlA4Y0hnU205TUhJSFZPRGxNbEN6Q2hLSnphUER5TXlZUWxJclhDZw?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-23T15:09:08Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
    "id": "8d7f47c5f2667838",
    "key": "news:bank-of-maharashtra-cyberattack-2026-12",
    "category": "cyberattack",
@@ -2436,9 +2944,13 @@
     {
      "name": "NDTV Profit",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOWYwcmpERE1TRi1wdzZMdkJxVkVIbHdIT0gxZUdLSExYZ3RPZ1hydmw0YjVxNDEzeDdTblJFMVhjbHFLbzZWeTZsYXVQQUw2cFFjRm9RLWJqQXBRaS1PTk42aWMxREozM0U3LXJjZnMyYnpNVkZ0djZfaHkxbEV4X2Zoc0RCVGlMU3lMOHdZTFJHaFFEc1o5LUgwQjZSV3o4MEdiR2tTVGhZYW1ITjEyZUd4dU1wNUZEeG1zQ3d3WFRvU2M3OFhqOQ?oc=5"
+    },
+    {
+     "name": "The Quint",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0ZQMzhoNC1NMS1vMm9MbEt0emRwcjhBWWhuV0RuX05TejlCYlNOeHJQdlN5V3BhN2ZhQThHelNydm9fSlJKYi1Nb2pzWTAwVlRiM1B5ZFM3WjJHLUkyZ1JldGlpalBTVzQ1UkJ0MFhKTC0yNHVnWE9pbmNyNFRITDd5dVB2SFNKTVdNN21rZHo5WGxRYU9uLXExeS0zNVNJWXloSVZENWJsOEnSAbgBQVVfeXFMT0lYWjFhblNoaFhfMkRYaTg1UHlFWTUwRUFESTAtN2FJX1k3QXVfR25EX3ZsUEhHSHg0SWI0dWZmczhDRnNEM2V2TE1ObmI5ZW01a2g1MnhSRGRPRUptWjlWQWlBdTZzZmJ2NTVseHhtYUhRZGFuMG5wczRiT1NOb1g1VlpZRVBSMjBlNWZfSkpVdHZodGVuRXNGOWJxc2tYNWVNbThlTDAwdDd6MlVGRTV6Qkg4bExPaA?oc=5"
     }
    ],
-   "updated_at": "2026-12-20T19:57:56Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -2972,9 +3484,13 @@
     {
      "name": "The Record from Recorded Future News",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pZ3BsY0l0S0h1RE5ZVzZwRmVmWE9temhFY0VvTW9yVl84VGFEbWJ3cEtvZFlkMXQ4bjZjbkxpTjhZckI1WHNnSlRoODBLSFNxcDlfZG5zS3IxdUdYTEs3OFNfcnVqODF2ekRwS0t6V1ZxNXRGaGZPZkVRYTZtNG8?oc=5"
+    },
+    {
+     "name": "Bitdefender",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSE5Ra1FWLVpObEFsTGJVYXRJcUlPVE9TMkNoMENGMHRIUnpyb0YzMWZ4cFduVEVCdDJhNVY0VDV0RGl3VnVhNVVWeHFYU29WUmRRUEhCYmFCeDlvMGlKb1VHRTAxVWtBRGJoLWlZMW5fSlhFRUlvZTkxM2dkVVVTdzhGNUhySUxrRkdMcg?oc=5"
     }
    ],
-   "updated_at": "2026-12-22T21:05:58Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -5192,9 +5708,13 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
     }
    ],
-   "updated_at": "2026-12-17T19:24:37Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -5624,9 +6144,21 @@
     {
      "name": "OrcaRouter",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3NtNk5zbHRwdldGQzhJNGlTeHpGRE9EbnFlY0hnQlU1N3htVXc2aUdHR3I4TV9rNEVzQ1dmeUVMU19hd0ZhUlNFWG1RNzA4WHFNYU9MeFZuYkFTbVZTVk5iSnRQZ0N1UmpxTjR3TV96aWNvdktZd0NPUG93ZDUzNFFn?oc=5"
+    },
+    {
+     "name": "Business Insider",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVVNRQlFmRXBGdG96WTRxWDFGa0JyTmlDcF9ocENsZFYyanc3TGUwakVhZGJuTXRUWVYtb3Azd25VTUtWV2VMYVZFaG05ZGR3cko3bGRGdVE4bExGMnVrcWVfZnNNRmljWTRsRU5sTExYVC1YR1B3aUhIcWUyZGNQTzFXZTczaDNBUHFhZlVHOTFHQ2VfM0o2c05JYWtlYkJv?oc=5"
+    },
+    {
+     "name": "Finimize",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTU1RdEFIQm5OR0xnRmNxUnpScm43OVNPcVpPbS1wZnUxVUp1dVZodVNUVmstQ2Y3YnVDdGtnbHhROXp2S1I2Q05NQzI2UE1Pb0duYWJyUUY1R0gxcVQzX1F3X1pBUlIwRVh4UnhYY0NPaVlqLXNQRmxxcUxUdGtBZk1PYkN0X28?oc=5"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/23/allstate-cut-hundreds-of-tech-jobs-the-week-before-its-cyber-nightmare-began/"
     }
    ],
-   "updated_at": "2026-12-21T09:38:10Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -37301,7 +37833,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T07:23:51Z",
+   "updated_at": "2026-12-23T15:09:08Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
