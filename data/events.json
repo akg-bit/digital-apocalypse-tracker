@@ -1,6 +1,138 @@
 {
- "generated_at": "2026-12-24T00:56:59Z",
+ "generated_at": "2026-12-24T07:19:59Z",
  "events": [
+  {
+   "id": "74489304ff17760a",
+   "key": "news:endesa-customer-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "Endesa (Spanish energy utility)",
+   "headline": "Endesa customer data breached in cyberattack",
+   "started_at": "2026-12-24T06:46:09Z",
+   "reported_at": "2026-12-24T06:46:09Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A cyberattack reportedly breached Endesa customer data; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Endesa Customer Data Breached in Cyberattack marketscreener.com",
+   "detail": "",
+   "sources": [
+    {
+     "name": "marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWnpta1V0NDd4M0J1ZU1ma2NPOS1ibDJ5TURucVk2LXVfLW1ibHBKaVptTlA5YnR0dzlXb1EwbjhQTXRxSDhURWJtcW41SnRfN1Rjc2RpU3MwT0wtcWhUd1ZXNzd3dU5iU2diU0dnTkJaNG5qZl9mY0dKN3RkQ2c0OWRzMEtvaDdKcXZjQnVFOHRuMjZZaVpNOWNqOFV3QQ?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-24T07:19:59Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "625d8abb403bb531",
+   "key": "news:kepco-data-breach-military-files-2026-12",
+   "category": "data_breach",
+   "target": "KEPCO (South Korean power utility)",
+   "headline": "KEPCO data breach leaks six classified military files",
+   "started_at": "2026-12-24T04:30:52Z",
+   "reported_at": "2026-12-24T04:30:52Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A data breach reportedly exposed six classified military documents linked to an Air Force project; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Six classified military files leaked in data breach at South Korean power utility KEPCO Goa Chronicle",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Goa Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHB4VW9yM0Rmb3ZmMWl0cGwyNmxpdVBQN3p3UVMzNHBhNGIzSzNTZU5FWTc1SEJ5M3ZfLTlVZkFWVngwNWxHMlRFeWJPUXl5R2picVhCd19HbjlzYy1PWDI5algxN0FkNjcwTHpxX1pXaE1PenBEb2JIRzZUY0wtMEpMRW5sV3JtUmhfbDZBOTZjOE0wbmc5Wk1xV29YeklrcV8wYzNPTWlCWTRYbkFYaENYMA?oc=5"
+    },
+    {
+     "name": "Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQd291dFRqYnlWOWhncFY3dTBTeFlCLU12bjZkbGVsN3lST3FPOHpzbE1rZnMxaXRaSGFDRmFqSWliYVRFR2s4Vm9VSXBnZmZ6eDI1WG1Sb1psb0VncHRVT2hUTENGSzhBc0taTWdpYURJMV8zMHQteEZsMXlCbFpJNjN3MXJPSGxrVDkzUDVNREFrbXJCQWF1aE5vUkREc1R2aWViaFRxYkF6X1dVWlRVVm9pbFYySDlTTUtPM254S1hLZVlTRVdsUFFnaGhrT2tvQ1VwbklfS2RySnNBTGJJZ1VaYlFzOEwxanc?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-24T07:19:59Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "169fb404641b0b69",
+   "key": "news:korea-banking-federation-loan-agents-breach-2026-12",
+   "category": "data_breach",
+   "target": "South Korea Banking Federation",
+   "headline": "Korean Banking Federation reports breach affecting 59,000 loan agents",
+   "started_at": "2026-12-24T04:28:49Z",
+   "reported_at": "2026-12-24T04:28:49Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The federation reports a data breach affecting loan agents; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "South Korea’s Banking Federation Reports Data Breach Affecting 59,000 Loan Agents Businesskorea",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Businesskorea",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BcXJ5a1dfaHVRTTNWRUkydDhmeDdmRzh1YVBUSzZiUlNwZWNkSE94ZjNHT1FQNnJnMGRRQzZZSUVQelU0YUxHM1pSRzdSN2ZXeDY1ZkZ3MHZqelBiRGV2eFVySXRUUGcyYTMzV1ZVaWlET2Z4?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-24T07:19:59Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "3f44cd0f81ba27c3",
+   "key": "news:namwater-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Namibia Water Corporation",
+   "headline": "Namibia Water Corp targeted by cyber-attack under investigation",
+   "started_at": "2026-12-24T02:00:30Z",
+   "reported_at": "2026-12-24T02:00:30Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Namibia's national CSIRT is investigating a cyber-attack; cause and effects are not yet disclosed.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Cyber-attack on NamWater under investigation Staff Reporter The Communications Regulatory Authority of Namibia’s (CRAN) Namibia Cyber Security Incident Response Team (NAM-CSIRT) is investigating a cyber-attack that targeted the Namibia Water Corp Instagram",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Instagram",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BSTZpcXdYVW5ZT3JSRmh6TGdQal9seW5BdWlZbV9hRE1GWTJvaU1xekdrRTFyOVVVYnp2SXpYZnd0eUJZZGw3Sy1KYURLRUhOYmc?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-24T07:19:59Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 0,
+    "duration": 0,
+    "coverage": 1
+   },
+   "score_total": 5,
+   "severity_note": "raised to 3: critical system"
+  },
   {
    "id": "ee92061a4cceb13f",
    "key": "news:ohio-appellate-courts-data-breach-2026-12",
@@ -72,17 +204,25 @@
     {
      "name": "WOWT",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX0NSM3dWTEtyMFkxc2ZpbVJzamF5TkRUWnBnb2x3TDNGeS0xVzJocEhRSnNlZ29HWGdSbGhDUUlZS1oxVE9sZGM4RXk5a2d0X2hhRnlQcjZYRlQ4elluLVM3Z0UxU2MtLXNNb2ZudjRUeG81U09tTllMNDIxMWhaQ2xGRFY0cjczQWMxX3UtQVpwZnZKbEI4ZDZpM1MtY2dDaUE?oc=5"
+    },
+    {
+     "name": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZnpQSFZqWURWOENqM2tyXzIwZGtTSmRXakwxMDlubl9XejdPYWlEaVFpaGF5Zm1KeFdSOFZyUEp0cWlocmZfd1N5UTBLcUFuZDJKLWtrUVQ3SHQ3RU9uZFhUNUlZNEhyVHROcVVUZ18wZEFEeXdaYnd6UVo1dnlEVVd5V0x6YmFNa0l3QUZTWnhGdGNqTUY0YXBJUllmVC02SDZuRnB2YU5PQQ?oc=5"
+    },
+    {
+     "name": "KETV",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmZFaTRndWMtem9RV1VsYkd2SXJJMGM0VDFZbmFiQTk1WlNZTVN3WnVxY2ZITktlQVV1OExJNVFiQWVtR2E1Sk1Mc0ozeE5GV1RCNFRlb0xVaEotZzM4c2ZxT1E1ZlJBeWRDRDh4VTJFNDlWSnVsMHdFcHdGM2ZXb29ibXVVRGg5NVJscFFrdXVaUQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-24T00:56:59Z",
+   "updated_at": "2026-12-24T07:19:59Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 3,
-    "duration": 1,
+    "duration": 2,
     "coverage": 2
    },
-   "score_total": 10,
+   "score_total": 11,
    "severity_note": ""
   },
   {
@@ -155,7 +295,7 @@
    "category": "data_breach",
    "target": "Casio",
    "headline": "Casio data breach puts 1.35 million customer records at risk",
-   "started_at": "2026-12-23T19:21:24Z",
+   "started_at": "2026-12-23T00:00:00Z",
    "reported_at": "2026-12-23T19:21:24Z",
    "resolved_at": null,
    "ongoing": false,
@@ -172,17 +312,25 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    },
+    {
+     "name": "CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XcVFTeGhlMXdZWFRSWVpiRWZaaEQ0c0FTU2hRcWNSdUlCYXhLZlgyc3pVTk5sZjd6aHZzUGlNbDVXVGZTUFVFSkJVT1FaenFyd1N3TS02MU1DZ25EaUdJX3EtX0jSAWpBVV95cUxOWlgzVklQQzIzem5EcTFHaXQ1czlrSWI1Q2xjSUtkWnhvVWVsSktIcDVicEEyY3RhVXNtRlptNTZJY3hrekp6WnFJdVpQcGdkUnFqWmNnbjFqMUR6MWxLOEtCR01UMVNZYjF3?oc=5"
+    },
+    {
+     "name": "Neowin",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkRhMmpqdXFLYkZFR0ZxdWgzUVdqVFRFd0xBWjNkTVdMcjNHaWtyX2FpVEpYelFjMkNldlpRekZ2Sm1ZX1Jjc0oyMTkzU05WakhMZXZNallFbnJwQW9FNExuRlYtMTZla3YxNDRjLW9Ed2o1NGpzVXR3S285TmxQYmVtUEljTE14ZE8xOTc4UEtZX01Md3l3TTJ5TXRIYXNYSWluZ1JLbmQ2dw?oc=5"
     }
    ],
-   "updated_at": "2026-12-24T00:56:59Z",
+   "updated_at": "2026-12-24T07:19:59Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -408,9 +556,13 @@
     {
      "name": "qz.com",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXhPRXhIeE5WUWt6TmJUWFluWDB6RklXcjZsdFBhVE9aelVFMzRJeklaeGdCTC1YaE04SkUyY0lHcHFlbnFFOE9tNG5KQmxGaGNTdURHUGpLZURKTlVyNFV6NFpzaW9BeXExMUJnaDVEeXJobVZOdHlIZDVQTUxnbGV0eENINWdHTC10SkMzQnBVZWJUclp1OTNpNWJTbU5JVXEzcWdZTURDYnVkNGwxczhJRnFwUkVUNUZTMVNZNURZaU1RNXRTbWdqdHY2dw?oc=5"
+    },
+    {
+     "name": "qz.com",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kbXJsN3JxRUtKX0o2cG05VkRGaWFwejY0ZklfY2J4cGxZaEQ1WGxMNmRFaXpNZjdGZkV3Sm5OWG9Oci1YNDA4T1VGR0hpZlpoQ0QxQjhBeENvc0V4bS1hV1lvVWs4SUZtc2FRYTUxaEQ1ZjU5M0gyMXREUTg?oc=5"
     }
    ],
-   "updated_at": "2026-12-24T00:56:59Z",
+   "updated_at": "2026-12-24T07:19:59Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -1036,9 +1188,13 @@
     {
      "name": "https://novanews.co.za/",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTi1Zb2poMUNXOVlUaThIZzc1VmhNMVl0Y21sblFhS1k0WTRpMDV1RmJWT1cxb05ZVXdNNElZM2NaREtxVEgyelJYMzZhV1M0bFV5WXJnRFFnbmJrbEZmejNhZE5EMk1rNmUzczZHa05hUjlWZTcxcVVaQ0tjN0tGbTZ2Y2lRcVVXYURF?oc=5"
+    },
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzRzYXRyY3hnRVE4ajI4LUhQVzdmdExsaVJNUXB4QWsybUwtNEdZOWdIelF0RlZfaG45V0loOFVsU0JUUG1URGZnRmVZeHNyYS1zUl9UZmRWTTlFMmlSa21EUjRXTkZ1MzlVcUpTMXNoZktINGN2dlRwcXhOc2FTNms2bUVkR0hWYWZlR0hNU2VEcUp6UUJpc2tsMGhlYzhnTUFtazVIbFhWOC04?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T20:46:55Z",
+   "updated_at": "2026-12-24T07:19:59Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -1276,9 +1432,13 @@
     {
      "name": "Yahoo",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVHgzbUpZYXBYMy1leXJpTC1oWDVGdkRDamV2OFJIc1VQOFVLNmpkdXlDcmQ3YTRCV2VxMVNJRTQ3R29VZnMydV9EWVJKNGRpUDNDMl9JOUZRbng0SHk1X1Y4bFFaU18yckZkYloyZTdEdUM5OXAtMmY1cjRVQmU0dnNsZTJUQQ?oc=5"
+    },
+    {
+     "name": "WTVC",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNUtkZ2JLSHJkNXU2aTZXVHZvWFZZUmNmbHFMSHJDcGtMMHJxMXppU3FOU3lIN2JBdjZvdFk5SklobzFyY1RnRVQ2VTRJU3hFamxSMU8yMmFkLTlQRTJXSEJnWWJvbWVXX1l5clNDcC1ZbmdOeGFMNjg3YjhMR2dRLXFyT1YzYmJmdW9xV1Q3SEg0WmJVdjg5VVlJcTRZUmhyWm9Z?oc=5"
     }
    ],
-   "updated_at": "2026-12-24T00:56:59Z",
+   "updated_at": "2026-12-24T07:19:59Z",
    "scores": {
     "reach": 3,
     "criticality": 0,
@@ -1344,17 +1504,21 @@
     {
      "name": "Healthcare Today",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMDhzQXllcWN1LW4wMUlkRW8wZjVhdzhLXzROdmwzV2hIbGZSNDI4dVAxSlMzWDRmRHVOaFlOdTJ5eGo1M2dVYkFkZ3Y4U0VDMEVEMEl2Y2tTT0IyQ3JCaThscEFGUmdDeGp2QXNoeUNzdk9sT1dhRFZzSzVHVEFWNGU0YnVGREFzV3c1cUw1QjBKeGxyZGpuX3ZESGU?oc=5"
+    },
+    {
+     "name": "Nation Thailand",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tZXk4eDQtdUVXbnFnYWV5Ti1vdkh6VFhsV2FveU1RMGNPaG5ZNVFtLW1NR3VleXlWc2hhQ2o0dHNmWkltZUJtemNYdVFHUTRNbXVVei1kd1dxc1loVGRZ?oc=5"
     }
    ],
-   "updated_at": "2026-12-22T08:03:24Z",
+   "updated_at": "2026-12-24T07:19:59Z",
    "scores": {
-    "reach": 0,
+    "reach": 1,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
     "coverage": 1
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -2505,7 +2669,7 @@
    "ongoing": false,
    "alleged_cause": "Reported as a data breach affecting 17,000 employees; the company says the reactor control network was unaffected.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "KHNP Suffers Data Breach Affecting 17,000 Employees... \"Reactor Control Network Unaffected\" SBS 뉴스",
    "detail": "",
    "sources": [
@@ -2520,17 +2684,21 @@
     {
      "name": "Korea JoongAng Daily",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM0t5QjJ1am5HazN2NU9rNHBHek5oeGxTLWJCTV9ranNOSHBpRjJqdzRNQy1ieWtvM2ROeDdENXF2R1hxX05PZDJ6RWhaa1A4ZGl3MVM1ckRPcUJVRXdiNjBaNHpEVG5fa1dEcXpVRUNJcFROanlvSFE2SjY3dWE3TDlzQjF2TUtwVlpsdnA4ZmFMTlg3QVZSNzFYcjJycG5teGt1emF3RzR3VEtjQlQ4RE9xRm1JX0U2Q2xpcHFNZ2xLcHFTMnM3d3FMNmoxYnotR0E?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPck53c1VlN3hRS1ZyVEdxQXgzQWhYQXRxODcwTVZCTVBSSzY4WmtkcnpmVlNuNVo2SjFqVktCVG9aM0pxWUlKSnBvakozR3RCZE9ucHRoX09OZTV2Z2d1OGFlSE5ybGFpM0hxTkxPSHdnLWhvNlhkTnJUVWNJVWxKRm1qbzZBT3NZWjFZZ0x3YU1Kdl9IVGpqeTgxS2ZaSm5ZVk94dVpTRUh1b3M1NkItRllNbXlBb2tHc0J2dWRQNmNiWUZRcEw2YQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T15:09:08Z",
+   "updated_at": "2026-12-24T07:19:59Z",
    "scores": {
-    "reach": 0,
+    "reach": 1,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
     "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -2576,9 +2744,13 @@
     {
      "name": "French Breaches",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2ZVczVJellaSWVCR1RYTFdhcnNIY1RhbHhaSzMwdFBSVDBFZ3R1VFpYVTZSYUdpMldTdC1FSU5DQVQtMUNjdlZUanZ2SExFWTRQZUtucTBld19keVM0cUNvNVZyT0NZWkRMaVdSOXZPTWFQcG1xTVVJbUR5OEJsV1FtWXlnU2dkeG9jX3hyTl9SM3FFclJB?oc=5"
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYWpXazRYSF9ZWnhOTmlHeUJfT1hMVGUtQ2pJb21uMlh3RFNkZjQzdGlwZlE0QUpRVDNsNkE2NnVEQnBKQWVlb19tLTE3M3NoaDNKeFJ4QVV1MkpHWklpR1U5Y3MtaW1yeEtuMmlWSVY5WG92c1hWVkk0TXZabGJFRUVDQjh6eEJmQ1N0TGxsbkpDYlBFSFZrM2R3S0Jzb1RDVXhZT2cxMU1aSkhqaGNhT0tkZzBNeXUyU3dKdndvdkpRQ3NKaU43TUZEeE5DWlQyXzAwbVBGZE13Z1hSV0HSAd4BQVVfeXFMUG91Wk51SHNNc1dreDVIT0F4bjI5c0tXamJ4RTJYMnVWbDlFeVlIVXZ6V2gtRkhjaEVKTTloLVE5d2dzem00bVNIZGZnYXZLNVN2c3V5VnVUN1NQamlQNEJkZ2ZfYkI2RktFRHZtOG92ZlljRVVrUzNxNGRFN0ZkMHJEREtkSlJ3NEZGSk1uZi1ua3U5OEU5c1dHWXRpSmJKRTl3SzNqSW5DWWM2LTlrZVdSakx1ckpYVFhJTmxzN3l0OE9TdEl6bzBjcEJMeGlmeHFLSzRMUjl0YVk2OTdB?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T20:46:55Z",
+   "updated_at": "2026-12-24T07:19:59Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -3864,9 +4036,13 @@
     {
      "name": "TechRadar",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMTk1NnowX2VGQlhzYkVwTWhDdVdvX2dLeGw3R2hDR3NGcDNiZGVKcUJUaHUtRTBzQV9GZFFEeGZBVjlVNWJIZlZWYmNBd0hId2RrdzJEdm11UjR0bWxGck5yaHh5eWl1aTJ4d3ZRS2dLbGphTGlnOG1zSGEyd09zTU9PY3E3VTNteWFvcDQxN3VwOHV2Uld6YUNwNk1qZEV1YlFoYU5aQXJjQUtjYUhWcmNRdGtCNEZFVFZselV2MTNiYUY1eXNsaGg5WQ?oc=5"
+    },
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONVRIZDR4MkpQRmN6WXk2SmJiVnE1R3dJbGlqVmo1QkpZNlU3OGJtRU81MzZOd19maFYyUXJtWnIzTFY0Q1lXa3lLc1FfRWtxdHZhakV0NjdLNkw1emxWVVZSaE5kemNGazN0RUNOeG9IRjJoV0lQbF9mMlJndndXUG5xbVd3dUVNZEo3aQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T20:46:55Z",
+   "updated_at": "2026-12-24T07:19:59Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -5896,9 +6072,13 @@
     {
      "name": "FOX Carolina News",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQzVXeDFLUzZUTVlVWTM0MkRiVnJ0V1d1VjJhd1k5bHF1eEtxaHZNblA2d0M5Uk5xcVJLak1GLThFTUlUUFFKeEI3M3NjWWNJTDQyUnRobUJwblk0ZzIzV0x2TXB5MHpkYnpoQVp0QVU5UTA2SGQxLUZJOEh0VWYxTVFUNGtpZlpSSUs4VjA1YklxclVla1FiVnRRdWhDdWRzellIRVMtX1hDem13TlVvSDQ4YXFWS194S3dtYlotLWF3ZENHaDE3djNTWkhIYVh0NnBz?oc=5"
+    },
+    {
+     "name": "fox10tv.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTm1IN1lXWC1raThkZVA0bEhoM2ZGZHg5ZXBGMl95YkZCbk01bjlIUWpBb28wQV9zMHlNZERWNnc2Vm00V3RNUkE0SWNFYkRiSkEzLWI4LU1fV3NRX01ybjktWXlzZC1zcllfRE9VVHlybWhlc0o1eGtzNDFIVFFneE9scXloOUNlU2huOW9zbVYtQi1oN3RuRXdDRzVWNy1QS2ZTanpkWkVVbEFidGRobm5MdzQyZTVFbWc?oc=5"
     }
    ],
-   "updated_at": "2026-12-24T00:56:59Z",
+   "updated_at": "2026-12-24T07:19:59Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -38241,7 +38421,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-24T00:56:59Z",
+   "updated_at": "2026-12-24T07:19:59Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
