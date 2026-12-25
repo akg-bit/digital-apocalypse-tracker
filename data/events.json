@@ -1,6 +1,174 @@
 {
- "generated_at": "2026-12-25T07:06:14Z",
+ "generated_at": "2026-12-25T14:44:15Z",
  "events": [
+  {
+   "id": "0a88ad84ca1dbd66",
+   "key": "news:electrolux-card-skimming-2026-12",
+   "category": "cyberattack",
+   "target": "Electrolux",
+   "headline": "Electrolux suspends online payments after card-skimming cyberattack",
+   "started_at": "2026-12-25T14:03:16Z",
+   "reported_at": "2026-12-25T14:03:16Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A card-skimming cyberattack hit five Electrolux websites; the company suspended online payments.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Electrolux suspends online payments after card-skimming cyberattack hits five websites Beinsure",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT2dSaHhKel83NTZuNXl3d2t1XzRQUEx3X01QRlRSeTZYY2F2X0xIVndGZlIzS2x3dzBWa0FLN1FGeW44aTltcDZXcmFDMnFzQWpLZ1BUUGtGR3ZpMlh6VVpEM1Nib0ZWeGVTTzNTZ3B1TnB2ZWp0ZFNJRzlpeW01WW9VNE9Fck9Femg1R3NUWVkyRTg?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-25T14:44:15Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "e9576be8c6bee283",
+   "key": "news:rajasthan-govt-websites-ransomware-2026-12",
+   "category": "ransomware",
+   "target": "Rajasthan state government",
+   "headline": "Rajasthan shuts over 100 government websites amid ransomware attack",
+   "started_at": "2026-12-25T13:34:53Z",
+   "reported_at": "2026-12-25T13:34:53Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Suspected ransomware attack; the state shut over 100 government websites and the cause is not yet confirmed.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Rajasthan shuts over 100 govt websites amid suspected ransomware attack ET Government",
+   "detail": "",
+   "sources": [
+    {
+     "name": "ET Government",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZlc5N3FtSEhLZFR0d1pxVTQ4dUljN1lQYTliVDBxVjRoVEdCcExjM2xLa19XbmpSaVZZQjRUd091VXpNMFpWMGFZQnhJd0ZLM2dTNDg2Y01qN215N0Vnd1d4cXl6bUFUUjluS1VwQmY4MlFuS3JWbExzWWZPUUJIdEJlWTM0WmhzNWMzcE0wRGVGLWdKU1VJNkdqUFNZYWFwbldDMU8xaEVIVEZSZ1M2QUhyWUdadVhFUkUyTC1qN3BTNkcwZDNTUjhXbFVMZ1k1OTN3RWJGQmJVQ1VneWNsaNIB5gFBVV95cUxQbUF4ZUM0c0VYX29OcmJ0aTVBbmtVWk5BMVhsLVpqS3EyMG95MnJRMDJBazdjeXdUY215ZkhmdVp0WGVmc0tkOFZKeUdrdWtIa1lXeXpZRmUyZzRGZ3ZEdzZPVEJFczBub0J1Rk1Wa3BpS19CZ0FfN25pdUNjNm1wdnJKNXhLU0Fqc3JRYkZDbktOLXpubVNZWE5yeThCN2RwSUNDNGdCUkdlV3JqdEtpSkU5RmFQQm5SU0c5Z19EcEhlb3J5bk5jY1lQQno4YnBySjFiaUdCTEVYYk1qOVlKX1U0TjZGQQ?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-25T14:44:15Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "bf1867c7ab4fb34a",
+   "key": "news:korea-customs-service-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "South Korea Customs Service",
+   "headline": "Customs Service declaration system cyberattack may leak 860,000 people's data",
+   "started_at": "2026-12-25T11:05:00Z",
+   "reported_at": "2026-12-25T11:05:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Authorities say a suspected AI-assisted cyberattack targeted the online customs declaration system; access was blocked after detection.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "Cyberattack on South Korea's Customs Service Declaration System May Have Leaked Personal Data of 860,000 People BigGo Finance",
+   "detail": "",
+   "sources": [
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rZzhzbC1jRTV3Q19URllOSzBrOE51aFdKTk0tMU9mc195SGIwMlFNLUk1emdZNDVYNW5VRzhlSkxicHZVbVR5M1AyZ1FPYTlLa0ZUakdzOXl1NzJ3b2x1UGt1MW1PSVp2R0VMREFtbnlJVGljWEE?oc=5"
+    },
+    {
+     "name": "سانا",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xZkZxcDIwQWtIa3JULUVFNFNUSDhiRjdjX0ppanpGTWNMaGNCa2dHREhKNW83WlNoY3U1dWVLVWFtN1B6U3ZXZFZQMXlCdGFMdDM4?oc=5"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/"
+    }
+   ],
+   "updated_at": "2026-12-25T14:44:15Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
+  {
+   "id": "43c1127ab2b72fdf",
+   "key": "news:nice-airport-isoskele-hack-2026-12",
+   "category": "data_breach",
+   "target": "Nice Airport",
+   "headline": "Nice Airport suffers data leak after Isoskèle hack",
+   "started_at": "2026-12-25T09:54:00Z",
+   "reported_at": "2026-12-25T09:54:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Data was leaked after a hack linked to Isoskèle; the method has not been disclosed.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Nice Airport: data leak after Isoskèle hack French Breaches",
+   "detail": "",
+   "sources": [
+    {
+     "name": "French Breaches",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSV9FNEpqSWRtNWxLSUl4cC1qZS1aa1pLS2FPSE1ETC1rWndvcEx4R1o3UmZZMEh3SHJPS3EybzZkOURDOEo0VGRlQnVoZ1ozSnZZZHBfSi16bnZtNWNlZ1JhLW94VlRnMTVVeElVNThkU1RIbmgydnV1N1VJaU9WX0k3emNkOG8?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-25T14:44:15Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "993944bc0ec76d0a",
+   "key": "news:ghana-gridco-nationwide-outage-2026-12",
+   "category": "outage",
+   "target": "Ghana national power grid",
+   "headline": "GRIDCo probes power disturbance behind Ghana nationwide outage",
+   "started_at": "2026-12-25T08:23:04Z",
+   "reported_at": "2026-12-25T08:23:04Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "GRIDCo says a power system disturbance caused the nationwide outage; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "GRIDCo probes power system disturbance that caused nationwide outage GhanaWeb",
+   "detail": "",
+   "sources": [
+    {
+     "name": "GhanaWeb",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcHJlM2JuRnY4M3Qtd1Jzbm9UOXZXNmxuQW5obWRtUThWY1RIY1dBRkNHLUF2dnF1TDROaURlTjFNb2hOb2pWNnJpaERTVk1tUDNfUWRvWWdSSjBoRk9xWTBFV1VFVmkxeWpYbzc3MjBUakJSdWVmczQ3eWFrUVZwTkllakNJZTY3eTBBb1VjM09xcDQ3RHFBejg0RS03T0xneDVvNlFFajhPdWtReUo0Nmp3TmNWLWdTdC1BbnJyNWRsWERxWGhXM0hfYmxDZUdFdGJv?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-25T14:44:15Z",
+   "scores": {
+    "reach": 3,
+    "criticality": 3,
+    "impact": 3,
+    "duration": 0,
+    "coverage": 1
+   },
+   "score_total": 10,
+   "severity_note": ""
+  },
   {
    "id": "26cfcab86e12c497",
    "key": "news:bank-of-india-transfer-suspension-cyberattack-2026-12",
@@ -28,9 +196,17 @@
     {
      "name": "The Times of India",
      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNN0tfbExhZFVfbnBXOWQtS014VWVWWnZXekE1S211Z2h3d1Y0NVBlekp5ZXBBeDdGX0NRdG5QTFlFdE4tQ3lGRjlGTklhQjVHVHNiZnNVcXhEeGpsYlpLWUVESWtWSFh6MjFWaGtUemVQdk5BN0hMdHJfUVMtRmN6cWg3dGhweVlWaWh0c0VwVnZmTWkzdS1Sc3NjNmFBX0kwYnptZUkxRm1kNy0xQXdvMjdobWRFRHZhUzVSV21PanZicmk1Qy1EcHk5WEUwUWVrbFIyLWV5UU5QZmFZZEJKdW52MUlDekg5TWpyZjdycGhrRFZQT3lVZzZXaEpIekd1Qk4ydnllWUQtQTdia0ROZWUxaGo0RVctTTZldTQ1N1FsaVRTMWdtaU5admE5VENSaDZoTdIBugJBVV95cUxPeVgta2s4MTkzTzQtTV9PVzlqVTZhX3J3NXU5Yng2SDUxZ08zZVczS2RaRU9xbnBaZmFjaEhQcHlBZllLME9fYjhaNXJFdExnN1BZemxtV2NHUlRFVUVWeVVqSkFkd29CdzVOUGx2UFNjUlJMTFJhb3ltSEgwRjYzVUE5N0FzZFlrTVNkTUo5OFVKb05nZ3plQWwtNE1sdERvb2ZkVElkZWV2LW9obGt4ZFZMdXdDQ05QMEFIeEthT1ZFUUdKa21QbFhBazNOVlpKSng1bFhqUnVkbzNtWDZabEFkdXczcEhoamtBTjQyWnExcGllRTF4bUMwSVZPa3BfR3BKbUZGNV9fTlFadlhxOWhNTHZKZloyWkdjU1VPWlVJbnNvZjBfVHo5bjZab1lYc29JRksxQWtudw?oc=5"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSlVmY1kzS0x3U294eU9KSXpkNjEyeE1NOEJWSUlBUWd6RzdGdVFrVTV6ZWFyTm1CMVU1UlVVaGNwdHVFYnRubjlTS21WYlZzQXQ2bHp0c283Tmw5SGJ1ck15N2ZOUHRSWW9TeTN6WHhsMEZUSjFIb1doWE5nQ1VQVFk0N2lteEVQMkpFa1ZGR1lBN216V0VFczVtcUczck01bFpjSU5NUk5DcGdnS3l5QQ?oc=5"
+    },
+    {
+     "name": "Latest news from Azerbaijan",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTGVZNlRJbnducUhRSXlEZ0p5dzhBRnpmdHBwRC1NZVhLazQ4RlFWTjFxNkhlcVQyRnd0aXctaGR4NjBfNWk1V0ZYVlVlTS1rRThwa19PV0s0NkFxT19yUHJHbE9ZeWhuN0JncVh5NkY0SkNXdE5fS2oyYjhISDlvWjN0Rm9uOFBMQXlZVFRR?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T07:06:14Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -163,7 +339,7 @@
    "reported_at": "2026-12-24T16:04:09Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Officials confirmed a cyberattack on the fines portal; the attacker and method are under investigation.",
+   "alleged_cause": "A cyberattack on a government portal is reported; cause under investigation.",
    "attributed_to": null,
    "severity": 4,
    "summary": "France confirms cyberattack hit police databases, says no ransom demand received CEO Economy",
@@ -192,9 +368,13 @@
     {
      "name": "FrenchBreaches",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLUdtOUYwa3pqOVlPZjJIZ21EMnVFaGtwZkpkWG85ZmlySkFsMnRxNmZoYVJlV2I4czZhVkdrM244SjR5R3REQzNPSGNkOUFvV2UtNGQwYUJmanNBZ2c3S1Y4cDl2RWgxR3NETGRsMmtsTzlRWjJpTWU0bUtaWnVVZXBn?oc=5"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnBaejZSeTdPQ3Y2dXFOM0o5cWZPY0QzdmtxdkVGc1VndVB6S1BPNldrZEs2RHMxUFFiaERwWWxLR0l1clBtWkFqc1dFdEIydkd6bzdmQmxubDV5bFZPcEstVmJ1MlZ1Z3JjR0prMmZINEJfWl9WSnZFM202LWk1XzlBSmh2dXlNbERiYjR1TU1vMkdBWnVzbndFaEpNeG5WaGwzQzNvWUZaaVFRdVhQeXFkWUc2RV9uSWw4NA?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T07:06:14Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -335,7 +515,7 @@
    "reported_at": "2026-12-24T09:06:06Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The cause has not been detailed; under investigation.",
+   "alleged_cause": "An intruder accessed records undetected for months; the method is under investigation.",
    "attributed_to": null,
    "severity": 4,
    "summary": "NHG Health data breach hit 1.1 million people and went unseen for months Startup Fortune",
@@ -372,9 +552,17 @@
     {
      "name": "SC Media",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSC14NExNVnVmQXZHV0dnYkZVN2pENkZvZzhKa0VCS2YxX3R0cTFKS2twWDhxcnRfVjFqVUdpUHJUV2VTc1AwODNIN1lhY3JiT1RsNklJQXJoTkJ5ZFA4WVV5QUtBaTRsUENHb1Z2aHpuanQ3QlZ2emtuODFreURqOTB1aDNTNDNnUnU5YV9DT1ZOVFZMLUdZVzk1TjQyR1llYUZTSFROcw?oc=5"
+    },
+    {
+     "name": "Yeni Safak English",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlQ0ZjJrV3FNQTlRY2tDNmtQTTliVUE2R3RiN25UZzRZekJlemx3cmZ3UGhrMVJybjF4RGNjNF9Zd0c3ejFjZXppQVpwUnVXVGNMbnpobkp2VUUzWGRONnRMaDRjNE1TbzkwcXR3eVRRQ21BcjBaQ0Nlakp0TFI3eHhZZmRoM0ZYaG5CYllZaThFT0VFTlZfa2NVSGs1SWlaZi04N09mYnlGekFp?oc=5"
+    },
+    {
+     "name": "Tech Times",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGJDdTQ0cF9XSGE2N19KMzdBQzlaQVJBeHpvako5ejNRRld4MDIxaUJvTVdhWHNUQy1IUTJJTkNVX0M2RE92OGhuS0RDMi1lbXdDM2hxU0tKTEdpUWgtdXRLNDhrZDlOLTBPVExCZnFTaktHWFUxdDMtOUtfejZlWTVJcXVMR0lteHMtZ1YtbGxaUDQtbmRuLWY5MkFTdmQzeVNHd09qNWMzVzh4QXVVaHozNXRqdmsydlBSNWVOZkhmc05mX3Fj?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T00:42:23Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -383,6 +571,42 @@
     "coverage": 2
    },
    "score_total": 10,
+   "severity_note": ""
+  },
+  {
+   "id": "c8455d54e2742021",
+   "key": "news:rebellions-customer-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "Rebellions (Korean AI chipmaker)",
+   "headline": "Rebellions suffers customer data breach",
+   "started_at": "2026-12-24T08:26:39Z",
+   "reported_at": "2026-12-24T08:26:39Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The customs agency reports an AI-linked data breach; cause under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Rebellions Suffers Customer Data Breach THE ELEC, Korea Electronics Industry Media",
+   "detail": "",
+   "sources": [
+    {
+     "name": "THE ELEC, Korea Electronics Industry Media",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TWmNZbUFMZmhqMnRyTTAwTDZSUW9yTTZmOG1BVTFSUVAwVVRWQTYwY05YWUV0UWNjNzVGM1dWMW9aRTVPS3BFS2cwbVJIUThCWW9NdFZDNm1lNTNKeWl6X0lvNUJoMjg?oc=5"
+    },
+    {
+     "name": "Livemint",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNHFmWGVsZVZpZHdwTGhEUnJ5bjRJbERzRS1iekJlVG1WWTVQQlZPTlVIZkNSN0hPWU9rYTRmcXNkNzBqREhWUExtbm9MSVQ1YVIzNzB3cDRWQXlsb25Vd2RLZEY3QjEyeldrdk9VRm9GVXltVm5oOE1LUW9ubkYxX1MyZnhLS1MzWDNnOFVKZ3J0U1RmSlQwUm1LRGhhX1Q3MEV2dTR5Z21jRGVFZy02UVQyd3ZNM2pBWjFrMDUzLV8tZW9WZU03RmFRUGlpNTJzTXlibkgzcUNKSlBVY0JYRnNfdmRsdS1NRDJOODNwZDh1RC1FekHSAfsBQVVfeXFMUFFpeTdFQ0xzU2g0UVlqVlZZc2tURDNEX0x0Z2JIYzV2akY1c3pBc0ZybTNZTU56aUR5SHdmVDEtSDRKZFcyZ3BmZGtNbkk0UTRObmlWWXVPQzRLN29NQWQza2UxVmRycW02Z2sybWdyXzZ3dnN3enJwN0dPdDVReVVSTnFPUUl3NnMzdFQxZ0FQaWJ3T05VMFBkeF83Vl96WFpqc3JKMmlkNlVSX3RLYS1UOVkzT3Axa1RJMU1VNGdsMjdJUmNZbWJFNk1oc2g0UnhVVVlQQ3R5TWxjSEdPSEZqZmktZFkxaDl6NXJwQkVKNXR6akZkdVR1Skk?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-25T14:44:15Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -424,9 +648,25 @@
     {
      "name": "Türkiye Today",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNUZnb1NWeTdwV2dnTF9oMy05UHlfc2RVbm00a2VYTGRobnJKQXV1Z1BPQ2QxNWU5X01rQS1fZG9uRnp5M3luZlhNaTUzLUR0U3NtSWFKNS1ncVM2MXBZYm42NzRKb1hYTjVaNVJncFZsMGV1Sl9nVEYxckxoektxQUdodDllZUVDNW1yZ291UnFic2s2UVlmMjQ5SU1ScnZtekhzZDFBaWlPd0syR01aS1NDNW13M3lxY3ozd3pCVFRRZw?oc=5"
+    },
+    {
+     "name": "US Muslims",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV0ZYTHlvcU5aOTkwX2dNMjRMQlZBaEx1cnE0bjEwUEZzYkgwTTZFYW1odmVfcG9wZlZOWnp5SlV0VkFrVXFXVkl2bEZ6RzdvV0c2dG1aUFU0MXktU0JQSVdZUW9lM3FOSEVYa1d2b1JjUXdyQzFEYk5PUDBKNldIam82b3ZJR0N5SGtEdWxkRl85TkFRRVktM0poWFF6ZXNTQWphUjdoRnVpNXc1RkFtaFlkQ1ExNFBFUUVKeVFn0gHOAUFVX3lxTFBnSWw3RXA3MDFQTkVxOFVFS2kxRVhZS200RTBJQU1CamJUU3JpQnE0cExpQVFrY3JtWGp5Wm9jcVozb25sV1U0Qk85eF9ydTZGRjhUSWdZS3dNVUhXWmRmZFoyRlZJMTB2V2ZGakF6RlZWMWJINmRjRV9UTVhHMk5pWVlQRnRJaF9saEc1QUk5Q3EzOXdVYk9kZmlCSU9kZnhfMG14eGI2aGNOWVpYY052ZVA0U2JxcFdLdERlOVNHZmJQSmFMY01PYkN0Uld3?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiVndfbm1KY0w1WW52M1NuMndEcmVpMXI5Wk54eEwwM0VCejVOX1JtZjhmOWFiT0lYMXlnMWtMT0Z3ZTBiOENmZkNEYmFfcTNwdzNFR3JmWWJSemVmTHNSdUh4TlFLVXNKLWxWNlFXdGVUa3c?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvX1JXTFlvZ2tLUEZ0X3dpWGlQdDAwMXFWRTBFRlpQQ05IUnh6c3h2dzhoQVJMSnQwYlh5VDREdTRTcjQzQ19sSlN1dHZJZWN3T1YwbzRfNTNXMzZPWDZLYw?oc=5"
+    },
+    {
+     "name": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckJQQWZGQm5Fc050cTBhQlE4QjhVWXAxQVhSbXUzZi11T3NjdlhULU1ZR3B6WHRicTdEaklwSHZnSk5scERtdnZmWmljOUNINE12SXYwZ0JkVWRoTHlyWGVEWUI2cGE4SWF0ZEsyZk9iZi1xeXUybkVHcWhGd2lBNWxWR3h2aEJmUDV5Q1BvUFZad1NvVEljUDhFazlTQQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T07:06:14Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -520,9 +760,13 @@
     {
      "name": "FrenchBreaches",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVU5NcDlZYVdSbWN3OTBWaEkxU2IzWEpoWklrRkJWY1MxQnU4VzVDQ2U5Tkc0OTUyZWpJZ0VBNlpQSFQ4Yjl0Sk9uTXN0bUJyVXhNODMzWlZ1ekM4UVNONGd3RmJHSWhWeEQwbHFEOGlRNVp0OXZmQ0ppZVhmRE5PcUtNX0p1eXg3a05NT2pCd1pEQmxzS2hVYWwxZklJdG9xS0JF?oc=5"
+    },
+    {
+     "name": "French Breaches",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsMW5jaW5xb2lrdUVkN1RIRG0xWnBqelFVc0wydU53bFRQT1FWeHFJTzJJb3BsbmJSbVBXUjR4QVAxRzBxVFBNTkFRdzREanVNcG5xbVFQWFlpektEekppR19USHNBUldKSnQzNkFELXB3MmpuY0NnanZZMHZBZw?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T07:06:14Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -635,9 +879,9 @@
    "reported_at": "2026-12-24T04:28:49Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Reported as a hack of the Korea Customs Service traveler website; the cause is under investigation.",
+   "alleged_cause": "AI use is suspected in the attack on the customs declaration website; investigation is ongoing.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "South Korea’s Banking Federation Reports Data Breach Affecting 59,000 Loan Agents Businesskorea",
    "detail": "",
    "sources": [
@@ -648,17 +892,41 @@
     {
      "name": "조선일보",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQkFyZm9fMWVJdjRUOXhFSDNYNlZhUlB4S3NtTEM4eHZ4NW9LM1dneGh1ZXlYa05wUWhDcHN4dC1fM1d3dk8xSE9TVmdrSllqci1oSDBNdlF5clRhZWVTZDNpLXJ5QWo3N3QxUk9aUWFEUTQxSERyamtXd1VDTDRWVGhCS0hxMFI1cUtlcmVn?oc=5"
+    },
+    {
+     "name": "The Korea Daily",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nRFMwOWJrY2lKUFlhb2wtNXp2c3NReFY1X1E0Q2JtS2hwNnl0VHZVdHhFUW1jM3QyVm54YTMxaDllaC1iNGdfU2JxeFcwdGJEZzNsMUR4aXl5S1ZGN0U1UzhBVUctSHktZm5rVg?oc=5"
+    },
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVnVsSVJ5MnpUQUI0U3ZubzVXUDRJRHJGRHdYWEM0QzhjejRoVzdkX3d4OFNzZEd1V2NDbUQ1MUViclhwQ2gyVFdZWVpBT3VrWlN4VTBXLXFaLVhwZG4tRTJrRlE4VHB4OElsQmVVald3X2ZUY0VkbkZsZnRhbEdVcTFRX1E?oc=5"
+    },
+    {
+     "name": "upi",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdDBmYTdURlVYZ2V5ak0zRUpLc1hvRVhpWkVSaUhDQzBEaE4xRUxTVE5SS09oZ3E1LUZzNWxFV0lCZXFmVE5iaUE3LVZMRmFyVnZfT01JTmpZeUM0RXRXempXckhkZ1BtNWpEYWgwZl81SnV5QTJ1SlRFaENudnNpNWZaeTNUN2Z0WTBHSTZtdHlXeVl2OENlRy03SHFVQmQ3c3BfLWFTR0Ruc0ZZWEp2TXdRYjJLR010V2hVNWFMTGE0WFBiSURz0gHMAUFVX3lxTE5iQTUzUzR3MmFZeUV1ZEhYUllHSVVUR01PMC0xUE5KbUtFdmIzamZPblZXLTh1aHBtYVJYbU54T0U5NFkyRWJJQll3R3pnSWxCbVRRUmpaaHJNTUhZQVFrSDUwSTJLdkVfNXdPaE1xcEotSHVvRDJuYnlZazRjSy1qTXBuWWNDdFAzZ0xRT2JqN0dzQjZudXg2dzhxWENYUU5nTFBlUlZTWDJtbXotOHF0bjNwU0tPQ3FnbnF4WTA3ZjM5VGREaklVR2NEeA?oc=5"
+    },
+    {
+     "name": "Firstpost",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZFBwTUt6ODRLOU1oRUk4NkxCVzdhYklPV08wclY3ZnJaRFFzSE1ZT2xIMTJINE9ORnpVNkpiNXZ1alg0WEt6ZGFGWDlnVkVrZ2lMZTczSDZRQkRNTTB6R2tlSjIzWDJ5RE5jZTJJZ3ZELUJ2UTB5TS1rMUpodjg3bHNGVmF4UEJaclN0R2tIRjZwUzRrZjk1amI2b2JzTWdJWHowRFdXT2x3QTRpREpYNzh3NTF4QdIBuwFBVV95cUxQMjV2VGt5UXZRczVWNFRNUk0yaEd1RjV6Y1JUcXVNcTlXZkxtanEwM3hobUIxSlhGM2RQWVB6a1hIVEVJUGNJMUtDNFlrSWFObUQ5RkxlWDg5cUIwUDZDWkJYQ2dMRExhQmFYbE9DdlgyWkxpM2xlQkRyM3lxel9TM3BsSGJ0OEdBRzF0dFBYOHNuSmFLaTBMZGxRejM5MkFRak12MldxY0lrYTBaWHN2bnVkOFluNDRvU1Z3?oc=5"
+    },
+    {
+     "name": "Nation Thailand",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tTWV6U2FycTE5Rmd3Mnd4eDJxUTNnR2FUY0owLTNxWFJxLVVtV0xZUFoyV3NFbDN6cW9WLXYzM1dxZU0wb1FTclpRRUV5RnVXcnZLOXlSLWROYVpSd3FN?oc=5"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY3ZTT3ZFSDhwamZQOURtRFIxR3VIQWRoUlYwUmNYY05sQkFJbUw1dmxHX054M1RaUHlEV3VYMGRyLVg2LWsybFFoNXY4RFMzMndWSHVNUFA2Nk45eFhUMGdNOHdxbld2WFJFOENxZ0FQbGRpVEc5X3BrdlZRVkI3dEE0SW1Yc2tvVlkxV1BPOVdTb0g4dUc2aE9YUVMtTVlTR0xWdnFOQkM2bnJDNkxpN1QtVUxpNmlkcE9qcEFaNVM2bTFi?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T07:06:14Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -737,7 +1005,7 @@
    "ongoing": false,
    "alleged_cause": "A ransomware group claims responsibility for the attack on Omaha city and county systems.",
    "attributed_to": null,
-   "severity": 4,
+   "severity": 5,
    "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
    "detail": "",
    "sources": [
@@ -784,17 +1052,21 @@
     {
      "name": "KMTV 3 News Now Omaha",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQczhtUUl5OXhLOFlPeGRvT2o3SmhmcEN6SmVQQWZ2Rndxdl9Yd1ZNNFBMTUx3YXRuWHRNSUdoYktNNzJORlJlZTJXUG5XMlBOczZuVGFkQ2k5QVpzWld4QUlMR0ZSeklSTEgtMU5mektuVnl3M2pjcDVvdldPbHVRTWliWjV1RXFMRGdxMXNVcEFwTUJXMmFONk5pMHYyQmVIdVZ5Q05DbVNTRENYX2EwdmMybk9XOXdzTjFGM01OTGptbzUxM25kTFdaUQ?oc=5"
+    },
+    {
+     "name": "Omaha World-Herald",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRWJiSE0ybXVrd3IxRzQ4SGhYX280eUVtN2hmR2Y2dVB3TjlkTm5aVVhWQkVzYzdtLVFfY25SY1ZSVjRCRE05a2RRbWs0d09ONDk3ZzVsdEhETG92S2ZDWW9XcEp1ZlBwQmFPcXdZZTFRa2x5NTdFS1lqODJMMFJGNzlKOHktRnRYbndXWVQzME5QVW1JcGN4d3lZUlB2UQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T07:06:14Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 3,
     "duration": 2,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 11,
+   "score_total": 12,
    "severity_note": ""
   },
   {
@@ -1019,7 +1291,7 @@
    "reported_at": "2026-12-23T12:31:05Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Cyberattacks targeted 14 banks and financial institutions; cause under investigation.",
+   "alleged_cause": "Cyberattacks reportedly left servers at 13 of 14 targeted banks non-functional; the cause is under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Views Bangladesh reports: Servers at 13 of the 14 banks and financial institutions targeted in recent cyberattacks were found to be non-functional by Bangladesh Bank inspection teams. However, some institutions have begun partially restoring their digital services after conducting the necessary checks in line with directives from the National Cyber Security Agency (NCSA). Bangladesh Bank...",
@@ -1028,9 +1300,13 @@
     {
      "name": "DataBreaches.net",
      "url": "https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/"
+    },
+    {
+     "name": "The Daily Star",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTVpUWTFSakdzV1IyUWJKS3lKYWlzYnZzSEpjYTltSm4wY2JUUlNFd1JiUUY5SnhvNndtbDZrT3ZIY05ETEFMMjZDbVJKNG1FRnIyVDdXNTBfdUlEVFFEWW1FVk1TampOWktpS1dYM3RDWldKbFJ4UlcyaXBhY1pyM0EyNk9qNXliVGZhUFpMeGRfLV9lQU80SHR6a25adk9FMDVlMGx3d3pIMXlTVXFoR0N6TkFLUTJrRGc?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T15:09:08Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -1396,17 +1672,25 @@
     {
      "name": "Startup Fortune",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYmFHQTBZMDRwWUN4VzBNQ1NjbXBfeVZvWmlRcDc4NUROSjNvZkJha1FsQ2hRWm9GbFdJT2RFbEVxZy15VzdEY1R4WThKWHRVVW5TQ2ZnbVZXNEMtUnFMdWh0UnJId3M4Z3lsN0lGd3JvbGdEWWViYlJ2ZE1ZWDEwbkJxVncwUWRiakpvZ19BUGd3cmFISGU0Uk5rZVk3NjhSLW9N?oc=5"
+    },
+    {
+     "name": "Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOE53eC1tWVFZVlV1ejZiNjVKQ18wRzZEeHcycVJUSWtZNXdPbFE3dGNLY0R0V3locDlqY1ZuSHl0SHl6c014X2NIcDdINlJfVWZvTW01TjB0LXdNMFVzYlhJZ045aEI2aUc0c052dHVqdlQ3RzI3c01namV2VG5ldWtERldjOUtNdElYMEF5MC1nZw?oc=5"
+    },
+    {
+     "name": "CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tQ3R3Nmh1UmxUdzM0ajdJQ3VlNGM1YVIyYVlsajk2LWlFcEdzQWl1SFRsbkQxbUIzaEJucXJNUU9sQXRNdUV1Z0F4WGluY2pacF82b250SnlidkJQWl9iOXRB0gFnQVVfeXFMT1luMXlOcDJOeldBRTJZSGQ2a1lzekM0RUZ6aDhTNWpaVW1WSDhVcmx2U21tT09rZUdvVXp6a0ZOa1RJd2pVQVFicHlhNXY1SWt2SWs3UmtCM2ljUHAtU0hRMTRJejVoOA?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T00:42:23Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -1545,7 +1829,7 @@
    "ongoing": false,
    "alleged_cause": "Hackers breached Microsoft Cloud partner environments; the method of access has not been stated.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
    "detail": "",
    "sources": [
@@ -1564,17 +1848,21 @@
     {
      "name": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    },
+    {
+     "name": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdlctRTBQcFZyNEh2SGZoUjFzeXhEZmFEYnB3TVhEYlM1eXhKT1NWX1RZSjFKdnhncWliblFqb2xmMTB5UU5pVDZWSDdCZ2w0Wk5HYzdaSVZKMEotWmE1a3N4ai1wQ1pqeVZmTURmdHB1VFA5V2lhNksxVU9lci1VaVpIRzE3WGJMUy1LMDhMdmE1X3UzNVMzX1ViSFVvUDhTM2FV?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T15:09:08Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
-    "reach": 1,
+    "reach": 2,
     "criticality": 2,
-    "impact": 1,
+    "impact": 2,
     "duration": 1,
     "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -1893,7 +2181,7 @@
    "ongoing": false,
    "alleged_cause": "AdvancedMD says it took its cloud platform offline after detecting unauthorized activity.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
    "detail": "",
    "sources": [
@@ -1904,17 +2192,21 @@
     {
      "name": "SecurityWeek",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUWYzVlktUnRzWTdkbDBPM1JIcjNQd1lKUG5oOHBMb3BPTjlWUmZZMjNMVTdtYWIzQlJMLWQ1QWFWY0Zvc3lfS3lGVnFsN0NIZlhxRHNCWjU4ZHZBODYtVjgzbmlJNmJZbGNXNHM4SjFwVUdweW1QMTJCQkVPQkFIUFBrZ3FBYm5RSnI4TlFpVm5yYXV5VlZtOUxQT0YtUE5fVVNB0gGoAUFVX3lxTE11SE4wVk9zYVFVeU9DUEZuSlRmbVB5eGlMMldvd3BBNndkMGFwcHFlRE9ITk80UVJZV25MSWQ0WGphRURPSENuOUtTQlN3QTRPUWlaRWhSYW1Db0lOVm9GUk5XRjRFS3FwMldtbDA4NjhJUHVqWjBNdDVWa3k5emxJRmQ3aTByQjhDZUgxa1oyWVIxNjV5TnNrQVJfQXdDeW5lNURJSjl4Wg?oc=5"
+    },
+    {
+     "name": "Medical Daily",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMlZQZkNqZW1HWlB0TkhKTFF0WlE3MllzdTRFVG9iTEkxdVdzUGdQeUF1QkhlSVlLTk9pZTRrVHltTk8yV29kQjd4THN1TTJwbXRmQUF4RGVfaGZ4d0J5Tnlucm9qUkxTLTZuT293ZnphcDVLQ3JwaFdXZTJzVG1NQUNmYU5RQ3oycjZKeUdxc0wzZnNlUkJHa0tScmFiQQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-22T15:48:00Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
-    "reach": 1,
+    "reach": 2,
     "criticality": 3,
     "impact": 2,
-    "duration": 0,
+    "duration": 3,
     "coverage": 1
    },
-   "score_total": 7,
+   "score_total": 11,
    "severity_note": ""
   },
   {
@@ -2185,7 +2477,7 @@
    "ongoing": false,
    "alleged_cause": "Erie Indemnity says an unauthorized party accessed systems and stole insurance policy and claims data; the method was not reported.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Erie Indemnity says unauthorized party stole insurance policy, claims data Reuters",
    "detail": "",
    "sources": [
@@ -2224,17 +2516,21 @@
     {
      "name": "Mahoning Matters",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeTd1X1MyZkt0bjZTcnpvblhWY2pMejhOb25OSlhJejM1TzFvQUVWVVBEMWJ5VXFnbllLV2xmVDIzS2l0YUJyUnZKUlpac18td3ZSQ3BBUVl0czNvY1J1U1J2U1liMEdfNEk4VXY4a0tBSGtISjJabWJ2NnJwaEZ5SWtGZw?oc=5"
+    },
+    {
+     "name": "Coverager",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fdXVfblRWN2R2T2J0RFNDaWhzQUVMd21aQUw5RGUzdmhQTGZEVklScVd2UlBRTElJRUI1eGRzRWhWRDNMNWJCeENMRkNrbmRNb1cyZWRneF9uMGFWS1d2ajk0bGFhYXJpc0Vv?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T07:06:14Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
     "impact": 2,
     "duration": 2,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -2948,9 +3244,17 @@
     {
      "name": "Hacked.com",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BNE91Y0xhNXRPTk5Ya3hMZlktZUFjQXdLUXlQT2UwSUpjbnJSTUFlNUcteFVHcnhFN2FXbFlpOGVUYXJaRXRKRDcwMXBpRDM0OXRWVEFfU0NQTU1xTUhwMnQzRHE?oc=5"
+    },
+    {
+     "name": "SWI swissinfo.ch",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0d6dWV2Ty1ZUFJ6emVBOG14WFg2Y2RZV1JDWXlTRXhvWW90NFZzXzZoa1Q0LVRHUW1QT0JNR2pOMDZpY0UwdDlPQ0FJVHpqRHpQZzJvY0hoUlFWRktwNWFjUl9BT09XNGVHRVJUeW1FVHBlbUNVRWxzU0pDd3FqeTJtaWdqcFJPUE1KYktTNjM2SEFZMDJEVmthcHlEQTAy?oc=5"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWjZRLUY5UGRxU2NRUHZqRXVEMWJEU09qWGF6RWJEU3JJTWNrbVZ1M1JFV2NZODFyU2hpVDctTGNBSnlKdGJVRGZ0a2tneDZvaGpQS1NFQ2xvV19aZVlIWW5BT3hCcU1KYXhRY2hIajBKRG5HRnh3VHRDOTF6SkpWRTVSQk9xVm92cVY0NG1vd0ZHLUN1OUJUX1A5UkwxTUZoWUZOQTFNYVVQQQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-23T15:09:08Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -6900,7 +7204,7 @@
    "resolved_at": null,
    "ongoing": false,
    "alleged_cause": "The city reports a ransomware cyberattack; details are not yet available.",
-   "attributed_to": null,
+   "attributed_to": "Kn0tt",
    "severity": 4,
    "summary": "City of Alamogordo reports ransomware cyberattack KVIA",
    "detail": "",
@@ -6916,9 +7220,13 @@
     {
      "name": "KOAT",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbGdGOVZva29fd2xqVEFWQjU5VmltcDc3Uy1pTXhPT2VWUk1jSVRGX0ZabUxmbE92OUlfTnlpWlNTN0pBdlB0d1dWWjhJUDN1RV9hRjlEOW5YRGtwdjFPbmxndzIwT1RvSmRsbjdnM1c0QVBQS1V3cnFtdzZTUHZMMk1B?oc=5"
+    },
+    {
+     "name": "2nd Life Media Alamogordo Town News",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdm1DYnMxTjJWUkNTSk5mSFBfaTJzMi1OTktPdF8wVENKdlB4SmliNGZYekNXQjZ3V243LUFzajdRVnl4NGR3ZG9xMV9LelEySnVMYm9iSDdLdGhmcENkalFDR1VvYzFqNFl5UXBUWTh6QkFrdWpXVEhvd1pVaVpHeFN6NEhZOUVoQ19IMHZZUTNaMXZCOUd4YmdOX0lNNC1kVTY0bS1XZzNvM2RmS2Fsd0VtU2FqeUNTSW9XTThrNVdGRkRNc2Y1NDFfeDNPV0dNY2xJ?oc=5"
     }
    ],
-   "updated_at": "2026-12-17T19:24:37Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -39221,7 +39529,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T07:06:14Z",
+   "updated_at": "2026-12-25T14:44:15Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
