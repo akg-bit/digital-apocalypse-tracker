@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T18:19:27Z",
+ "generated_at": "2026-12-26T22:08:08Z",
  "events": [
   {
    "id": "d3699b0d0ec8a206",
@@ -7,7 +7,7 @@
    "category": "data_breach",
    "target": "Rogers Communications (Canada)",
    "headline": "Rogers warns customer data may have been accessed in incident",
-   "started_at": "2026-12-26T14:48:48Z",
+   "started_at": "2026-12-26T00:00:00Z",
    "reported_at": "2026-12-26T14:48:48Z",
    "resolved_at": null,
    "ongoing": false,
@@ -40,17 +40,37 @@
     {
      "name": "The Next Web",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmFnTUFRcjU2UU5EVE5BeXk0TEJudUV0ckF1bExrWjFsOEFUenJqXzctaG1LUEpQUDRHa0pITzI0ZjJEVTZiUUU4aUs3dkZsd1lISDBvQUtkXy11cTNWWGdmeUNza0lId0NLLXkyVHB1Z1NKRTB1TUJZRW81WV9iSg?oc=5"
+    },
+    {
+     "name": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUNNWEh3cDJnV2NKNnE1QVRRcWxOZFVGSzhsLXV1dnYyTXpNQ0YwUGhJQmZBR0F6Tm9leWdZX3p0ZXQxS3F4M09iVTZPSW53bEtWQ0JzRjY5VExrRnl1ajlFeEhmdFZ4empRekxLdGRGaHhXMlRBWFBhdFlkYlRKNDNocVA0LWhJWk1Ydk9MS0syZUVYX1B5M01oYlFnZkZyWlUyZmxla2p4TEJqeHh6VENybjBaVUFzb1E?oc=5"
+    },
+    {
+     "name": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQT2pwZ25wNWtCZHF2dnRncDJ3OVVtZDZ2OGZVVmNTaHFXNlBlVVg4NUtoaDFveVZTdTlfR05pZm1MSjNSSUh2bXRLZjVHbnVRSTNaVjIzZDU0UmRYcFpEcmFMWWZicVRvMFVFdGpFMkh1TEY0dFpqQXg4SHViYzJoZXNqU3gtZ3lQOUptTnNhT0pabldmUC1pd3BBRktkaGd1TkgtejNLOUFCb0lVb2J0QTVzLW5FdWZMcXVwbndyMWJJdDNIOUd0UkJjaGN0Z0hNX01OWjM4ZjRDNWMwLVJfZjFkTDVsZUxuMGZVVS1jTjBGSzlh0gH6AUFVX3lxTFBjX01MUmNDbkprZE51Y3l2ekQ4cVFSbVhqd1VBZ04zeXMtLWdORmQ3a2Y2LXJ6SmU3RmRXTUtvQTJTRzh4MWpHSFJ4cE1ZZTlRVmJNeEg1ajNaS0g2ck1KTjVpMW0wNzNsU1MtR3Jxd3ZRS3RtOE5XSDFxWUFvRGdJdGNucXNxU21UaVl3MHl3UjdxQ1UyZ1dTQVM0enFNejZlMnQ0Znh2RnBkVXAtWTVVbFBmWE1ROEtLbjBVbjZ2SGpWX1dtWjk0NUhPQ3U5WnlYaEtMZnJhdTJaQzVsZm93dWxZUkx6a3BuaE9qSGFMaG52RjNydnJGUlE?oc=5"
+    },
+    {
+     "name": "Startup Fortune",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmo4dGstME50c1NSU2x5OVhkc3Z1a2lhTUFOcnlBWFJXZnNUeXZJaHJJUWJ6VUQ0Rnl6NU1qV0U0bjVBWEZ1YVlMakZDT2pzelpyRnlvVVU4Ym91NDExbEphejd3TUxTaHlFc2JRcVdHYlJBczlyVUI4WDBmOV8yM0xQOWJfaExRekxiaURVTG5BbDctLVJzNnJBSGVQaWpBTnVnUV9PQQ?oc=5"
+    },
+    {
+     "name": "CBC",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16ZE5iUHVUY2x2OFE4OGJxNlRCcmlOV0ZURHFUY0ZaSDhfX0FvTDlIZHo3QThNa3R0OWNZUkhDYXR6ZEQ4NFVNa2oxeTVCOHl4eG1YUUxwSFlrdw?oc=5"
+    },
+    {
+     "name": "Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX1F5WmsxNWN4SHhTLTNIcUZyUGhGRS1kajBlVEN0RFJVRXBzUHc0cTU4aXZhSFRmRmc0aG5ySEkyY0hLUUZobkJud2RqOU1QRzQtaWQwb1VZWDA1UW5WYzY0SUc1WDJPRXhod0FqQ1ROa0dzLXNkT1FTWFRHSG9xbVRQLUFnQ1A0VkdlZlcwZHgyT2lQRllwXzBpZ0pNWVBqdHNLMkU1MjdLYW0wc01KVlRram9ubmZpNzA3dA?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T18:19:27Z",
+   "updated_at": "2026-12-26T22:08:08Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -63,26 +83,74 @@
    "reported_at": "2026-12-26T13:17:20Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Blackboard says it took its learning platform offline worldwide while it investigates a security incident affecting Blackboard LMS; the cause is under investigation.",
+   "alleged_cause": "Blackboard took its platform offline after a security incident and will restore it only when confident it is safe.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "CASRAI reports: Blackboard took its learning platform offline worldwide on 26 December 2026 while it investigates a security incident affecting Blackboard LMS. The shutdown cuts universities off from course materials held in the system. In Belgium it has hit students at KU Leuven, Antwerp and Hasselt in the study weeks before their exams. The company...",
    "detail": "",
    "sources": [
     {
      "name": "DataBreaches.net",
      "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2Y2WXR6OW92SUI2LUdON0tIUWpObERwZGU3S0JMVFdReXdqOG1OVlVwdXpKdlRYZ294NzBnR3pJQ0pqdE9UQXE4NmdndlZCX1AxLVQweEkwMndiSFhwNjg1Z0dRd3ZNd0duNjNkVjhnQ01YcFc2dDlVWmtOVnd4Q2tSNkF5WlRkLWc?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T13:27:35Z",
+   "updated_at": "2026-12-26T22:08:08Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
     "impact": 3,
-    "duration": 1,
+    "duration": 3,
     "coverage": 1
    },
-   "score_total": 8,
+   "score_total": 10,
+   "severity_note": ""
+  },
+  {
+   "id": "bce51b1262ea5549",
+   "key": "news:binance-executive-devices-north-korea-breach-2026-12",
+   "category": "cyberattack",
+   "target": "Binance",
+   "headline": "Binance says North Korean hackers breached executive devices",
+   "started_at": "2026-12-26T00:00:00Z",
+   "reported_at": "2026-12-26T12:25:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Hackers reportedly breached executives' devices in a separate operation, according to WSJ reporting.",
+   "attributed_to": "North Korean hackers",
+   "severity": 3,
+   "summary": "Binance Says North Korean Hackers Breached Executive Devices in Separate Operation, Unrelated to October's ¥1 Trillion Outflow, WSJ Reports BigGo Finance",
+   "detail": "",
+   "sources": [
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1QTVSTUlBbk5FNzExOFl4b19GUklmLTJfRDhTek50YkpzajAxcUdGWXVBVWJYTkFaS2tRUEVDNDQ1blZJcDVMaUl3RGV1aWtRcmRPN0RmV1RoUy1RUmZld3RFZGNSM3JmV1lab09OOWktcWxiRFE?oc=5"
+    },
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EcTlqOXA3R2hBd2VDcVRWd2dXcko5S3ZFX0d0aVZwbERERXN4NjBXWVdhdVVQNjNXanoyeDZKb1hod254d1NqTDRVUVB6MUtqWll2MzJwbjk4Zw?oc=5"
+    },
+    {
+     "name": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRVFUQ0lhaTgySzQzX2lva3ZrcFhsWTJMV0d5SWstQnNsejdwOGt6eVE3TXZ6aXY4eUt1aXNlR2NRSjVidXlhN052Q2VKVGxtS085THZ0OWowazV1eFdXbGZHTHZiamlqY2lUWk5VLUlxbUE1VDVKbEhJZldHRmZISk1JaTlzQ2V1RXVJd1NJVEliT0JsSDJOd1BaSTdKS1UzRGhEZ3RLVDJaTUdTeGI1d0R2WHRCVDJVMU02Y1NxbzFadnpzX2NOd2dvamV4dFdfWkFYd2RDa2UwX05FVlY2M0tlWlhZZ3J2dGpDajd2dlFnTlk3c0RZ?oc=5"
+    },
+    {
+     "name": "PrimeXBT",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWhjaXUza3JSdThfeV9aMjZkTTlWNjZUZERzZVd5YXMxQktWMkFCb0FILWhHZWFjaVNmOUlxNXh1SzYwVk5aeTQ0aDdySVI0aktRNTVTR0hBYXlYcmVYN0FoS09XT2RWUWZCUlJsdEdEZ2p2WFlvZjBZRWJQeDkwcTZubnRKTHZab3NBVlJOLXJUc1J3UEJCYVMtYnZKMjIzaWM1VnlSNA?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-26T22:08:08Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 7,
    "severity_note": ""
   },
   {
@@ -175,7 +243,7 @@
    "reported_at": "2026-12-26T07:45:29Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The cause of the Christmas shutdown has not been confirmed and is under investigation, with reports asking whether it was a hack.",
+   "alleged_cause": "The cause of the Christmas outage has not been publicly detailed and is under investigation.",
    "attributed_to": null,
    "severity": 4,
    "summary": "PointClickCare Christmas outage hit medication records Hacked.com",
@@ -192,9 +260,13 @@
     {
      "name": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONi1JVDdSWG8xc0JUd1FyQWpGZWdvUkhTT1NZSVcxallIRGZsempUZVZrTmNkRm9LT19uMmRZcU81MXlJTno5YnlaMy1ienN5QkMtYlVxaWx0RVBvNHpwcUhUelc0R2RwZFFuRFUzXzR5aU5UaDNlUUFSeFlYVVpkd01vYm1ocVN4c2gxTFF5czdNUnl2TGV6eEM4UUlPQ2d3eVJaMEl1UlFEVFc0bjhPd2h3?oc=5"
+    },
+    {
+     "name": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHFaLTRTWFUzcU80a3NtS1BQaWRjV2JaUm1FSkVRQnlsVUdpc2VGUjBjdm5EUFM5a29nRldaZzFpcHY3TEpCdDBpaVludFp3OEF1WWk4VW52bE9ZblhzTGw1UDFGaFdremxoY053dXlpSUZfSFV6Qnh4UUpCbUdvc3g0bk9qMS1ZZXFST2w1ZW9nLVFlMDZOcVo2QWItS0pIb3BJUk1samhpY3pJQ3hnbA?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T18:19:27Z",
+   "updated_at": "2026-12-26T22:08:08Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -396,9 +468,13 @@
     {
      "name": "Arageek",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMXlibmJaZTRNXzU5Rzd4Nkc2Wm92Qm1nU0ZDR09SWHlGT3gySjBxTDVmM0dESnhIckJ3Tm0wbGJHRmRSMEwzelRSNTdVRm1sQTFHWFpBd3BYTE1pRG9UNDNVUVdMTDllcVowWm5vVml0UGRmSUlEZXQxVko5VkRHMnpfaExLaFNoWEZJVUUxdWg4dzhCdE1VOVNrZGxrYkxydmc?oc=5"
+    },
+    {
+     "name": "Forbes Middle East",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOek5FTXpfRHV4WWFLSHF4RjZWbHEyWU9lZDFmUTA1SmNiaDFHZFRicE9xSnpHSUx3WDNMWUVnM2RyTXlIMlJXSEZja0hyY1h2WDVWR0Y2VFp3ekFCUVBMY2UwZTczcVROTTRNcmc4ajAzUDFRem54T3A3Y2UtSENIZ2RzWGJqeTlUT09IVEx3SlNWM1lTSk92dVlVV0NZU0NOejl0ZzJydEN5UUpQelZNeU9rMkdoalpYQWxqeUxEeTlxSUJF?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T18:19:27Z",
+   "updated_at": "2026-12-26T22:08:08Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -440,9 +516,17 @@
     {
      "name": "Olive Press News Spain",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUklDWG85b2RUZlc5UERUMEozRF9TMWhZbzRUSmJIazlSVGVKc3ZEenJJN0tBNVRnZTR5UWdKcUlseVgtMzYtY0o2b1JrV0pZREN3M1pmOGkwd1c3N0IyOS1zeUpoVVhKUUtmQUo2NzJjRlZvWGNONC1pMFFWc3hBREg0VUpoRW5rR0JB?oc=5"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aSjlNS0Nzcnc5WDkxZHNLeHMxSWNPTUc5aVBJTHhxd0RBR2hmZkpSMUc0a2NJOFlEaEVJTEtKV3hrOXhrMFhuSElPTXQwT2pVOTlSUkN0bkxhNXhzUklQV2dpdWRsRG4wNVdiaVUxaTJTRkxr?oc=5"
+    },
+    {
+     "name": "French Breaches",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdWg5THh6elhpNUpJMEdBSUd5eVhQekRtLVJITGg2U1h2MzhvSVk0T2dPaGp0ZVkzZnh2MVNROTU5SWtaX0lROU9WelR2MXh1clZYTjV1SmVPdDFlSFlPQXB0dWhyaFRzQ2xCM1J3azNWdGRDTVdXS2RsdnlnWDJXV2ln?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T18:19:27Z",
+   "updated_at": "2026-12-26T22:08:08Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -628,9 +712,17 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGxDTEtMMldiSFlrQWxkTnNNelB5U2dxcG9WUTg1Y3RtQ05zTHJDd21mOXNCb2ZiSzYyVXI5bzlWMk9JSDFLWDVVQXNtQnlXV1pwVmp3VWJuSHdoc3hpUV9UcUtKVUZvYm5wWjk0cGNkX1Z2dGdLYzFIdzZMM2ZpQlg1QW50ZDZqcFZkdTlIQjZmajVJR0g3dVNvcw?oc=5"
+    },
+    {
+     "name": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHZSS2VKQzBtQndRc2ZnR3QzWnFyQ0lHNFAxV3gzcW9hZlF1LXJCMEx6UEgzSTJhYWJXLWZBSXR5YklhMnYtUEpEM00tWWZKdjRaakg1SkFIQ0xsOFQ4RTU5UnZuTDUwWUhkSnVBTl9ZMzhBTGdpWU9yUVA4UF9iNlU1NzNWdkVHVlhjRUd4ejkydUtBSlIxUHJqd0w3bzVmX2pjRXlFZG1HbDNDTTFr?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T18:19:27Z",
+   "updated_at": "2026-12-26T22:08:08Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -1440,9 +1532,13 @@
     {
      "name": "shattered.io",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX3JBYXhDYk1GS19TaGExbnpGclpLYVotcEx0ZDhVVlVIQjVsR204a19GZkNsaDV3UWljUFJHRGQyV2xNSHM1ejdodnY4S2ZkbTVYRTRMUm9MblNxckYxNFZuWlM1bjVsZ1N6UEx4Q2dUOGxBLXY5UXBwTDgycm1iNmc0MUV0T1Y3T1A5ZQ?oc=5"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcy13bHlvRzhqeG9PcHB1MGxpdGdsVEFfWUVLR284OW1iQzBiNm1JMEROcm1ROEdGQWkxNk1EWEx3YXVVYU9SMXBMWDB6eWxUaVN2SlZ1eUgxaWwzdl9Tc0NwSmQ3aThvdjk3cHFnaGdZNGtGbzFfRWhOaFhad2FiUVRGMDd6UFMtUnlmNVZUbHBFanZqTTVlM3V2N1lQNDUyalFrbDE4Ml93dEMxektjMV9XaGNUaEVtNXBQVU1VMlFPMVdfVFh6NUM1N3dYZw?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T18:19:27Z",
+   "updated_at": "2026-12-26T22:08:08Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -3815,7 +3911,7 @@
    "category": "cyberattack",
    "target": "Orlando Health and Baptist Health",
    "headline": "Cyberattack disrupts phones and systems at Orlando Health, Baptist Health",
-   "started_at": "2026-12-21T00:00:00Z",
+   "started_at": "2025-12-21T00:00:00Z",
    "reported_at": "2026-12-21T14:53:00Z",
    "resolved_at": null,
    "ongoing": false,
@@ -3952,9 +4048,37 @@
     {
      "name": "BleepingComputer",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYlRxdExvdVpZb0M2dGV2YVhlaWFUc0lDR280eVpfbGNYSjFXVzZUV2t0RE1fUEtpNzFOdkNoZmtGMUp3S20tVk9sbEVkMlM1bDV6dVhUYmYxbTVfZEdleTl0c3ZQdUlON0o2LW9fTzdfLU03bGhMcWRQUkctZ1c5M0hqQV84UWVrd21jRTF4blJXYVBXSGdDYWxsQTZYN0lWbkE?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa1JobjBNRy1ORGJMMXFzWWZGNFozYjVaU1FnNmh1WlB3aUxnUU15TUhkTzBOTVdEeFB5Z0ZGdEZveEZRb1VMa2poSi1XSHdWV3FkQm9rZ2plM3ZwTkp0UmVSYW5pbkcxSkR5bnVPM1FxeFU0YlRYQkdfbWg4VTNlYTAtYkFIaGpBZVBRRW5HdGpOSXdNVGhN?oc=5"
+    },
+    {
+     "name": "Arageek",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWWhxS3Vtblh6bklmSnI5WnNySXB5UWdTUV9KSkV4SW1oZXRHRHctZmlQd293Ty1qQVF0VG5TMEpRNzNDVW5NSldiSW5TWWdEWXdlUUJsRUFDZ1pWaEpRSVBNTUNZM1VQTFY2aDd2dk1mTGE2b0RYTF9qTzNJdFdEb1Jzc0doMWlqUXppSThhQXNrMGpWRXVMYmRZdGZGbDdLQmNqV1JDZ21aUQ?oc=5"
+    },
+    {
+     "name": "WFTV",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVzlJbXc1REtKNFNCNXZXWXRFNGJwN3c1c1NwNXZub2dQRlNUT3NUMmJNVFpWdXhXdTI4a1JoSFF0Yllha1lEQXoxckswdmZkV2luYzhJOU5fWHBtczNPWVFiN1h5WU9Tc0M2aEY1RkxobDBzdEd4RkF0MFRtN2JCazRtZ3RZV2ZRUk40dVl5TlBxS3dUQXVuV29yOW41YXhzRjRLMUFuSlZSRmdNcVR5b2t4bFBlcnp5TWUtaE5DX3NPNmd1cWpQclZVcVhuYTZTRjNRem1n0gHqAUFVX3lxTE1XX25rdEh5QVdjSUJWalUzcTB1ZGlSQ3lpMGEtczh4MEx2Z0ZBQkVocFJkQW9jc29Oc2lHVDdQY084dWVxNHRtVVNaTlBtZWsxQ3ZTRnhEazVRWVNBSHYwTzI0cjFrVUFNRTFSRVRaeGpyaG9Cb2pFWGk5ZEFGQnRFYXlwczgzN2t6RXBXOUhsUUtIRnRSY3NzdkE4cWhZNFZlVExpNkVlSFg2ZkNucFlCX0o2Y0lfWkc1N0k2T2w3SVlUUTJVUC1wNWk0cHBQSTFldUttWVMzRWluVmE2UVFJS1FFakVQU2hlQQ?oc=5"
+    },
+    {
+     "name": "WESH",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZHpSbk1TUHpUbGZwWEJTWHJnalc4d0F1YXMtNHhrRlBPX3dRTm5TTWJtUzA5eHZ3SjVvaEFCaGFoWXIzYXgtUy0xcmFkRXVIeEtmaHNwOVBkaWJaZlMweEdzTjhjdGhncXFRb3dSSUlhT2pweklyajZCa3gybE44UUtpODBmZElJNExueEV0a1lvVHAtb2pmaA?oc=5"
+    },
+    {
+     "name": "FOX 35 Orlando",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR0dXLUNQMENhbW9FWDNnSThJZ2dhTTMyNmFxeHBNb1FJc0ZaZmJ4c0xPbVUwRjE1bnpIZkpzWFB4YzdMeDlWSVpzbFRULTdvRlREV09zSHNEZHBBWDN0bm1EZkdwWTdabGxDV25mR1ZEaGVUbEZENVdXTFhuR1NxNVJsVUZ1dExzaTNzeUFvYWY3dWQxTU04VklvZTg4MllubHVkb0t0c9IBrAFBVV95cUxPSmlCaFNPZWNqbU5hZjhTbEhWMlF6ZWFIY3V2RU5hTnlDRVRaTHpBa2lpNW5hSDdmMTBKQ0FkUzZYZmtIN1pzTGQzOWNUbjlHUXpVS1F4YWkzWVBHdXZ4dkNQUHRObzFpS3dqWmo2bXlGQ2ZXUG4yeGtwaGtmR1l5d3hTeDlZdnRWdHkzNDJsN01kOEJCa0RxOXhncjB2czBfLVZmNVlHbWEtb1RR?oc=5"
+    },
+    {
+     "name": "WKMG",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTGNtVGZtdUw2eTJWRW1BUWlzVEd6Yjl6MkdmU2lWOG03NkFkVURhTFlVRVdLVXJZSGFfZFhMdHk1QjhqR1g3bzFzVEQtMjlTTGtxVVF1UGJ4czJDU3JGWC05c3VUTWhRT1ItM0pyUUdIQk5XZWh0TFUwbjNYWEZQd3lQMzJ1ejZmYWFoeXhlT3p2M3ZYWEFucQ?oc=5"
+    },
+    {
+     "name": "WKMG",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTDFmZzBGOHFMS1ZWMHJZUGtaeVUxVlozQTVPd19jbmlCQXBnbTJLaGZSS2V6RGJ5QkVTVGNWa25uTzE1TlR0Rm5tT3dDVXpQTjJScGh4bVFzUEdTSmUwUDk1WTB1bmFTWGlGTTZFMjlmUWdoQXVGTGpWUmtWOEREbDF3VjFIcENvZ0syWjh3Q1JJdFRrNVZjXw?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T18:19:27Z",
+   "updated_at": "2026-12-26T22:08:08Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -6860,9 +6984,13 @@
     {
      "name": "BenefitsPRO",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY0FwQU52Y29KWkVyMm5fb3l2MzVXRHBWLUI3LUlnaHp3UEt4US10VURrLThfUHhiX2dHTms5NE5od29CWmI2LXVrYXZKZ2lZVmlpNzhUMFJjcWZ0R3BoMWtzbWhjd0otOFFlV2htWURhM3p4RW9vZkZiOUxSMVFlSlRhT0dSRHc4clozRjE4UzlwODAya2ZpNzRpSWI2S3Z6ak5aY25sZ1Y0Zw?oc=5"
+    },
+    {
+     "name": "Shaw Local",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT1UyRzFBOGtIWGhIRUh6RldBMl96cE5lckRsN1hWRkZzTUJPeF9kdFVpbkhiMkZFQUJKQkpVMW85ajI1ZUtlcTNZbDZQdHJtMDFPTFVDaERoR191N1lzVzNqWWlaWXllM0Jld3E0NDNNdEZVRklmcXNqOUVreWpaMTd1VUZFaGFYeGpvMVVTamZZUExGRjlvUmQ3Ni0tWFFlOS11SzltQTI0emtqbnc?oc=5"
     }
    ],
-   "updated_at": "2026-12-22T15:48:00Z",
+   "updated_at": "2026-12-26T22:08:08Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -7488,9 +7616,13 @@
     {
      "name": "FrenchBreaches",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUk5XZnhmSUNpVVotUEwzYndjMTcxLURwamQzZm8xTHBiaHVNcEktMWE1RFlQLXp5LWN0T3NhZXVTQjVRU1FqemM1ZW9rRk1tcU51UXpiVFZHY2dIdWNZYV9IU0doTzczNEV2eExiRUVDWmY4V0VyMzRycU51dUxhclhlOTI3RTBRN2Z6aTlnVnlvdnpGcmFsbFkwNWEyamktR2hV?oc=5"
+    },
+    {
+     "name": "French Breaches",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEVMTTY3WXc2S3U2OXAwZ2ZzX3NSTGpiZS1NRHoxQlNVX2dFMkxSQ042dmUxbjI1RDJOdTQwTnB3Xy1aVkdHVno1elBWLUpfaThMZEVia0t3a3d1SThnb3hHUnpLbGRIc0c1TGtyNWZWeGxEM0V1ZTA4Sk94SHhvUEl3RzRKUVYzcGc3OGI2SUZvYTQzcWgwTl9YZjdYWElHRUJnUld3?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T13:27:35Z",
+   "updated_at": "2026-12-26T22:08:08Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -40437,7 +40569,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T18:19:27Z",
+   "updated_at": "2026-12-26T22:08:08Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
