@@ -1,17 +1,221 @@
 {
- "generated_at": "2026-12-26T06:15:06Z",
+ "generated_at": "2026-12-26T13:27:35Z",
  "events": [
+  {
+   "id": "a58e9d879410bd24",
+   "key": "news:blackboard-lms-worldwide-outage-2026-12",
+   "category": "cyberattack",
+   "target": "Blackboard learning platform users worldwide, including universities such as KU Leuven, Antwerp and Hasselt",
+   "headline": "Blackboard takes learning platform offline worldwide after security incident",
+   "started_at": "2026-12-26T00:00:00Z",
+   "reported_at": "2026-12-26T13:17:20Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Blackboard says it took its learning platform offline worldwide while it investigates a security incident affecting Blackboard LMS; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "CASRAI reports: Blackboard took its learning platform offline worldwide on 26 December 2026 while it investigates a security incident affecting Blackboard LMS. The shutdown cuts universities off from course materials held in the system. In Belgium it has hit students at KU Leuven, Antwerp and Hasselt in the study weeks before their exams. The company...",
+   "detail": "",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/"
+    }
+   ],
+   "updated_at": "2026-12-26T13:27:35Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 1,
+    "impact": 3,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "a7448d202ed46258",
+   "key": "news:bescom-lockbit-ransomware-2026-12",
+   "category": "ransomware",
+   "target": "BESCOM (Bangalore electricity utility)",
+   "headline": "LockBit ransomware cripples BESCOM solar application and website",
+   "started_at": "2026-12-26T11:59:28Z",
+   "reported_at": "2026-12-26T11:59:28Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The ransomware attack reportedly disrupted the solar rooftop application and website.",
+   "attributed_to": "LockBit 3.0",
+   "severity": 3,
+   "summary": "LockBit 3.0 ransomware attack cripples BESCOM’s solar rooftop application and website The Hindu",
+   "detail": "",
+   "sources": [
+    {
+     "name": "The Hindu",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQmxtS3hTYXNoaHFveW9EaG1TRFdBRUFtZU5vcUlIeGY0TkZGZjhWZ2lUOXdnS1IxYk1uSDMxb1lzSTN2Q3ZUS3kzbzNnX1RYV1ZJRWxWVGkzVEg5ZnhZNVlvWF9yT1c0TkhwRkIxU00zWlZ1bHpsb283aUx3elZSZUZSdDg2UXZ4TDVOX0NVOUZDUGFfdi00c0lwcVlmZDgxbUxmUHpJUGlLWE9rQmhfSHRJYU81SUZrcExJNk5MeG91VlcyMTdRMVVrempIWDdEY0w4TlF6WXJjWThySE5YeGNFTmvSAesBQVVfeXFMTlg1eUtkSmY5OE9hcTFWSW5fdjZsZzdkN1FsXzl0WTM4Um1zMDkxb0NMYWZVd3ZFblhqM2NRcm91Z0dLLV8zdTlCTkd1ZEVqYkxMMGczNDMxbHRNWkZTZUpWZ1hNcUo5SHo4cHlQOXFkQXRGdnFDbjJoTXRlNmlnMGZWTWhYY2FuSEpfYm9WVkl6QU95VV9QWDVfMUJvN2V0UFhvZWJWZ0dJNXlpTlI0dWJDSFBCczlGVUd4dzh3a1ZpemZYTTY2c3kxUEJkNG9oWm9hc0Z2YzFpZUdURUJMdUE4b3BISEszRmtXcw?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-26T13:27:35Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 0,
+    "coverage": 1
+   },
+   "score_total": 6,
+   "severity_note": "raised to 3: critical system"
+  },
+  {
+   "id": "2c2d474c1490bfa0",
+   "key": "news:gendarmerie-opper-data-leak-2026-12",
+   "category": "data_breach",
+   "target": "French Gendarmerie",
+   "headline": "Gendarmerie data leaked via OPPER system",
+   "started_at": "2026-12-26T11:26:00Z",
+   "reported_at": "2026-12-26T11:26:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Data was leaked via the OPPER system; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "L'Essor de la Gendarmerie: data leak via OPPER FrenchBreaches",
+   "detail": "",
+   "sources": [
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTjdFT2RHdnFiTlBzN2JaNXhBZThqcmRkbDlxQ0ptS3YyXzNlN0NicXZzOGVHU3RsU3AxUXpxWmhfN0tJZERXR19ZQUR6Wm5oUG15U3FBNHdxUlVQSmNXb3dmZHN6WnBwT09kOVA3a2prNjNsNTg4TjhPQUdQSGpUOGhDenFKVnF3N1dwSm9GQndUaklXMUVvX21FOTRHVjA4T21lNldEZGdEaFI1THZfRnVSZw?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-26T13:27:35Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "5f6c9109b333c355",
+   "key": "news:pointclickcare-christmas-outage-2026-12",
+   "category": "outage",
+   "target": "PointClickCare customers (US healthcare providers)",
+   "headline": "PointClickCare Christmas outage disrupts medication records",
+   "started_at": "2026-12-26T07:45:29Z",
+   "reported_at": "2026-12-26T07:45:29Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The Christmas outage was not explained in the report; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "PointClickCare Christmas outage hit medication records Hacked.com",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbDBoQ3hNRHZYU0dxOF8zOVpvRGdOd0pGZGRnUzljZ09UWEN2alJjZ3REQlJyUm84Vk5pUGxzU1FpWnNqNGFPY0tVM2RwdTZCQVpLeWtpRTYxcUNUQ29odGpqUG5qTDB1S2h2RTV6UnNjTGJYUDFIZDBHSTMyay1UM293?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-26T13:27:35Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
+  {
+   "id": "723c8c35953d538a",
+   "key": "news:mynaportal-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "Japan government Mynaportal users",
+   "headline": "Japan investigates data breach affecting 300,000 Mynaportal users",
+   "started_at": "2026-12-26T06:00:23Z",
+   "reported_at": "2026-12-26T06:00:23Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The company reports up to 1.5 million records leaked; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Japan Investigates Data Breach Affecting 300,000 Mynaportal Users اسلام تايمز",
+   "detail": "",
+   "sources": [
+    {
+     "name": "اسلام تايمز",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEppUEV6cXg0UTlFUVVtQVlOTjh1MzdMX1dKa1FUYUVDdkVlQUZJMGQxdEdWVjZ1LXByOTJRUmVqdW1lYjMtcXU4d1UwN0oyYXNkMzM1ZFZ1YVZNR3BtRWlVUVNvdEhRdWw4dDdEdG44VG1CVnAxclE3WWF5VjZ4UU1NSHBnUGNzaldMcnZFd2pPMFRhbXhDOEJaWGNWcFVmWGRzc1otQkM1M0RP?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2bHdkempQeGpVT3RKNmxYV19CcUgtejE0SVplSWM1T0NyOGdmb3d0bmN2aHB3QnFwR1lBNGJ4eVVwaXpFX3kyNGc1bTVKUDhONjhBZm1TZGhYbTRaWHc4a2U2OEtCMXpEWEpjREtlTTV2U2tqN0dlRA?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-26T13:27:35Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "7e53fcb838224f3f",
+   "key": "news:fujicco-mail-order-breach-2026-12",
+   "category": "data_breach",
+   "target": "Fujicco",
+   "headline": "Fujicco breach exposes 2.43 million mail-order records",
+   "started_at": "2026-12-25T00:00:00Z",
+   "reported_at": "2026-12-25T19:00:01Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Fujicco says customer records were exposed in a breach; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Fujicco Breach Exposes 2.43 Million Mail-Order Records Gridinsoft",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Gridinsoft",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9odk9tQzREOWNVdTNSUWtsV3dfMTV0cHprVEo0WksxeUxicnRPZUZFRTViMFlidTdfTkIxR3ktb05sVWhvNnRWT0c0bl9iVUQya1ZzMnpFNGYzbF8x?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCdXM0WlV4dk5KQjh1ajM3aVVhaHNyaEpQMjNURjVva3hoeE1XajBMVVNMLWlHVC00LVhnUkRmSlJqc0l1TVdfT1o1MW1ySDRxY29oSGxQaVZLSTZtRkVBa0R0eFZCWmFM?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBaTkVJN2JTR0pCNEFXdm5yeU9OQkhpN0p5dmlqRG05OF8xc1d5MmpINXpMcEFneVBZeWN3a0xUZEs2bG9JVnY4RVI3VEZPMFdKNmJqa3lkSHZSV0NvdzcyWjRuOA?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-26T13:27:35Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
   {
    "id": "36a02e544c260084",
    "key": "news:coastguard-christmas-day-cyberattack-2026-12",
    "category": "cyberattack",
    "target": "Coastguard",
    "headline": "Coastguard hit by Christmas Day cyber-attack",
-   "started_at": "2026-12-25T18:02:48Z",
+   "started_at": "2026-12-25T00:00:00Z",
    "reported_at": "2026-12-25T18:02:48Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Coastguard reports a cyber-attack on Christmas Day; the cause is under investigation.",
+   "alleged_cause": "Coastguard says an intruder gained database access through an email provider.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Coastguard hit by Christmas Day cyber-attack 1News",
@@ -20,18 +224,22 @@
     {
      "name": "1News",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZkZZYzZIc1gtNzdaM2tFZGVHZFJBeG9EQ1kxWVc4aXJPbU9xTW51dVpCUUxTQk9tSVhHQXRtaUpoSHRKVF9feHpqWU8yNXplSVlNTm0tLU5WcTA2MWNYNGx0ZGJYQXpwbFpJZE55OGJuU0JlWmpLQUl3NVJwT3BWRzlzeHc0NzQ?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54MHY2TTg0b0ZOU0dJbnBWbHllYVJ2cDNuWFBmZm9VWmp2YjRnUDVDanQ2X1ZYdEtSdmUtTTNjVjlKYXNXMXhfUmRFUTgyV3VUblp2VTVVelRDMFBTLW9jZ21rc3BrTmd3aFhj?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T20:16:14Z",
+   "updated_at": "2026-12-26T13:27:35Z",
    "scores": {
     "reach": 0,
     "criticality": 3,
-    "impact": 1,
-    "duration": 0,
+    "impact": 2,
+    "duration": 1,
     "coverage": 1
    },
-   "score_total": 5,
-   "severity_note": "raised to 3: critical system"
+   "score_total": 7,
+   "severity_note": ""
   },
   {
    "id": "d638bed9e7f1eda7",
@@ -45,7 +253,7 @@
    "ongoing": false,
    "alleged_cause": "Hackers accessed systems and stole payment data, according to a company blog post.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says By Reuters Investing.com",
    "detail": "",
    "sources": [
@@ -80,17 +288,29 @@
     {
      "name": "MLQ.ai",
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUdGd0lJMHlEZ296c2RKcUp3UGlTVUJXQ0tSNUZRVWVYaGJmMWFVLUtjWU9hYU5rZUZLVlNtMUNwMjVWUHlrUG1qdzJtQnRuNGJWOW9Pa3VULUo0R0pYLTdkVFJ1d0dPem1ZREtTWWJkSmFKZF9SUHViaDFQMkxwdkNONi0?oc=5"
+    },
+    {
+     "name": "ET CISO",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdjJ5U29TelMzUW5LRWVRalJWazJUZjVTdjJMS0hjRlljRFhVRHZmV29ZaFBIWjhzZ3FkN0FvMDg0YktaYlhOSllQV1dTN3hucG81bzZWN3N4akNZMVVXRE5EN3F3SEotMlJxTUVJeFN3Z2taeFlicmwzWGpWYTk4TjhuNE5FVWliTGoyOGtwS0dCQzVQYnhIQWJaSThSakpoNkJwY0VLSXE5eHdwRm53SGtKRkdQcW1EMEJJWE15cnNjbkkyQzJhNVMxeDUxZURwaTRSSVduUVQ2SThfbFc3b1dTWjlCMFdyd21iN0t0MFlQclBsczZJckVB0gH_AUFVX3lxTE9Ma2tZMWlzMjFWT0lyOHZZdWg5WTRuSjBRdFNGVDhIcGlzd3JsaDEwQnFlQVMxX3UzRmxET0hBUEtyNVllSmU3N09FWVpJQ0loSGx3cWoyQzIyUVZIdkwxdGJpRjBFNlpWY0I2TzNkT2IxTjNaRF9pSjRaOFFFSENOaEZOel9rZUZoU2cyUWtjb2ozOWI5czJHb3B2VzRTVUhORC0zcXRmekstbmMzTkloVWtfckJwNGNVUzhmQWtCbHFueEtUc0tPTUhDb0d6UDNxYlJXeTNFUTNUNHhqeUJfcG4tcjRTVk9CenZERUE4THc3R3RMRUxsNENzcXhpaw?oc=5"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    },
+    {
+     "name": "Crypto News",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rNWhLbzVYTDNHYi1zYmhqRnpMazFnWXI0XzBQWmN1ZDJhZHFUNGQ2bVIzdm54ajUxc25RSktfREhBM2pOWHVsSGpaT2hVQlR2T3FBaG9zRVR2eGNaNzhmRENaNEFGQ0E?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T06:15:06Z",
+   "updated_at": "2026-12-26T13:27:35Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -171,7 +391,7 @@
    "category": "ransomware",
    "target": "Rajasthan state government",
    "headline": "Rajasthan shuts over 100 government websites amid ransomware attack",
-   "started_at": "2026-12-25T00:00:00Z",
+   "started_at": "2025-12-25T00:00:00Z",
    "reported_at": "2026-12-25T13:34:53Z",
    "resolved_at": null,
    "ongoing": false,
@@ -192,9 +412,13 @@
     {
      "name": "NDTV Profit",
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS1RNS3pxYmNNaDZDRnRBWWpaeHJyUWN6RnVSdTlyRDU2YlloemJseENPeEhhYng0R3B1WVdVbGJKajBuU1JMdkJMMGtaR0VJc3VZNTFLYnhwNDluTVhLSTZCdlNJSkdKeEE3bnctQVJhdHZNaGNwSndxc1djLUVaVkd0R2hmd2JpYXlwMUs5SmV4bXVQWUxVY2h5NHBQNnNvcHVjcHVnOExkVVlvRXYyNlJRSlVzYWtmSVFzNFN3clJTR1h4?oc=5"
+    },
+    {
+     "name": "Free Press Kashmir",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPemZnemRTQzlxLW9QSlZVUVB4VGtqTVgxZjhIc00xclZITWxaY1NyT1RVS1ZvVE5KMWhKUkJvb3BpeFp4dktkTVhmSmt4a0wzc3BiMWxia0dFdHVEdHhjMHVNR2diYVdXOVdkTkYzNVkxWmc0emhuOFo5R0xOamZubHBjcWEwcjZQbmZnazByTnRxMTllQm1MYzltQU9EQ0QwQUstSDZkd21OMGx6Y3FGa9IBtgFBVV95cUxNNnZxd0ZkbGpzWGl0Mk51aVZfS0NUNVJEUTgxc3lJSmdpR2JBWE5VTXNnb05ZSEIwaUdfNV9uR2xMUHFKc0tJZHU5MG43V09lc25kRTBPSUdmU3hWa0JrMkxJdHZ3bUduNVNYNlNxcVo5YTd0bEpxOEZDRktMbVc1Ty1NRGZkOTM3cGY5ajNzOHZES09NRUF6UWJtUlBtc2NvWlRpWWZYRklwdFEzSjBVUkJnckV5dw?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T06:15:06Z",
+   "updated_at": "2026-12-26T13:27:35Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -247,7 +471,7 @@
    "category": "cyberattack",
    "target": "Coinbase",
    "headline": "Coinbase says hackers stole some corporate cash via platform bug",
-   "started_at": "2026-12-25T00:00:00Z",
+   "started_at": "2025-12-25T00:00:00Z",
    "reported_at": "2026-12-25T13:02:20Z",
    "resolved_at": null,
    "ongoing": false,
@@ -280,9 +504,29 @@
     {
      "name": "Around Prague",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObExrbU5rcmtjNXk1V1R5d0xSYXpjTHJPa21mcW9qeWNGT09zTHkyMFZOd2YwRlg4cDZ0Y3l3UDdrVHF6QThXNkVqX3BpS0lMNkptLWtJQV9RckhzRGl2SF81SWdoTmlKTHJqUXRuYW1iTEZNSnZsRE9yX3VHWmFEaFMwNFktZXg0akxONXBfd3ZzdC1KRjNiRk04UFR0NkFKWHVrSjMtcERJYjQ?oc=5"
+    },
+    {
+     "name": "Coinpedia",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OWUZobTl1Mm5VTW12YV9YVFNCNWQzVUlScktWMVFyWTVpZFdmRjBXSmx4ZVVWb3JuNnRiMnpQNlZaZHNxTWo2VVNLYXlKM0FhTUZFM01YdnZteE9xbzdJbi0yRlFCdHFibE1B0gFwQVVfeXFMTlpHcGNLUzBOcHB0a0ZHcXpJeEtNeEQ0d0x4RUJKeWk4QlYxSDRlaW9TRHA3MTZxS0tHbVJQRlBoekk3WC0yZ3dlQXhsOEZrbzhEcHh6ZjRXWWtod1NVMEpfZ3p2LXc5OUltSGh4b0VtWA?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ybHdHU2E0OFhqaFBXeW1lTnVRM25JY3VVbXNCNWxveVZIa3BHS1JlMTFsOV9jcGxjSkF1T0lNenJSYlNhOGJHV1EtWkM0R0xPalZiMFY5WGwxOFRua2sxeUExd0hsSVRIM1JXQmw5SU04Zw?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTX1p6bjBCNjNBNkg0MEdZYnlHWmRKTEs3TVQ5aUM4ZTFDSTB4VTY5VDA5b09aUHBDWWg5ckl3VE16ck1NcDM2RkJKcG9ENXRSM0xiRmRrbmIyN29BTENMRW1NSDhVRFhqZTJuc1djak1xU3Q2OFpoRFFEMFNsM00?oc=5"
+    },
+    {
+     "name": "WION",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcF8zMnhrQndHY3NCRU1lVDRNb0h6T0pPNnpLbncwQmJXMUlNZEtJd3k0WjFoLVgtMkp4QW1wcTdkdGNLdVY2Nm9UZ3YzZEtEMDNMc0JGa0cydmhxTF9CbWc1MFRuMDQtLUN3ay1PTE9TU1BBN2NZZkZJV3VkZDBGbHFqYlBFN2o1c1lhRlhud3dBaGVUUXAwam1NazdvdE1VdHUwbS1UbDAyVXh0Y05MMGhkTXpkbUo4OFNJSVhfYWQ5UHVUWFF1VUp4MWNwRmVQ0gHWAUFVX3lxTE9PVk1WNXhISU51Z1lvb1NoazhUSWxfamZ5bG1IY2VlUGhMMVAxNGRUVVZNRF9NZjhfckJYOWhmZXg5QmRub29WSU5OS2xmbEdndDB5SEo3WkpFNU83d1Q4RmU2aGlFNlJrRlluUlFJdU1HOUY5b1lreDUxemh6NWpNMnNoT2MwSk1waFNCdlI3cXl6djlhT094emNZUW1uVks4ZjY3SG1vdzJvR0dMUUt1ZGlxTWVKRHVjWFNlaUFJdF9FMmJ4V2RoRnMwdG8yUXp5TmhFcEE?oc=5"
+    },
+    {
+     "name": "www.techtimes.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlB4ZDFTMm50N3FERk5QZGRVUlprdjVzSUZmc3lHNXlZMktQOG82ZDAxNGlvZjk2MDRiVEVkVkRqSXdIVGFQbHY0cllpYkFHMzJNSnlVeHl1SG40Tnd1d3h3WXNIaTZIZ1F2ZGdMYWlBbWNfUUtheVRReTZIcnJKdDdRa3VHQnhaOHluTUEyMGlIMlJmWHVpdlpqRlU?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T20:16:14Z",
+   "updated_at": "2026-12-26T13:27:35Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -339,7 +583,7 @@
    "category": "data_breach",
    "target": "South Korea Customs Service",
    "headline": "Customs Service declaration system cyberattack may leak 860,000 people's data",
-   "started_at": "2026-12-25T00:00:00Z",
+   "started_at": "2025-12-25T00:00:00Z",
    "reported_at": "2026-12-25T11:05:00Z",
    "resolved_at": null,
    "ongoing": false,
@@ -380,17 +624,25 @@
     {
      "name": "WLTX",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVTV0aWFKc3dQR0U1ajRSSzhfXzFJa2hudmtJZzdHNWpjbW40M3R4ZnhRTnh2ODM4VWQydXRIWEFZNEZ6YkR1R0dSd2VGOUVWRlc3NGQycm85MjdaTndrb1NUZTJhc0FzSUFWeUVqUmpHTG9BcklZcXZMZ1BrdzFjV1FFWlgxX2dFMUlNZnptX0s0dk1LTjREYlZ3eERJdVY4Uk5rd2pqemdlNXBTUUsweUhJSkFJQmVuaWVybXlXZzdDT3kzRzVVUlE4aVdaSE16Z3NNcDBETjZoUzNwcXY1N0xB?oc=5"
+    },
+    {
+     "name": "ET CISO",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObElIU0ZSRGRJV3RmUlJlblZkR21aMFBvOHlaSGQ4c1QwbzR5QXJlSXQxUm9HandzdzlTNW1VM3k3dllaNjZpeFRORnc4d2I3cm4yRXhSUW1mYm9fWGUtTlZOS3BWbEcyMk1NQ3Rnck1ndXZsRHRySjBVZHE2eEpPcnVtNHZZcTQxZHBRUmlJckc1a1RadmZRQW5qV2xYd2EyVUYyZ3JrV3FrbHVRTlpGd1MxN1BfaWdlcGxocDlBbTJ6SDRTZV9pTFk1dkw1MzNZVnk4ZGRLVVlSSTE5U2E0XzU3aUFEZ9IB6wFBVV95cUxQQWtTN0k3TXYtMER0Zzh5NS1RUjJBbVZ6dGZKUENwRzZMMTFLeWd3M1ZmM2tIN0JtVEVDTUhVaFQtTXZQOWJQMXpnVmIxQVgycUxQa0I3WjhhX3pEVVV1cVJHTGFCN1pXWHJoS1poZ2ZUOGpEbkRVYU1sdTZmLWNDZ3V6MDZUbGtGRThVT25MdDFlajl4LUluYmJKcTBnODZaXzlhZGZkY3BBbDc1V1FjWnF0bUp5eGIxcW5UWm9EbVlKaHk1bGV6TFozY3JydDlrYjV4alpRcUV1UlVRLURadUlQa09pRTc5eVA4?oc=5"
+    },
+    {
+     "name": "The Diplomatic Insight",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbW9TVUlsbDZ6ZHhtQnRhV01qbnZrOFZYMWo3Zk5xNGVPX1hlaGs5ME9pYUhWZkoweWR3c195VXRnSmZNZmxDT3BNcE1DMWt3VzVpRmE2OERFNnpFVFp3RXlLM2huSHlWemFLZUpyeHpGaE1LUnVZcGs3RDJzbE5HVG5RZVlfV3ZoVUlyNFJfSzRtd0ZZbFVDU0xUVk42M09L?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T00:15:20Z",
+   "updated_at": "2026-12-26T13:27:35Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -496,9 +748,13 @@
     {
      "name": "GBHackers News",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55dFBpaHVkZ2NhZ0czd3ZwbDlTUUExTHRXYVZDcEduejBYUFl1N1ZpMWNLMmpTYXdHX2NFdWNJSldtUEtaY3ViT3NxLW1ITTdOZ0pVT2JHLVdwN1ll0gFiQVVfeXFMTTloUC01b01DMEd0Z3FDWUdwU2NLamVGM080akVWUHprS2h3OU5kaDdIakNEY0hCRjQ5TWFvMkFKdW1xci10MXRVdVNneFEzN194SkVhUjV6aXNIZWh1UDZUU3c?oc=5"
+    },
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNU9WSmtWcnJzRHBpV0RJNnowOFh4UnZJcHVIYUhVcVRxMXV0SFQ4dVlpTG5YcGtiR2E5WEJXbktmalh6Q2xZZEI0RkVSWkFTRUFYTnlNWXV4ZmVpbnlGUUxoZ2hrQ05YdWJ2eHF3Y1NWdTZ4T3hQYmN4ZlFEdTlUdlpHWjRaOVZsWHhlVzJoSDI1c0U?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T20:16:14Z",
+   "updated_at": "2026-12-26T13:27:35Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -999,7 +1255,7 @@
    "category": "cyberattack",
    "target": "Supré (Australian fashion brand)",
    "headline": "Mass credit card skimming attack hits Australian fashion brand Supré",
-   "started_at": "2026-12-24T08:12:00Z",
+   "started_at": "2026-11-10T00:00:00Z",
    "reported_at": "2026-12-24T08:12:00Z",
    "resolved_at": null,
    "ongoing": false,
@@ -1048,17 +1304,21 @@
     {
      "name": "Beinsure",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckJQQWZGQm5Fc050cTBhQlE4QjhVWXAxQVhSbXUzZi11T3NjdlhULU1ZR3B6WHRicTdEaklwSHZnSk5scERtdnZmWmljOUNINE12SXYwZ0JkVWRoTHlyWGVEWUI2cGE4SWF0ZEsyZk9iZi1xeXUybkVHcWhGd2lBNWxWR3h2aEJmUDV5Q1BvUFZad1NvVEljUDhFazlTQQ?oc=5"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
     }
    ],
-   "updated_at": "2026-12-25T14:44:15Z",
+   "updated_at": "2026-12-26T13:27:35Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
     "impact": 2,
     "duration": 1,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -1475,7 +1735,7 @@
    "reported_at": "2026-12-23T19:53:00Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "A cyberattack is suspected and data was leaked; the cause is under investigation.",
+   "alleged_cause": "Under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "MGEN: suspected cyberattack and data leak FrenchBreaches",
@@ -1484,9 +1744,13 @@
     {
      "name": "FrenchBreaches",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGhOaV9DR1BhWnNEOFJhenc5QkZzLTdDVUxNRUo0QnRHUEJKNHpnVU5OZVFMa0k3RnBjREw3TERzeUFRRzQxX0Vid2RJdzBCdWNRV0t3bDg5S2habUxrQUVSaWh3SXVUOEp1LXMzUkFpNmNPNjZVQ2NQd0hfSDJDdDUxQTlzdGUtdGdCS3VuR0NWSEtsN1lNdS1qTEgta3Y5S2xNam42UkZYbE9wWkRv?oc=5"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSzFmSzU0Z3pPWU9XRmVLU2VyV01oWURQSVpJOURhTEoyY3BwYktPSklaejlISVZ2MDZtOFdOeUVjeHFzQW52VE92Mm9lNDNKbzZCbmpTY0YycUJ4ck9KUFdyU1B0TWFvRGRuRkhEam9xLU9CTHhqb3pEQjlSaWsxYkVMQVJ4LU5GYXduODhKLUFmODBxNTQyb1J4ZHM3eGtCX1NYTk5oNjBudS1jVUU2Y0s4bw?oc=5"
     }
    ],
-   "updated_at": "2026-12-24T00:56:59Z",
+   "updated_at": "2026-12-26T13:27:35Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -3528,9 +3792,13 @@
     {
      "name": "FOX 35 Orlando",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSEsyWHY3NlJiTFhRQnJLWTE3c0JIajlRZ3B6bG16U1pnNnMxcm1DbWJpaEV4eG5fN0QwMVFZYTFNbDhwSkt3cFgyWTlqT01aOWFFT1U5S0ZnY2FhNUZrRUtEaC01ZEJlRHVQLUpCMFd0OEVrLTJFNzczSEp0b3liWlRnbFJLT1hSRWFwMlI1RDFGNURJVzhBdUlNQUtxd0FfMUlDNkxZb9IBrAFBVV95cUxNLU1XcEtMX0R6SXF1Y19NZllzVEhybTJvZElwTGVTaUJyWDFDSmxOQ2NkcUd2VExtcVhrX0RBS1lXdms4UDFlTmo2d1lNTlBGWFRpMXlNVzVvS1FZakNwNk1UUnp0a2JtVmJRVFdLWm05SGRxcDJjRmR0WTJpX3RTTG5iQkNNaVdwcmJ1b0NsaFRjR1paUWp4WkM3eldMSHhHSHpFcHh5eE1iVDEt?oc=5"
+    },
+    {
+     "name": "Caribbean National Weekly",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRV93aXBVSGhHUlZ4NFJaYkpFbFRERXRDSmhxOUpCZlA2MjJubkowTkJmTDJxQURXYXZUWjN5T2RzQk9MUXpfekU0SW00cGhjcnBjSWRTSEhzVExXYWtqWWtfd1FPalNZWnVubjF1dEUtY1BVUmRDYzROWE03UmcydHBMNGx5YllvV0N0RnJNYm9LM2p3OHZ5WmxFeDljX0lrVTFtNEtuVjFMcm5BZEtmODgxc2VqT2ZsZFFUVlNGU1lYS3U5VEZqYnd5dTlpUXh1b2MxNU9jS255NTQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T06:15:06Z",
+   "updated_at": "2026-12-26T13:27:35Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -7056,9 +7324,17 @@
     {
      "name": "SC Media",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOXzBxWkRuS3Jfd0Q0Y0l6QmJmR2xqMXFINl90aXlPeVJKQ2Fwak81YllhbTh0YnNaU0NReXFOdTVyVGR2SGZ6V2c1eTYyeTVQOEtBUVM2WWFUTmt5cnpnZzhIczBxa3BPdTE2bTBvcmNSV2lnNWw1bng1MmpoT1dCd2FxVFNtMTRvQ2ZaNUM1ZEktSl9uaFFfVk4tX0tsMEdWQnZ4ektHOWlaVVIw?oc=5"
+    },
+    {
+     "name": "Pasquale Pillitteri",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjdpUXN6ZnVSRHpfcmFISVc0VVVVM3NxaWJkS2lZSDd4eVRYQjRqbDNpSzZVTFFYUmlTSHI1ZDVNVHlxUG5LdGc4b0hKOFNnZW1GdTdwS245NmJRWmR0aXNoT0w5RXQtOXFMcHdpYlZwT2hMd2h0NmhkeWZxZjRRVWQ1QUU0Z0tScFNFd3UtWXFwZ3dDYmFNYWpR?oc=5"
+    },
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUk5XZnhmSUNpVVotUEwzYndjMTcxLURwamQzZm8xTHBiaHVNcEktMWE1RFlQLXp5LWN0T3NhZXVTQjVRU1FqemM1ZW9rRk1tcU51UXpiVFZHY2dIdWNZYV9IU0doTzczNEV2eExiRUVDWmY4V0VyMzRycU51dUxhclhlOTI3RTBRN2Z6aTlnVnlvdnpGcmFsbFkwNWEyamktR2hV?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T00:42:23Z",
+   "updated_at": "2026-12-26T13:27:35Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -7123,7 +7399,7 @@
    "reported_at": "2026-12-16T23:37:02Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Binance says breaches of five staff computers by North Korean hackers did not cause the heist; cause is under investigation.",
+   "alleged_cause": "Binance says breached staff computers did not cause the heist, which it attributes to a separate issue under investigation.",
    "attributed_to": "North Korean hackers",
    "severity": 3,
    "summary": "Binance hacked, billions in crypto stolen Mashable",
@@ -7140,9 +7416,17 @@
     {
      "name": "Crypto Briefing",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLTlDbHJjSFZBcWlXRzRReFBVSGg4MEwtX1J5N0xhTHpWYXZtWWxGamt1QzVnbTdTRHhSR2doREdKMTdhVElHeFRYNENIT2ZUS3NYeVFVWTJ4cGFVSVBUeFNKYXAyeFE3VWVQWHNDREJhZTY3WmhjSVJIU1ltdjR2aw?oc=5"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XQmE5RUNCVEsyTTNrV1hQTTBST0ZRRXE2bnREQ0tFN05wRFVHQ1FMSXJuMnIxeFhwamtWV0xLNlkxbkp5eGxIRjJ3dE9jd0prUWUyM2tFb2wtX2Q5d0JvdkxhbHBqZ3YtYWE2ZEVtT0ZWNXV1S2c?oc=5"
+    },
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JZDdOcXlEVVVTcFRUa09YRGFZdnQ5UkNKMlhEam5IU2lvNTlRSFMxaHMyaEdNU3U2eHotNUJMNWFVTkI4TWZxY0lPQWsxM2xTZUFsOFJxNmRDUQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T06:15:06Z",
+   "updated_at": "2026-12-26T13:27:35Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -39997,7 +40281,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T06:15:06Z",
+   "updated_at": "2026-12-26T13:27:35Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
