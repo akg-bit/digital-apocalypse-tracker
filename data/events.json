@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:15:20Z",
+ "generated_at": "2026-12-26T06:15:06Z",
  "events": [
   {
    "id": "36a02e544c260084",
@@ -39,7 +39,7 @@
    "category": "data_breach",
    "target": "Nexi (Italy)",
    "headline": "Hackers steal payment data in cyber incident at Italy's Nexi",
-   "started_at": "2026-12-25T16:34:07Z",
+   "started_at": "2026-12-25T00:00:00Z",
    "reported_at": "2026-12-25T16:51:44Z",
    "resolved_at": null,
    "ongoing": false,
@@ -76,9 +76,13 @@
     {
      "name": "The News International",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYnFBcWtUQ3NTUndDLWxqbnlnalNIUGMtYVBNalZIcGwxUk5Jd29STlJoeExlbE42WWZqOTIxS0U1RW9YdkxGSWRmZExjOGtsWEN1R3RGcU1GZ2lEM2RxZzFmWkFrRlo2QWhNN1VUaXNuZmQ4UU1rNHYxamhncEFROG9aQXBaLUxrM05vMXg3ZjE0TUpaQ0Z6dHBtMjRDTVFFYmpEadIBoAFBVV95cUxPZmZDdDlhcXlRYjFRTFBMekZmTTFzMkFReHJnTGk5VFZtdHh4TjBlTzVsOUtTaGw4N1JJUEo3OUxWMFg2VmtvYjNrR2FkYTlmT3kzN1pwU0lwZm5ScjNIakozOUhFbVIzZEJRSEIxazRyM0h4TXViMUJjeGpwenY3clQ5NTRpZzc4cGJ6UmR0YWRPYVQza1V0OEV5YUN1b1F3?oc=5"
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUdGd0lJMHlEZ296c2RKcUp3UGlTVUJXQ0tSNUZRVWVYaGJmMWFVLUtjWU9hYU5rZUZLVlNtMUNwMjVWUHlrUG1qdzJtQnRuNGJWOW9Pa3VULUo0R0pYLTdkVFJ1d0dPem1ZREtTWWJkSmFKZF9SUHViaDFQMkxwdkNONi0?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T00:15:20Z",
+   "updated_at": "2026-12-26T06:15:06Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -95,13 +99,13 @@
    "category": "data_breach",
    "target": "Iberia",
    "headline": "Iberia cyberattack exposes passenger data via lost luggage system",
-   "started_at": "2026-12-25T16:26:28Z",
+   "started_at": "2026-12-25T00:00:00Z",
    "reported_at": "2026-12-25T16:26:28Z",
    "resolved_at": null,
    "ongoing": false,
    "alleged_cause": "Iberia says a cyberattack exposed passengers' travel and contact details through its lost luggage system.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Iberia cyberattack exposes passenger data in lost luggage system breach Euronews.com",
    "detail": "",
    "sources": [
@@ -112,17 +116,21 @@
     {
      "name": "Euro Weekly News",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2pweUxoQURtaDQxVURTeTB2Z01ja2pNSXVmZ05USzhyTEUtaklwTFJ6TERSLXhPenpKSHJnOGRyWEt1Vjg4Y3EzMlU5ZDVSeU04WlY5RDJoVXB5UHhfcDhENTlrOGdrSi1CUjJqOXgxekctbjhGMk10c21mWmNfRjJFaC1RRC1ncnZfdVNmUm9EN2ktenQ4SXlncWthRXdwdWhqdEJkRUVVNGZ4OGZWSjFucVp0M1Mz?oc=5"
+    },
+    {
+     "name": "International Business Times",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDM0cxX3NEUXdnSzA2OWR5X0dTcmlLbWhpZFZnVEZIeUVvWnBoSWl4N3VDd2lmNjl3TVhtWkFweE5fbXp4ZFdKWjdLcVlxVUJBT2d4Q1ZucXJEcWNmM0hYWjY5T0c3MHI5N1Zz?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T00:15:20Z",
+   "updated_at": "2026-12-26T06:15:06Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -163,30 +171,38 @@
    "category": "ransomware",
    "target": "Rajasthan state government",
    "headline": "Rajasthan shuts over 100 government websites amid ransomware attack",
-   "started_at": "2026-12-25T13:34:53Z",
+   "started_at": "2026-12-25T00:00:00Z",
    "reported_at": "2026-12-25T13:34:53Z",
    "resolved_at": null,
    "ongoing": false,
    "alleged_cause": "Suspected ransomware attack; the state shut over 100 government websites and the cause is not yet confirmed.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Rajasthan shuts over 100 govt websites amid suspected ransomware attack ET Government",
    "detail": "",
    "sources": [
     {
      "name": "ET Government",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZlc5N3FtSEhLZFR0d1pxVTQ4dUljN1lQYTliVDBxVjRoVEdCcExjM2xLa19XbmpSaVZZQjRUd091VXpNMFpWMGFZQnhJd0ZLM2dTNDg2Y01qN215N0Vnd1d4cXl6bUFUUjluS1VwQmY4MlFuS3JWbExzWWZPUUJIdEJlWTM0WmhzNWMzcE0wRGVGLWdKU1VJNkdqUFNZYWFwbldDMU8xaEVIVEZSZ1M2QUhyWUdadVhFUkUyTC1qN3BTNkcwZDNTUjhXbFVMZ1k1OTN3RWJGQmJVQ1VneWNsaNIB5gFBVV95cUxQbUF4ZUM0c0VYX29OcmJ0aTVBbmtVWk5BMVhsLVpqS3EyMG95MnJRMDJBazdjeXdUY215ZkhmdVp0WGVmc0tkOFZKeUdrdWtIa1lXeXpZRmUyZzRGZ3ZEdzZPVEJFczBub0J1Rk1Wa3BpS19CZ0FfN25pdUNjNm1wdnJKNXhLU0Fqc3JRYkZDbktOLXpubVNZWE5yeThCN2RwSUNDNGdCUkdlV3JqdEtpSkU5RmFQQm5SU0c5Z19EcEhlb3J5bk5jY1lQQno4YnBySjFiaUdCTEVYYk1qOVlKX1U0TjZGQQ?oc=5"
+    },
+    {
+     "name": "cfo.economictimes.indiatimes.com",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcEduVTdNTjRiYWJCa1FnNDhkOUc0c0pEdlZOWmM3Um82OS1neGkxVDhMN1VOTTF0akVaM3cwMHFHalQtbFBURzJ4UkxBTHR5MG1ySndwR1BmV1hyak9zSW52ZDFvRjhqUURMbDVFcUFfazlXTnFzbVJFRG1PTzlXd1JsNlBjQ0Y3R2RvcW1Bb2F3dW04OFFUcnRNYkFudjVPWHVYNDVWRnR0OEtIOGw5U3RyMWQ3bVBNVzZXcDhwVWZ0YnhBbGFZMUNvNUtMZW5TS0dhcdIB2gFBVV95cUxOUjhwa0RuRThHUVBsLW5VZzhNQm5VVVdQMEJrMUJwUmpIUzdhMGptQUJlNl9sOGhNLWZ3UnU3OTlqUWx5REhHWlVwNXdlaDZWRkpJWlZkcC0tQk8xNGVSQ3A4Tm5JUzctbTBmY1dEbElnNWJfaFJCUHdTaXBDUlRwOTB4dzVYeU1HZll2UUxWN1BaYXhKVjh6YmhkSWpDWmVqamxKaVp3aGN0NTlKY2ZiREkwVTNxVGdxcFZaSGxIN0djVVV2RS01QjhKaUhLX0NFMjJGVDZkY0J0Zw?oc=5"
+    },
+    {
+     "name": "NDTV Profit",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS1RNS3pxYmNNaDZDRnRBWWpaeHJyUWN6RnVSdTlyRDU2YlloemJseENPeEhhYng0R3B1WVdVbGJKajBuU1JMdkJMMGtaR0VJc3VZNTFLYnhwNDluTVhLSTZCdlNJSkdKeEE3bnctQVJhdHZNaGNwSndxc1djLUVaVkd0R2hmd2JpYXlwMUs5SmV4bXVQWUxVY2h5NHBQNnNvcHVjcHVnOExkVVlvRXYyNlJRSlVzYWtmSVFzNFN3clJTR1h4?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T14:44:15Z",
+   "updated_at": "2026-12-26T06:15:06Z",
    "scores": {
     "reach": 2,
-    "criticality": 2,
+    "criticality": 3,
     "impact": 2,
-    "duration": 1,
-    "coverage": 1
+    "duration": 2,
+    "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 11,
    "severity_note": ""
   },
   {
@@ -275,6 +291,46 @@
     "coverage": 2
    },
    "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "e3af4df4a0236118",
+   "key": "news:klm-employee-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "KLM",
+   "headline": "Hackers steal KLM employees' personal information in data breach",
+   "started_at": "2026-12-25T00:00:00Z",
+   "reported_at": "2026-12-25T11:30:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Personal data of KLM staff was stolen in an attack; the method is not described in the article.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Hackers steal KLM employees' personal information in data breach NL Times",
+   "detail": "",
+   "sources": [
+    {
+     "name": "NL Times",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2tRT1o1WHdwU1RBUGxmUVRfRFVuYVBkcVJzbmo2RW1PRlBaNVBaX2NYajIzQjZzMXVTUWd6U0NJQm5UV1Fjd2hsVW51WU5jUmNYNzdLTEk5a19KSkRQaUxrSThpOGg4Z2R6UFd3M3psX2pSZjdWY2lmQk1ieHZxU1Vkb2h0X2lISkl5MFV1U3BzUzJi?oc=5"
+    },
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb3N4alM1T3FTNXpHTXZvd01IVERQZVFwZnpfWktwZ1QtQUtOX1J3b2tuQTdzUG5pVUhXTHhtaTg5M1Jkc0ZGVXoyODBnbE1xZ1JyZXdJRnFoVWRpa2VLTGlyRFhnRXpLTXBBM3VidmFKX01BTW9DUFBpVUZnVnBhX3FB?oc=5"
+    },
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRDFFZDVtLXNCVzBtUEk3UGQ1cUdDX01VLVp1aGFxakpnSThKTnlWYVVDVEk2UkhYSlRXd2pSUFFGd29ONjZoZXNkSnlCNjdZREZUallKeHBfMDBiQlZEbVhjY2xBbnJjZzJCNm9YYWlteVFvNXhuNTVHM0lNd01TZGdNSFFMeGdISk91WHRiWnlGcHM3MkU3TzRSQzl3SDI2RnFUWTl5QzMwY0NhdFE?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-26T06:15:06Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 7,
    "severity_note": ""
   },
   {
@@ -612,9 +668,25 @@
     {
      "name": "The Standard (HK)",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSDJEeTRMSVo2X1dmUkZyVjhLMjZmVzBxcFZTZ2w2YlB0TC16Ry1ZN2txY0ZkMVJ1VTFFb3pFNTBMUU9RTDBoTE9laXhTX0pKRWw1aDEzV0k2WWxEWFQ1QVdfQXpqRWhmU1NFUWdBUXFSa0ZWNnZjTjQwYVNWamluVFVLMW9ydlJqX3VzVUlOZV9sYVZfeGZEMFZQNmFLLWNmNGZBWVdGUlNnaDdwWjMtbkFGdkRNWS1BZk1sdXAtMEdOMWFUS2t3?oc=5"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5tZEhDdlJqdmY2SGNleWx3WUVHMTFrWWxfeWd0bnIzZlA0NmFlcGxxTUYyTHNrbG83N2ZpcWJoNHFGWUJ2TG1xY3FTYnF4aU1BWjFwakNBTUpSOE90d1VJdU5MTVhqOEEwNTd0SS02ZEFBVXVzazZoYm5kTnc?oc=5"
+    },
+    {
+     "name": "BusinessToday Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPYVd0X3NrUUJZZUFkcmQ1QTg4dDJJLVA3bVh5c3NublBBRUJDU2d3eDNjMDk1cXZaVzRpTmJReElvdzhSNGc5Z3dpY3NiY0dhYjVLVm5tTDJyd1pWeUdyUUlOYWxSWHQtbVlFdUhORUw4U3loTGJLWFZkVGNhYkNTWUtnYmdlWU1IWldnZWQzY3ZldTJRUXhQcDFuc2VjS0hNaDBvM0c2S21QTEg0bnhYYnRZWG1SejdYMVFmVkVzNWNCbFBrV19ZUlI2UExMMXBFd0FWY0E2WHUwMFlDa1pXTG1sZUVwUHVIX0lWLXZLZ1Nuc3FQVHpWUk5jV1R3SHVWWFB2ZzB4dG9femNuaEJJYlE5WG1hQUk0aTRQQ3ljcjZESW9kYURPTFNUQVVScGdIMlB4cjlLQ1k?oc=5"
+    },
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0o1RW1PdGRwbHlTdUZuZEtmWnpaRUo1TElGeFFaXzFuczhyOHZPbmZKQVJiVUMtXzQ5TWhJeGZlT2FmZ2RCMHU5RU9ENEpxMjFibjVwODdvWnZiWWNRS1RHbzFFZkI2blFXLXZoMGlFNHExdXBLS091OVlfa0Z1UnI2Z3pscVlSaks3Ug?oc=5"
+    },
+    {
+     "name": "Qazinform",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUJiUG16Ri15R0VxNkFuQ2dPZlU2c1NlS1B4a2Rfb0ZidWpvMWdPbXZheTRzN05EaWJ1M0JjYlVhSDVtdDJlRTNVWWJQWm81X0NRS0djQTFMUmlaWFBzcmVDc0F5clluZi1TVUt3a2RmeTI4aVBGLWRkMXU3SHZYeGxzb0NvOWgyWGlscENTU3VlTkRDNVRJTWE5a9IBmwFBVV95cUxNMVRma1hLcG5OOTFqZGNWMVZhNmNhOFRWRk5UNThFdGo0UWVfOU05R0xDRkcyc19wN1BBaUZ2WG1CT2I1d0lsSHdKajNwR2Y3b0RQZjF4dlpqa3JkUVZ5Y0ZNZkFYMU5QbktuNGZMcG1FTG5OaXFyNnF6LXZOdEQ3d2lKLVkxdzVWQ0lrcjdVYkRIUGZBanJvc3Z4VQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T20:16:14Z",
+   "updated_at": "2026-12-26T06:15:06Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -748,9 +820,13 @@
     {
      "name": "SecurityWeek",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR2pOV2dxN01xN3B5VV9DdlhlVzhmdlE5eFY3WW5KMk80Umt6NlNsRVdCd1pQUGVVMUFXd3FIUkFULTgwck1GbnBDUnZHVEpqXzlOTjdaSXczczAyVzVRaUZUY01lSHQ4cUZFbGF1MWoyc05RcHczZ1JmUGJqdzhOZ1Z6QUZxTUYxNEVNZThXWUJ3dmvSAZgBQVVfeXFMTVJhM3pfdG5PWjJKd0t5NjNMYnI2V2lwVGZCcW1mbFhadmwwQmtLdEQzaXdhV2lKUFJOMFJGdzZ0Y2drYjVYTFVWTThPdXZoMDVtQ2paRTVLUmlLLTJmVVNaOGVIaXdzNjl3TG1Zajl5aVo3QWdTQjIyNDJ5aldCWUNwQ2lKSUxXMXRCMURFN2VzOXhNNXpPU2Y?oc=5"
+    },
+    {
+     "name": "Aju Press",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBORHFtWkZFaTR0Sl9WNHpMMXlIRHlMN2FibzhSdTRJVmljTENvRTR0S0tiaW0wbHE2ZzhQblQ2dHJ2Z2VMTThzMUdJSlZ2NlFuX0NhcDBGbzJuT2M?oc=5"
     }
    ],
-   "updated_at": "2026-12-24T14:57:26Z",
+   "updated_at": "2026-12-26T06:15:06Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -1116,17 +1192,21 @@
     {
      "name": "RFI",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeW5XUC1waDAzWlFmNEgwM1JFM3dBenhTdFlCRHBvZWFuNlhhRHVkUnlOVXVRSXhUY2tEbmJvSTdsT1hfZFlyWGNvdUVHcXFENnJRWkIyT2VDazVlZVlmSGJPVHRsTHFIdWZ2MDZfeVBjdkFKU3RHeVlFSnRsdXBneWpTRURaWktLRWJCblZHbTJibWRXR01nTGpxSm82aC1vTkJfR0JBRzBrcEhNa0lmVw?oc=5"
+    },
+    {
+     "name": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUVBXY2tlZ1pSZ1BQZ2RVS0NCLUJob3lXX01jU3RycnJiS2YtM0RwYmM4aVd0eWMxVEoyNlgtUklNbDhWNXcxckZ5M0NabkVraHFpZklhaEpPLWpyYmxKcUlCbzk5S0ZzVzFfTW5Id2ZfaFhqZVZieEowTFBrcEQ1YlNadENmbHp2?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T20:16:14Z",
+   "updated_at": "2026-12-26T06:15:06Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
-    "impact": 2,
+    "impact": 3,
     "duration": 1,
     "coverage": 2
    },
-   "score_total": 10,
+   "score_total": 11,
    "severity_note": ""
   },
   {
@@ -1492,9 +1572,13 @@
     {
      "name": "Beinsure",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmRDN5cjhSVmNmcTVLS19EdXBvYVRyMGNhMFdmOWUwVzJDRUJRZGVmeXF0ZDU5MTdzTk1rOVpYcGxnVUJ6TkR3c3ZHNmc5Q2NtRktSMkJTZ2VLYmhCbThfem45emRrUEhXUnl6MkE5cmwxVG9kcV9iTkVNb2s?oc=5"
+    },
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTFJBcUptYmRhbzdvbjFGYnE2bG9mTlBkQ3BlRzFTdWw1b1lTZGJ1MWpsMGJ5MW5PdEZia0JuWU1UMW9CeUlsd2tQbnQybzJpdy16OXlRR19GeENmdkV0U25FVDJJam1fMjZFRDF6WjlZRGQ3QU9aVV91VHotTEVCV2hUOGo?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T00:15:20Z",
+   "updated_at": "2026-12-26T06:15:06Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -3440,9 +3524,13 @@
     {
      "name": "Positively Osceola",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZGhnQXpGSndwUElVNjI4UlVMQzRMN3ZnZm82MkNaTldzZGFJOWI1aXFDVnpldERFRkNzUUY5QnV0R2Q3elRpSVlmc2tpbVZjOVdxNG02SDNqS2RTVWRhUnp6T01qTDhJVVA0NFQ2djlBNDB5M2p4YUlaajhyNjU1OVNQMWN3dkIxZ0RWUzBjMTd4cnc2QTM2Q2lBZ0VTQWFqeEEzOUVvQUczcTZDSUVOZzdjU1daTzI2LUIzMTh4TVcyU2w3RnFFN3pxbmZXTV9KS21icA?oc=5"
+    },
+    {
+     "name": "FOX 35 Orlando",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSEsyWHY3NlJiTFhRQnJLWTE3c0JIajlRZ3B6bG16U1pnNnMxcm1DbWJpaEV4eG5fN0QwMVFZYTFNbDhwSkt3cFgyWTlqT01aOWFFT1U5S0ZnY2FhNUZrRUtEaC01ZEJlRHVQLUpCMFd0OEVrLTJFNzczSEp0b3liWlRnbFJLT1hSRWFwMlI1RDFGNURJVzhBdUlNQUtxd0FfMUlDNkxZb9IBrAFBVV95cUxNLU1XcEtMX0R6SXF1Y19NZllzVEhybTJvZElwTGVTaUJyWDFDSmxOQ2NkcUd2VExtcVhrX0RBS1lXdms4UDFlTmo2d1lNTlBGWFRpMXlNVzVvS1FZakNwNk1UUnp0a2JtVmJRVFdLWm05SGRxcDJjRmR0WTJpX3RTTG5iQkNNaVdwcmJ1b0NsaFRjR1paUWp4WkM3eldMSHhHSHpFcHh5eE1iVDEt?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T00:15:20Z",
+   "updated_at": "2026-12-26T06:15:06Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -7031,12 +7119,12 @@
    "category": "cyberattack",
    "target": "Binance (crypto exchange)",
    "headline": "Binance hacked, billions in crypto stolen",
-   "started_at": "2026-12-16T23:37:02Z",
+   "started_at": "2026-12-16T00:00:00Z",
    "reported_at": "2026-12-16T23:37:02Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Hackers reportedly drew borrowing on Aave after the theft; method under investigation.",
-   "attributed_to": null,
+   "alleged_cause": "Binance says breaches of five staff computers by North Korean hackers did not cause the heist; cause is under investigation.",
+   "attributed_to": "North Korean hackers",
    "severity": 3,
    "summary": "Binance hacked, billions in crypto stolen Mashable",
    "detail": "",
@@ -7048,17 +7136,21 @@
     {
      "name": "unchainedcrypto.com",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFFrSUJYMzVpanZaOTAyaDFiQ1hMVy1TaFNJY1hWZ3dzN0xobWdjUlpVRWdrZU9Yck83dmhMWFVqVzZnSTBKYk5NVXVyTGlYMkxMb0FLSEtQb05jSUM1MDJJSV9ONERLeDFDQWkyM0tWZWdRbzc3T3BRXzBoRU9TNHE3Z3JZbmFqSDdPR3hsUWRuVjZmM2dPV2NUTldXTzFnQ3pQcno2UEFZa2lSSjl4YXZ3?oc=5"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLTlDbHJjSFZBcWlXRzRReFBVSGg4MEwtX1J5N0xhTHpWYXZtWWxGamt1QzVnbTdTRHhSR2doREdKMTdhVElHeFRYNENIT2ZUS3NYeVFVWTJ4cGFVSVBUeFNKYXAyeFE3VWVQWHNDREJhZTY3WmhjSVJIU1ltdjR2aw?oc=5"
     }
    ],
-   "updated_at": "2026-12-24T14:57:26Z",
+   "updated_at": "2026-12-26T06:15:06Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -8008,9 +8100,13 @@
     {
      "name": "Big News Network.com",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUgyeG4xS1o5WGxOeGNzbUVlWGg4a0JkNlJiRlEwaGVhNmttZHc3akVST2pwRnpDaVhnR2w4OG9qaWxidHZwSVc5b0czc2U2cGpRc2ZsQl9oNXRMVlBJNmE2eENVdVFMR2p5NHRvNkhSOWNNSWp1U05tUXVYQTg3OHdYNEk4enhmeDZfUlo5Nl9rSW9YUlAyY2VRaXllLVM4V2tjVlgyVzB2X3Fs?oc=5"
+    },
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRi1ZQ3E2NFVZUG5PLURiQmZYanNFQ2hNcUpfLVVjUGZrRzUwTDlqY25Wb0JXNWQ2U0J2d0pidWZSUHU3Q0pVemFiN1c1NHkySVNCaXlOYkg3dW1fX2RENVlBLVVhQXZJU09wZWllMHVJWEk5dFpyX3I3dVhqd0FrM0lTenU4R1lnaDhOZFpuNzdjMmpUV3BMSkhjTnhfRUZQRVZJQmtvWlZJSnF3UFU5Njh1SzhNUG9WTkxkWFRVczc4U3BEV3hOR25zRFZQRHVoXzlmRzd5Z1JBY2ZOaW90djd0NWlqTnZOek52RjlPR0w2c2tI?oc=5"
     }
    ],
-   "updated_at": "2026-12-22T15:48:00Z",
+   "updated_at": "2026-12-26T06:15:06Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -39901,7 +39997,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T00:15:20Z",
+   "updated_at": "2026-12-26T06:15:06Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
