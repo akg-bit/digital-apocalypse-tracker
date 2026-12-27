@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:38:31Z",
+ "generated_at": "2026-12-27T23:20:06Z",
  "events": [
   {
    "id": "6e2aa7d864127e69",
@@ -216,9 +216,45 @@
     {
      "name": "Arageek",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2N2WGhqaGNMTXNOdWVZRFFYZUpxeUs5d01xR3B0QzV0YlFaa1JURXFMczdfSUR3cndiQU5Ia2FUb1J6M2FsMUNyaXdSSllEMTlWMEktLUtyb0I2LU50alhmNzZDVVhrUHhTazJ2LUUzUVpXcTFJb1pPNnQyU0ltZ0VPM0NXYlZ0blFFcXJjUVRGYlhKc1pIVmF0SFNQYXFQQjVXTVBGLXJSUQ?oc=5"
+    },
+    {
+     "name": "ISPreview UK",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRjhscVVPNzRXbUJ4ZC16d1pQUVM4Mjk0WWFSaW9GS0Q3RWNIUFZxSjF1MUpvendPdzRXR0ZPeTVPODN6TTZXWTcwN3N1RDJHbXNwTWQyZUU2Rnp6SUpVRDRKT2w1ZmplMlFDY1p3clh4RTRJV0MxSW5WV1VKQzRlSTdNcW1kZjdSQzVBSEFMeEVIQ09Gd3RKZW81UWZ1QlhrV2FUZ0NfYWcwRURZ?oc=5"
+    },
+    {
+     "name": "Toronto Star",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQV0s2Z3FZZ2NvdXhyZTIwcEtOUXRRZHUxV1I2eHJSdkoyNUkxcmFNTk85VFU0S3NnSWFQZkpIRl9qcEhhbXVRRzZ3UnRPcmRyQ3JpRmc1TDFRNGdnRXdHNXJZX2l0NDN4Z2dDUWV4YXZxcHEyaEh4cjhNaVBvMGJLNjZaMm1TaHpvU1lOemtBanprdXVQSmFmeDhBUnh5MEpKYUY4OTliMkp6YTBISklmNDAtYU05Nm11Sk5sM1pGdXdQQmRZMjdBd0l2bGVjcmNrNGFidTVMdGtTYjRKT1NSR19tbnNxYzVpbkZIcXBEX1FaWUxHcXZnOFVBOEJnWkhCQVU3ag?oc=5"
+    },
+    {
+     "name": "Yahoo News UK",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYmxGTVBpWHJoS3R2c0ZXendLRXBIR2ZLNUhZcEVnNHFxOHBVRm16bEp2dlZMU3J5M295czFNUmZ5NmxNdklnNUt5RFZhalF4clBERW5peHUzc3IyX3JQMnpkUS1naFRYcVF5Z0NNZXp2b1hRMks1TW92Y2RMTmM?oc=5"
+    },
+    {
+     "name": "Oskaloosa Herald",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMlRjZ3VQUjBidjFJUl9keGpKUzhYNnVSYnVjVUw1UlpPSXB1eWZtUkdwS0wxalVEbDZYZFc2cmpBSF9GbS02NGVLZGFmOU01VUJoLWRlT0ZZdU50NU5JMFhSQlRSZGZHZ1FBbHV1MGx1QVpBdGhOam9DY2lCR29tU1JpNjRVMkV6RVdaa1hvRTdGWUc0aU0yNldvWjByUUZWdXJuZ1FMMEtHblVESlpzOXJ2RllZWE5IYkVvUGlrSUJVSFBaa2daaHZ4WmxXbTR5ckdYN2tsY0xIMjZsSHdEeXo0clhJMjQ4eTFfLXkyLUtsQ3lVa1VYVXI1WFN5dTBzWVVuaU84MA?oc=5"
+    },
+    {
+     "name": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZDNUU0o1cWM1akQtc3FoMEV5WFljRWl1V09RWWotaFAzSUxaLW9jZ3E2NmEzdUpkc1RpQ0lWbVNNN0tabjNLUlI2ZVZuTUxHeFUwYUV6ZWNlWjN0M1FhQklEOVp1UDdYMS12TmJFMzJPQWNvUGIwM1JLeEVMbGUwUUpfX3lmbWlwSmc?oc=5"
+    },
+    {
+     "name": "Garowe Online",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUHcwMUxpRFBQR0FIb2VBcTdYaERPZnBBTUtLSHBKNC0xYmJJam5YLWFDZWJnUl9vX05sdm9DVU5LVHRkMFJ2cGVmTUV3a3cxd3RVekNqaFRPM1c4VnBldzhEVC1vX3BtbDNZN2RMYkdoRUFsSk1kTHZ1eE91V3pJSWhqV21qUUtxYWd0Y0JNRnR6VV9RWjRRdmtvbWlwdFZqbnR3THYzSWVzRGt2dUlWQkxvN0NFYlZUT0lWUFhIMFZkQ1ZoRF8tSThsMVdCQQ?oc=5"
+    },
+    {
+     "name": "mediasat.info",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaE5nWndxZjY0Z0cxODhEcTFiQTEtRmNEdWYtR2RpM0FleUs5XzhqZ0l3a3E5ME5JZWNaOHEtanpuWXU3bk5BZnVnbDQ2ckZjZVN6Z2laREFVdFY2S1JvLXNBSHoxS25BRDZBRFhXQ2g4Z3JlbzZWRVJTZDVTRmNQRmpLc1hKMU5xRnhKZjA1eXJqQ2ZRT2k2NVhNZXE?oc=5"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHhmdVdQMncyeFdvQVVERFpLWURCc3R5VFA1NlRvTG0xSlA0M29uendRYnBIYzN4N0xvR0NaRXlNTEFQT1RUT0N6bmZoTnpLNW83VjNkTWtTcUdsWDg4cVF1TTI4N19TTDUtcURyRWppN1Btb1U3Y2xBZ0lhYlZ1WHVpdVdLdXNzSC1EX1cwZlRMSWR4WWs4X2JmeXRMQTVhemZkQmMySUFHUdIBrwFBVV95cUxORnJUSUI4QXZ0WTNzMjBMbThtWUhuR0VCMnZHM1pndW9jYWpwYXh1eWxBeGZJdndVc0w3ZXlhQlpfTW5uUDFvU3lIa0c3VXFtN2lqLXJpYmFvNVN1VFpLU1B3Ynd3OEYtTVNYVFgzMnUtY1o5emtRaXdtZ1NCYU1VQWo3YlhMSTVleDI3Wnd2a1ZsbzlVQXlaalFVMWFneV9UTk94VXBPTWpmbzZZZkxN?oc=5"
+    },
+    {
+     "name": "Digital Trends",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR3UwalpNMHlQMzlsWjVUMFZEUFE2SF9Qc2V0X1NURXdSWmZYVEtRenJnMjM2RnJiOHUzN0FkbDNlcnNsXzRUaFQ1MHBhTmhVX3ZhRC1FOU5CZlBxRTBCLVByWHhtWUZsSUVkeUlJU01OVDUtYWdaYURZQ1pfck80b1czVHhqUXl2dF9ub3Nwaw?oc=5"
     }
    ],
-   "updated_at": "2026-12-27T19:38:31Z",
+   "updated_at": "2026-12-27T23:20:06Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -235,11 +271,11 @@
    "category": "outage",
    "target": "X social media platform, worldwide",
    "headline": "X suffers global outage, users report access problems",
-   "started_at": "2026-12-27T13:16:06Z",
+   "started_at": "2026-12-27T00:00:00Z",
    "reported_at": "2026-12-27T13:16:06Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Users report widespread access problems; the cause is under investigation.",
+   "alleged_cause": "No cause is given; users reported access problems and the cause is under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "X suffers global outage, users report access problems Vanguard News",
@@ -248,9 +284,13 @@
     {
      "name": "Vanguard News",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUG12S05sZ085TnpUZURmZUNsMG5GbVhzYzlTZFo2N2UydEFQbFdySVFheTZoT1FudEp5WE5pOVg0amRoZVAyZGhlM0h3NzRSNHZSY2ZtUFNZdzB4djlmT3k1RkNIa0R3dE9WX1VZR1c2VHpZVXhpOGkwdWxDSVBlODdHbUZNN0lKT0FyNWs0ZFVhR0U?oc=5"
+    },
+    {
+     "name": "The Eagle Online",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb1Z1aEZGQ1pYbnRmTjFkSkdVYVg3enVkcWxTUzFrQ1U3U3VUb3hzcV9HZGVsLVY5SS1hTl83OG5rSmZhU1JqaTlfUHlpWUQxZzFCcU9zZG8wWVpKZlA4QWRhRmtFeVR4cWdSNlppaGJmSjIzRDVoemR5dm5IM2NObGUwMHhPdFU1aXA0?oc=5"
     }
    ],
-   "updated_at": "2026-12-27T14:55:35Z",
+   "updated_at": "2026-12-27T23:20:06Z",
    "scores": {
     "reach": 3,
     "criticality": 1,
@@ -288,9 +328,17 @@
     {
      "name": "TRT World",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XRDl0TnZrOHc2d21KV0kxZUlLNURtZjhHYnpmNl9nTnpjamF3SzNIMk9rYk9GWnI1ckt5VnN6ckYtS3dNUzctVG0tY2pvbHZiSTZVWjZoaFY?oc=5"
+    },
+    {
+     "name": "The University of Manchester",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONHRLQ3QxNHNHNGd0QzdPb0lVWDNzaDVDaVdtWjRBVEg4c0tMZzZBckpJMU5Ea2ZxTTZBZk1ZZXRzRTN2V0NSRDFHVFhydWxaRVZUWllTRW8ycGpFSDNKZnpUam1TbDZTay1HaEp4NWg5Y2NMMlE3UXJZTktmX3g3TlNNbFMwQkZhdjlZ0gGQAUFVX3lxTE1vT3h1NXluVWV3MnJweUlKT1ZhZHBnTC1xeHFhU1hQN0tJaDNJa3JRbWxqRmF5cE1lVS1iMVBMaFdlc0QzNFY1VmRqZE9UMmdrenBLUnl6MWlEZGhYdDhQRWt0ZXJVU1V6blNVclJaaEpjOXZLbzdYeGQyZXh5MjZIV29Sc0N2YkJkSXVYMVEwQw?oc=5"
+    },
+    {
+     "name": "www.marketscreener.com",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRVFsQnFiR1lDUnpiTVZWbDRXRW9LWDVqM1drVWhZTjYxVVlkOThkZ2JDblBIZkp4dVBQb01mNTNGTHM3NFZDUEJHeURDa2ZEbDR5Y21Na0gzZ19yUVNqTkdoNC1TenpzWHY0dHktRWowTUJzOXBXM2o3cmVQX3JjU2hVaExNRUNVc2lWdG51N0wwaXVRWkZNYzNIWHdKWjR3SWdWTzVuc2c3eXg2S2Fsbnh2djA?oc=5"
     }
    ],
-   "updated_at": "2026-12-27T19:38:31Z",
+   "updated_at": "2026-12-27T23:20:06Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -428,9 +476,17 @@
     {
      "name": "Türkiye Today",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWms2UE5uOEtiWndWZmFFSzdFd3pvNE5jMlNjWVpZQ0F2emVhcklRWFU2MTNYYnFrTlIzR2xsMzdnNE02Q1lBQU1UTnQ0Vi1iVUZWTUI0Y1pNVEkwc2QyMHhlVF82c2hFU1ROYi1xcUVhNXluOGpIRkx4bm5mYUFTMFdCS0dTRUFlTWlkamxaMTUydHRUS0RwTWw0ejNMem9rMnFZZG1IQnpvNWJ2TnlMb3pKQ24ySmtPcHdXUjBrajM2enlqSGc?oc=5"
+    },
+    {
+     "name": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV3JFMVdOcnZjN0pFekx2ekNEZ0xLcTV3OVVxSnBfYWRBVGREYkdCMTQzdl92eGhvQ3JrRU43dEpzSVdvU0RUSDhQMS1iZXFXYzU3cTNFZWVzUHAwRnlNWFRqUFJhNzYzYjYtcmNjQmRrblFmeW1SRWh1U1JQTll4cXZFZkZGTU5oYnd5M2p3RXFLeEM2cXNwSE1CX2laMmhUcFZTZEhENlhPUHp6TlNaQUxFLTJ3RWdBR25Ga1JTdUpHM1VsZW95RWxsTXJkTkdMWEpPVG4zdzgtU3V2V1VwTFVveUhBa1BnMGc?oc=5"
+    },
+    {
+     "name": "SiliconANGLE",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2dEcFZHbXdtREp6bVZfQmhNRWxsZDZTUnVMODFVb1JYRE1QeWJIU2E5cV9UTFBYbGpiTXBYOGo5ODd5c1IxX3BwVFBSYnNsemF0MnFuOXVxdTZCS2RuZkVmS2lGckFlb3hTTWlVeVM4S2VuT0w3ekdQcE1LRTBLQjkyZ3dXWGUtMERLLXdtQUEzT1EwaHBlZmFzMHA1UFgwS2lUWE9wTnRudw?oc=5"
     }
    ],
-   "updated_at": "2026-12-27T19:38:31Z",
+   "updated_at": "2026-12-27T23:20:06Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -704,9 +760,17 @@
     {
      "name": "Hacked.com",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SSFFMMWhnQTQ3Zk5HUVRIcGF3bENSY3FOX1ZOZ21wMVNUaTB3OEwtS3lDb2FPOUtCTjBlX0VFdV9hcDNQNUw5X3RlcElRdXpLbHhWTUJobXlCajI3REhyZ1NaRUpoWEpCSGpDa2czWmZ5cnBSaTg4cVg5OA?oc=5"
+    },
+    {
+     "name": "DysruptionHub",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RWmVlNEl1bHF6SHZtQ0RLOUV2RUJMQUstb0thMGEtamhSY01aZE1NV0VXX3JGV1dVdFJpejhZTnl5WjU2SUtGamVvM0FlTzlZdGlwcjdpOThQU0NYMThONUZXeFpXc3g3dENhN2hObkhuU1E?oc=5"
+    },
+    {
+     "name": "Escudo Digital",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbGdlbEg0TFpnVkQ3NUNubzhBQVNoN1Q1bEZWZ1lPbEtlNkcxdEx2eFhlb3E3NWhtLUczZ2ZQaHJFSWRWVjBlTjQyVVNUcnhMdTJiRzY3UGNZMEdVZDE1TmJJWnhqbW1ydzY5YUVkVUtyUWR6ZzEyanprVVJmR2dDbFY2Mk9rdVhXZDdmZjl6dDkxSThjT0dxcHIyNEJweTlHak8xN2lDODJuSHRqMnRpeEhTVlFFV24wQjR2VnN4aEVMNHJsSVp1YnV6THd0bWhUdHEzWGtHM0Y1QnFiS1E?oc=5"
     }
    ],
-   "updated_at": "2026-12-27T14:55:35Z",
+   "updated_at": "2026-12-27T23:20:06Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -863,7 +927,7 @@
    "reported_at": "2026-12-26T07:45:29Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The cause of the Christmas outage has not been publicly detailed and is under investigation.",
+   "alleged_cause": "PointClickCare says a Christmas outage disrupted its systems; cause under investigation.",
    "attributed_to": null,
    "severity": 4,
    "summary": "PointClickCare Christmas outage hit medication records Hacked.com",
@@ -884,17 +948,25 @@
     {
      "name": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaHFaLTRTWFUzcU80a3NtS1BQaWRjV2JaUm1FSkVRQnlsVUdpc2VGUjBjdm5EUFM5a29nRldaZzFpcHY3TEpCdDBpaVludFp3OEF1WWk4VW52bE9ZblhzTGw1UDFGaFdremxoY053dXlpSUZfSFV6Qnh4UUpCbUdvc3g0bk9qMS1ZZXFST2w1ZW9nLVFlMDZOcVo2QWItS0pIb3BJUk1samhpY3pJQ3hnbA?oc=5"
+    },
+    {
+     "name": "WNYT.com",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHZQeUpsSGxzM1o1RC11X2k1LVFuYkQ3RDVmdWlnTlctZXRLc0k3TzhmYVdTaW5rM29hYTZ4MjVkaUFFX19tMnAxQy1QZ2dCMXpNVEN1azBidG5qaXVURVd2THR4SEt6UjVZSmJlV0RwTDdxZHF5dlB4MFE3QTN3aVhJOEJRUlFRcUFGblFHdmY4czBZ?oc=5"
+    },
+    {
+     "name": "cedarnews.net",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE5pYTFvbUU0Q0VoU0pRSnpOMGtBNTd2cU9XbDRiaS1NeFIwVko0S3FyMmxZNmh6Zk9DemRJeEJYck85Z0U1dzVFWDU4OWlCR1hRX0NjSFNFRDJtV0h5ZFExQ0ZlX0xlVjIwSWgtQ2RTMlFGdmozUld4XzNhb0xTTlhRNXJkX0hzTDltelNVYk14a0QzckpSTVlXVEdvalE?oc=5"
     }
    ],
-   "updated_at": "2026-12-26T22:08:08Z",
+   "updated_at": "2026-12-27T23:20:06Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
     "impact": 2,
     "duration": 2,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 10,
+   "score_total": 11,
    "severity_note": ""
   },
   {
@@ -1773,7 +1845,7 @@
    "ongoing": false,
    "alleged_cause": "The bank says it suspended internet banking, mobile banking and QR payments after cyberattack attempts.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Bank of India Suspends Fund Transfers After Detecting Attempted Cyberattack TradingView",
    "detail": "",
    "sources": [
@@ -1808,17 +1880,25 @@
     {
      "name": "GreekReporter.com",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX2s0aFNHTEFFYTZ6NjVnTUxqRlpHeERyZkMxVG15dVFUZ3BsODBJTmduUDVCODNMbF9KeWExWXMtOFYxMW9yUVd0RmZ2VHoxWXFpcHlXTXRxUEVwdFlMZUVsalZoRkhVOVZLZDREVzZVQjVsaS1fUmVKb2YyZTNYVEtCaTZJZw?oc=5"
+    },
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56c29qMXFVSVBJNGNXQWgxdnFGc193QURzSmdJZXhqamlkTzhCNEtGNlc5QV93RDZ3aE1RV2RDNjN1OVpwOUZ2OEhsN0E2X2tYY0NzbWt1eV9UQQ?oc=5"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeWVnNUtfbklseXRDaGg4Q3dLYnEtWmtCNEdGenJHY3VuaXozYUFYcE83YW5EZTFOdGxGMXFYNC1tWWNCeTZ2d2VEdG5sbmFHeWJTRlEyMVRrUl9MRUpYbzVNTmpqeHpBV0F3c0RsTTltWVVVMEtUTFc4NjF5dUhVUFVJOXBpRW0zVkRnbEZsU2xiMG9FZ0MyUGJldUVKbDA?oc=5"
     }
    ],
-   "updated_at": "2026-12-27T19:38:31Z",
+   "updated_at": "2026-12-27T23:20:06Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -2124,9 +2204,13 @@
     {
      "name": "paNOW",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaTRxUlhrNzNqeXcyWG1QVnFQRXhXbkc3UFBsRVhxN1FrSF95bEtPR244WDhfUzE0R0RlbTQwUW5kM1BoRFc2UEhlUnRQQW9hS3plSEJuM1N0QTJCNlQ3aHVzcWdXRHppQmJ1VUpvNWI0X3VJTWlXYTJ0dXA0R3JGRGowTlFYbm1tUFU0S3o5bUY2UEMwWkU1SlRlV3dlUS1mWVBGTEZVZjM?oc=5"
+    },
+    {
+     "name": "northeastNOW",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVJyUkxnODg5UWp6bFhsTHVYWElra3VEOG9ITGx4U0tsbjZoSDU0cVdJazZVcUViT0hWdVJhRXpFMDQ2TW4wR2dJVWFMeEdEM2t0d1Y0Qmc5Y2RQRHh0UEZJWHdyNWV2MDVGQ0h3azktQjJoX205d3REa0lwdU51RGxrQXdpSjdYZk13VzJrVWdmcFY3NVhIZ3BzZk1aaThiOGFqNkkwbGFXY2x4WVotNDZR?oc=5"
     }
    ],
-   "updated_at": "2026-12-27T19:38:31Z",
+   "updated_at": "2026-12-27T23:20:06Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -41537,7 +41621,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-27T19:38:31Z",
+   "updated_at": "2026-12-27T23:20:06Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
