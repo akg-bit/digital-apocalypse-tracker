@@ -1,13 +1,77 @@
 {
- "generated_at": "2026-12-28T21:35:33Z",
+ "generated_at": "2026-12-29T03:58:46Z",
  "events": [
+  {
+   "id": "350155993921edc7",
+   "key": "news:maine-unemployment-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Maine state unemployment system",
+   "headline": "Cyberattack keeps Maine unemployment system offline for days",
+   "started_at": "2026-12-28T23:39:20Z",
+   "reported_at": "2026-12-28T23:39:20Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The state says a cyberattack has kept the unemployment system offline; cause under investigation.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "Cyberattack keeps Maine unemployment system offline; payments begin reaching claimants WGME",
+   "detail": "",
+   "sources": [
+    {
+     "name": "WGME",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkpybC1HM0VNaW5FQ3JzcGNlbkdkRWU0R2pSbjUtQjlvM0lBN0tHU2pHNWszVmxCUE9sVWFXc3I2alFHT2ZjSkdoNHRUN1ZFMjRYLWpnWEFJMmRpc2dXU05DVkZ5U0RWN1pnVVF2b2I1WUdBQ3pnTTBTdlBid1k0TGhYOUhTb0hBWFNkVWNvOHV0Um9HZGRVaWlQR1A4dmd2VEszUTMza0JydUx4Y2N2OUEzOA?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-29T03:58:46Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 3,
+    "coverage": 1
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
+  {
+   "id": "df53533d8fceedb6",
+   "key": "news:yale-new-haven-health-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "Yale New Haven Health, New York residents",
+   "headline": "Yale New Haven Health breach exposes records of 500,000 New Yorkers",
+   "started_at": "2026-12-28T22:15:48Z",
+   "reported_at": "2026-12-28T22:15:48Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The breach cause is not described in the article; the incident is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Data Breach From Yale New Haven Health Exposed Health Records and Social Security Numbers of Over 500,000 New Yorkers Yonkers Times",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Yonkers Times",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMW9qM0FQODJmVkt0V2pYa1NVVTBaS0k2QThRSWZ5Mm0yOXdwYkU5cTFZVTc2bzVmWFpjUkcxTEVLMVQ5Z3Atb1ZWaDcyUnkxX0lXU2FPSXlnRTEzd19lV05IdlF1MVNHVlJneFRZU2U1ZmNyOU9ZQWhYOHFsdWF2YmxFZXJkMFJyUVcwbVEzN0lickRhVnBWWkNmX3ZrUzhraEZKakhSMy0xblRXV3pCNktYa2VzWHh3bXRPVkdwcTJVVjRpLXRrM3hNZTNHbHA0a3F3UHI0MnZEQQ?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-29T03:58:46Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
   {
    "id": "5b5c83c41d4b93a5",
    "key": "news:shawnee-ransomware-2026-12",
    "category": "ransomware",
    "target": "City of Shawnee",
    "headline": "Shawnee investigates ransomware cybersecurity incident",
-   "started_at": "2026-12-28T20:00:00Z",
+   "started_at": "2025-12-28T00:00:00Z",
    "reported_at": "2026-12-28T20:00:00Z",
    "resolved_at": null,
    "ongoing": false,
@@ -28,9 +92,13 @@
     {
      "name": "KOKH",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU2c5QS1vMmVBZnB1Y2ZBaUpYX2RWXy13RDlsY2pRN3k4bldOdmx5M2tNVlBqdExiR3NaUFE0cF94Q3pKUFhHdllWVmdlakZrLXhJRXZCRFJzVkNNUzBwNGJ3ZEZZLVRWdk92NFdTQlYxSDRZcHNYTEg0RFltUVhJX0VEcUo5clI4NXNoWUNB?oc=5"
+    },
+    {
+     "name": "KOKH",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMElYRENVMDh6WDVVX2RuZjZpRnhMdEtpZmdmdklNN3daQVhLZTlURGFRUmMtN3NiakRMRjJ1Q01WbHFKVTQ5Xy1kTXdxay10b0JFSDRFZ0phY3B4am01WDFuRUxMOXJaOVktMkE0RUF1eXVOXzU5Z0hYMGFlNk04eFZNbS1Wc25xQ2lPWE9aMzNHMGFLcy1VTA?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -127,30 +195,66 @@
    "category": "cyberattack",
    "target": "Rosstat, Russian national statistics agency",
    "headline": "Rosstat delays key economic data again after cyberattack",
-   "started_at": "2026-12-28T14:51:41Z",
+   "started_at": "2026-12-28T14:14:36Z",
    "reported_at": "2026-12-28T14:51:41Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Rosstat has delayed key economic data after a cyberattack; cause and attacker are under investigation.",
+   "alleged_cause": "The data delay follows an October cyberattack on the agency; the cause is under investigation.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Rosstat Delays Key Economic Data Again After Cyberattack Global Banking & Finance Review",
    "detail": "",
    "sources": [
     {
      "name": "Global Banking & Finance Review",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU0FKb2llMnBlSlh4LTFmRTIzdWZ3M0hyY2xLWmZEalNuQ29aR2tteW9INWsyOXowQWZVNGRCMWlhRVdGWTVReENtLWdIa25DdDhSdW1YaHV5M3U3N0d0dmx6TEw1U2I4R2xJUjUwZjN0UF9MNU5vM0tvaWRNVmtXZXplV01xV2pVXzZSemZaRnRSNVdYTFlVSw?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNTIxU1NNMTBlMWZKdU9Mczd0X0NIWlRidTRteGtXUzBjS0lXbUppYnhIOHpsQU5NVE1MOHRXQVFwVkp3cnBpcHBUT3hsYUFqNzQ5cnR2QVpwU2JiNVdZVVZuUmZNNmJON0N6TTBGTXZhLVNaRE55Q0o3cHRtdmFqbW5FRktsbGg5YTdHQVZsdE05TkZPWmJMeEpwZFg2alZ1ZC03TTdUNFpmNThlanRDZ1RHYloyank0RzdHakVoYm0?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 1,
+    "duration": 3,
+    "coverage": 1
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
+  {
+   "id": "bd62a03c08bb67bf",
+   "key": "news:n:ac08db9c216799f9",
+   "category": "ransomware",
+   "target": "",
+   "headline": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+   "started_at": "2026-12-28T14:01:00Z",
+   "reported_at": "2026-12-28T14:01:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Ransomware attack",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Launched in July 2026, ARTEX has only recently come onto the radar. As of December 2026, the offensive framework and cousins like CAIRN, CyberStrikeAI, HexStrike AI, and PentAGI have struck fear into the hearts of defenders everywhere with their ability to find and exploit vulns with minimal human involvement. This month alone, we saw digital intruders use ARTEX and other tools to run lightning-fa",
+   "detail": "",
+   "sources": [
+    {
+     "name": "The Register Security",
+     "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335"
+    }
+   ],
+   "updated_at": "2026-12-29T03:58:46Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 2,
     "duration": 1,
     "coverage": 1
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -431,7 +535,7 @@
    "reported_at": "2026-12-27T14:33:10Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Under investigation; a cyberattack forced the university to shut down most campus systems.",
+   "alleged_cause": "The university says a cyberattack cut its email and UAccess systems, and classes are moving online.",
    "attributed_to": null,
    "severity": 3,
    "summary": "University of Arizona Cyberattack Cuts Email, UAccess Access Hoodline",
@@ -452,9 +556,21 @@
     {
      "name": "The Record from Recorded Future News",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5aWlVRERWSWNvRVFuQkVWbnVoUEtfdDZ2T1Z5Snh3VUE1SnVPZDJBM2NHaS05REg1MmNVZEktRTU1MFZJQTRVeVVUUC14MVZCY0NHa0xBR0Y5U01BYndLaTJBUE1zbWNP?oc=5"
+    },
+    {
+     "name": "Arizona Daily Star",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmczOEZUMTNJbnRBeENjcngzdU1pbFlxTEJwMGhlMXNCck5yRTFvTzU1MzVLMkE2Rnl6NXdSdlY1Y044TFMySkFvSjdSdW9jTnNxNmRkT1ZJZlM5M2RxQk5ZcWJpWU9jOEM1QzJ3c2ZaNTVGWjB3M0tqUVk4VVJaRWN2aEhpN19rVEt2UEQzdUVTQVZTOWIxZHVOVzU1Zw?oc=5"
+    },
+    {
+     "name": "The Daily Wildcat",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb1l1QWtZSWd0d1k3NDlCV0F4VEJZS0lJVERNa0YyajNHMWRna3YzWnFpbV8zVzlBaGUxSDVrWmJsMnlxQm4wNUtEVkRDVGtfNWtkVE5qQVRoUVY4MHI3QmJZN0NjQlhhUENrNThST3kwWUlFcm85Qlp6eHVxeWdvd0pheDNnMS1GUjlTTzRTZEIyTjVNUUV4TjlVNldOLXlyS2c?oc=5"
+    },
+    {
+     "name": "azcentral.com and The Arizona Republic",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeFhUVXRHSmVTSEJ5eXdHQjFSUkdRRnE3Q29qOXNfcFVPQ3k3bkk4dzEyVEZsSk4xY1RiaDVFNHR5LWE3dV90enFCcGgyd3ROQ2xoWi12d1RDcGpnZE9McWZQemFTenF1dDRLR21qaUh1b29PWF9wSTQzVzNtX1l6dFNMUjVQdTBtVVlCQXRnRUxrTGhRblpNa05fMzR5ZjRvREE?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -780,9 +896,21 @@
     {
      "name": "San Bernardino Sun",
      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0SDFmOGFFZi1pTkVESnZraVdZOTVEQzEtU01scW1GZURJeFhSa3RhVXA5QTlWX3lsb3RxbDJ2QlJ4V2lHbDJQeFNFX3h2c0tmdUZZZHI2YnFDVjVYUVB3NE5nXzRuT0pT?oc=5"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmJmb3hXbTh5NXM4OVFaclJPZ0g1WTJqREt0M3htbW9KR1pSY1VqSk5lb1lxR1RqN295VnNPUlNPM3ZuOG45VXYzdW4tc0tWYWJDZEdoVjh6S2lsWGlZbTFmX1owbmZJLXZRdVZqdkRmRU9GUjNnNkFGa0JQNGVWV3E1eXJvUGNRRHN4eVV2TFpoeGdVai1yRjA4bXR5aUxacTBVX0dQZVozYVhHOW5ubNIBtgFBVV95cUxPR1pIeDBHNFR4Y0lZbjNTaU5feWNvaGxSM3dLWU9DSmh4VUtwcC0tcFpCUEFWcEVLa2RNallNM1BVVWVIQzdzMlh6Z3dwenF6R0JlWm9SYW1fQV9IbmU0WGF6TC04dnVpNld6U2FZS0NmQ0xRU0wtek95RzdjVG5oS2hPenZ2NElWMWVsbHRObWc1TUhqZFRaNGl4eFhzdWN5YzAyWlFjZEd2RVRSb256cko5dWNvZw?oc=5"
+    },
+    {
+     "name": "SC Media UK",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQUVBWFhFVUpSYzIyQVkxd256MTAyS0JtWUFTaDZpcHkxc1RHdGNVbmdhZGNNVFVScWlMY0cxNG11Z2MwdUZZTHVpejFQNGNmXzdaa1J4UjRwM2dlRDRhaW54cGVFMk5xdF9jMUlsem8wTlFTa2J0Z3JmdWlLZlJ2M3kxTHN6R2ZlMEVySkpEMnFQZzcxZDVQN3NsN1RLYVU?oc=5"
+    },
+    {
+     "name": "Tech Times",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdVVwbGVqOXk2RlJZTDZSakFLSVhEanVrZmtOa1RlNDRlRnNMSEdxVXlTejUyTjBIbXFoN1Q4cnI1QUM0SVRpRU1GNnAxMUdYMTU3WEdpS19LbkZ0T3l6dVczTENaVW12TXoxMDh1S0QyWW9NX2JJRTMwYm85bzd6c3JmNy1XajhOcWQ4Ty1QRGtxY0hKQnVHb2Q1SGV6SURROVZGa2xXOVV6SEozR0JZRG13Q0hueWxRcGpZdjlOYmV1Y3cwczRaYVdpMTVYZw?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -849,7 +977,7 @@
    "ongoing": false,
    "alleged_cause": "The publisher says it took several digital platforms offline after a cybersecurity incident and is assessing its scope with external specialists.",
    "attributed_to": null,
-   "severity": 4,
+   "severity": 5,
    "summary": "Cyberattack disrupts access to Springer Nature publications worldwide Latest news from Azerbaijan",
    "detail": "",
    "sources": [
@@ -892,17 +1020,25 @@
     {
      "name": "The Record from Recorded Future News",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8yTjBaMWdlRlZrSy14UVpXYXNwbDNUOTVLX3dNSG85bnhrLUJQQ2JQOUNHQ3R2azBJR3hKeTNQZTVCZXNPcmFzTXJ4bzJzUjNUS0l0azV1bnpGcHBJX3Vib0FORURaRmhuUkxhZTlyZUhHQjRtaDFLSDljcw?oc=5"
+    },
+    {
+     "name": "Gizmodo",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNDViNzd2TXhLelZ0YnNxdXpoS05xM1EyWVdZbHhJOUdLVFoxWlZYT1N4UEpDOWlfVDN0QllwYk0xaDZvSXNrTGgtRk1VQWJ0elBxYU9Nd2JjcndwZkpsUnNMamxpek9FWDNRWGJkR3B5T1Ftd1dIMHpERURrRXNFc3NuNTVHREJmV2lmd2xNeHdVZ29EOUU3NFd5VnlSNGUwNGY0WFFkUjI?oc=5"
+    },
+    {
+     "name": "SC Media",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRUhXWjBLaGtZNGhSRVd1NGc1VU5uRjZsVzU2Smt3S1lGMl8wa3JlaXRvc0Q4YjBOYy1MczFnVlNia2ZqUHZLTElCRjRsRDVXWnFFRjNGcnJ2a3FLaVNlT3lSelRYYk5SWlBsN2ZQaEpsNXM5WUt3aDY4SlRPd1lDOUd5U1p0a0ZjUENSNWRCeW5jV0NjWVE?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
     "impact": 2,
     "duration": 3,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 11,
+   "score_total": 12,
    "severity_note": ""
   },
   {
@@ -1087,7 +1223,7 @@
    "reported_at": "2026-12-27T03:33:00Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The cause of the cyberattack is under investigation.",
+   "alleged_cause": "A cyberattack took the unemployment system offline; restoration work is ongoing.",
    "attributed_to": null,
    "severity": 4,
    "summary": "Update for people in Connecticut waiting for unemployment benefits following CTDOL cyberattack fox61.com",
@@ -1100,17 +1236,21 @@
     {
      "name": "Hartford Business Journal",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQelo2RC1RSE5pQTJKLUxVZjN3UWtGTjlfdmdNaC1JSnY4czJZYkMwdXk5MW10ak1UbUpqVTZQejlCdmN2MGh6ZHJSZ09nOG9IZkZYNEx6cnc0c0xIVlYxRUhTS1VVcENLblhpeks2U3Yybldib1hVaWZFakFjSjViMmVwdWdselYwcHUzWkg3czJ4VTJGQzJqaE1fNEJfZFV0YV9kdF9hS0ZFZEpGcmlxUDJiTzdMem04SU5HbS1FOA?oc=5"
+    },
+    {
+     "name": "WFSB",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSlZQQm1rNEFFbHNxR2RJVWhqMzZUZFJTX1Q5NlplbjFPMmstZjRYbFpzQm1fMm9qQTc1N0JsWjNpTnRxbGV1eEVpaEJFRmQyLWxqSG5SaUlrOTdOZGt0eEJoWnJLRFR6QTYxak44eHFJQzB1Wk5YMDdic3NPVGhjV0tOekZpa3dGMzd2WjJ4LWFwVnZWSUJlZjJ4cGVuajFDVjNDclpiNUNrTjVaRnpILTd2bHhvS0VnTmFwX1hHdDVMcGc0NW4xNVhaSdIB3wFBVV95cUxQMVRCZVF1VUdsSWQ3WXJjMHd6ZDVGNWVSbUFBRkxSYVhuV2pDWGE1MHRVWmpwTUg2ZC1fZzk4NG9BaXF0SnJaVXlMSXNNN042S1pyeXVXN1N6RE1jRXBNMVlkSHdvTGZDOU5rV3BzbWlWckZJVTlKQ2RCQXdGU0NEWU5TVzd6enNaZ09UdUluaTk1YlJnOE9aVi1TQWtROWtFdG5BQXUzZ0x5Z0VGcGxSNVJUZlpJZ0FaUzVKWmtsdzNqRzM5dVRKWHpCWE5VWUZTT3Z5MnBidURKaTdjb0Nv?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
     "impact": 2,
     "duration": 3,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -1324,9 +1464,13 @@
     {
      "name": "TechRadar",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWFpvTzAxU190cy03aExNT1hPYk1YWnJJQ2FxZWJxZF81MEVCbmV5MllTZ1pJT0tqZGJJUVRwV3FPQUw1b1hNUC1oQmtYeHhmMFBLczVlS3ZtdHQ2ekI2RVowRkFnOFdhcjlyZldIMmhWODRUbEtJRlRQODcyU0RObTdGSW5MTEdsOVNJVG5XeTg3TXlQSFdMUWNLT2RFRXpfeENr?oc=5"
+    },
+    {
+     "name": "Tech Times",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeWxmRllLQW9TdXQxYThtMkpORWZXN0Q3RlZFOUJNNlVHR2VTYUpQWTB4OW5iSzUyWEtUYWxqWjdDVmdvU2RMUGppZVRialVIQ21CMzZRcFdXdVpROVhlbm1hMndXbEFYYy1uUkl3LWZrNVdoYlF6SU9wdjh6SVRKdTJ4c1A5ZXdodnlIeXZ4cHFSam1ZQTlZeTNack9MSDRqa0tjZE9zUlAyRFZJcklvZXFzVjhodkZuaVh3UUpDT3ZEZw?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -1349,7 +1493,7 @@
    "ongoing": false,
    "alleged_cause": "Blackboard took its platform offline after a security incident and will restore it only when confident it is safe.",
    "attributed_to": null,
-   "severity": 4,
+   "severity": 5,
    "summary": "CASRAI reports: Blackboard took its learning platform offline worldwide on 26 December 2026 while it investigates a security incident affecting Blackboard LMS. The shutdown cuts universities off from course materials held in the system. In Belgium it has hit students at KU Leuven, Antwerp and Hasselt in the study weeks before their exams. The company...",
    "detail": "",
    "sources": [
@@ -1388,17 +1532,29 @@
     {
      "name": "NewsNation",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzRPUlNWSTNfdDZfamRYck1wMDlQYV9DOVFVR3hCcmhjZl9kX1BvSWNHOE93SENFTjgwV250UVRlQlhBMkhyYVhZbzkzajZwWTJfcHBtbUlMTmRtQUlNR1FMemtxR1o0V3J5VV9idW1nT2I3OFB6WmxGZEJETE9GU2xhRThDa0RiMmRHU2hOYm1BalFiWWRfZ1pn0gGfAUFVX3lxTE9SZkllUzkwbXFEZWxHM1lPSFZQRHZIQXBIUXpOUzNKMDlsLUdRM1ZlZmZ6cEY4RUd6ekp4bVBEdXhnWUJHN2tFd2otZGZnMzlPWXBuWjFzY2ZkSV9ncDBDV3QxdXRQdjNZM0ZrZWY5bWt3UXdocU1SaG5uRElMWHU3M0RxaDFwbDNkZDlVTWRKVVlRRWNmSmpjbUttOWdfRQ?oc=5"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    },
+    {
+     "name": "PHL17.com",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaGtIZEZxOExneS1aM2FrdVFEb3dCaWlWam91QXUtZHpaRFl0VFIyUGpTZ2NMNzQyRWZVVll0MjlxWG11X2RaVFhOa0lSLTQtUDJCZGczN05zQnhmSFpiQmVOdmFEZ1kxaENQUjlOb0lMa3ZnY05fR0dtNXJRZ2Y3cFlFeXduVHZsREJ5dTZIT1BBTHhPdk5LNzE0dmFUeUdfaGc?oc=5"
+    },
+    {
+     "name": "KTSM 9 News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWZ4UnU4LURlWHFyS2lFb3NiMldWQ19DaW1tY1hWcFA1NVpRLWdVMWFyR0FSa1NqclYzdnB4UnFUNTFxbnJ2SllhdlRGZF9tRFVPT2d4dk55LWpGcW8tUjcwaFBjenVzWHBuZV9LV0RqSTRDMTFRRGdyRk54cHlhSVI5WVE1aTlGX0VvQ3FQeno4MmRYWU9HY2VkaksxZjQzamplUXdGTdIBrAFBVV95cUxPWkZrb2E3ZHFJU0xSOGNaTi1VTVpndGg5QjRWSWlra285NzBkSUtRM2VGTnNGVDM2MkZLaGlPZGE2RnhxSmh3NG1vWWhBaW5RcGtNZFpxNW1ySU9qemNHdDBoNlZVcjFRQ1VTY01xZi1TX1lNSmJWSUlWYW9GaFRDblRzYmFKZWt3cG5xMlNHTEJ3VjhEUGlXYlR4QzU4dW92WE5VMTdzcW93dUY2?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
     "impact": 3,
     "duration": 3,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 11,
+   "score_total": 12,
    "severity_note": ""
   },
   {
@@ -1680,9 +1836,13 @@
     {
      "name": "MLex",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMVRCYmZxdDdCVUdqNDlPRFg3X0dvZTd1eW4xcWFYRk82OUlJQ0NaYkdNTnJNNnN1QnhaTFlsMkFXek1QSUI4bktuSnR3dF9OS0RiVzJ0RVRydmllQUxjdkNxWjhhYWV5ZW9KRDdWSGdlRHpzWmE4SGFXdzZ0elN2RkNKZDNmelZUWklfS1dtRm55c2V0RWxQWDRzb2w1MmZSd2h1V1BSTGNtMnhnLTZSMENmUU1WNGltOUpQWm9PdjRnamdLZDhvcXFxUUNjMzFYU2lURzktMFRsQVVZdnfSAVpBVV95cUxNWE9kN2lURGtGUW1VVlJ3RXFMemdKcV9mX2lLbmY3MDdEMGxhbFBHRmZsWlRKLWtpNHVYNlNGQV9iSVFScTZ3U0I3ZXFCT28ybF91ZUVNQVhYR2c?oc=5"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
     }
    ],
-   "updated_at": "2026-12-28T02:59:08Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -2740,9 +2900,13 @@
     {
      "name": "POWDER Magazine",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZV3ZJdHN4dDhKTGZPNFR5VU9laGJVbjFLSkVHdnNqN0RiRlVkWDBJa3BfWWlTSm01d0hQS2NaZWY2YTVrMnlYdGJhNi1zck5sTUNRc0ZsZzNVV3EzTXMwLWV3?oc=5"
+    },
+    {
+     "name": "WGME",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOG1lMW5yRTJGTGtnZGxkRVVIZGpGV09PLXlfMElnTVFOS1ZmZFlTQjNrZmJPNmc5MU1fclJQUi1iZnpkV0VxS1Q0RDctV0lCU3pOUDRsMWlubHdsc0dIZmNVRHJMVlkxM2ExWFFlTkRpd09kSlZ2V3ZwY1FraGlaZ0lHR3NzTmpHZkJQWVVMTXE5MzdBcVRpNXhXZ2JsZ1hNcVYyWUdhVm5INklHVlpnUWRB?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -2843,7 +3007,7 @@
    "category": "data_breach",
    "target": "Samsung Benelux customers",
    "headline": "Samsung hacked: data leak of Benelux customers",
-   "started_at": "2026-12-24T13:56:00Z",
+   "started_at": "2026-12-24T00:00:00Z",
    "reported_at": "2026-12-24T13:56:00Z",
    "resolved_at": null,
    "ongoing": false,
@@ -2900,9 +3064,13 @@
     {
      "name": "Anadolu Ajansı",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUlNmWTRfMkRzWllJbWI5ekdWRlFXSHM0SVJSS2RTWDF4dnJCNkttclgwalVWZGc1QTU3ZnozVVdJeHZzR2lCTGthLVB5Q3pMRVlkOGE0aXUtRVFPTnQ4QVI3b0ZjbG9wX2JodFFjUHZkR2xiUGVFdHdLQUR1X0pKbGJxR21zX2QwWWVFY1lnTy1fdmVjUk9Hek84LWdiV0Y2THd3YW1mUkwwNjl4VTBKVnU4azlmOWc?oc=5"
+    },
+    {
+     "name": "Tech Times",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZGdJeXVmU1lySXVzYjRHc0haUTQxVlRkZ21RTEgxV2xySXVlRmwtbVNCbExBbF9Wc0VkcnJxTjZnLW4tZTU4WHVobWdOaTdxd0hURVVDdnZUWUVsTEtST2ZUc2tTSlVDd05aOXVOaXNtWTBEb0hhaGx3Q3ZOSnZiV0hWemdJdVNWbksyNFU3a1Z0UlFzbWp5QmlrZ2VjamRsVmtUOFk3SERlWWZWVDh5TEhQZ3NPRHFsQThPVHFkVVpFYmxndkROVlhiemlNWnMyN1g3Sw?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -4524,9 +4692,25 @@
     {
      "name": "KSN.com",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQUdwM3l6OF9WeDJKOXc4MHgxZGl4T0FEUGtOZnVMOHptMEpxQVNkc240eUJwd0Y1NEx6U1Z5MnRwcEpmQTFMdmh1TmNBdE1iY3JpeE5RQ1hQQXRUOGg2QWR2Mkx1Z2QxMkdmZVNIcUg4blJJdlFodjMycnlLQlV6OUhONjlMOW1ZSjNNX3hNZC1EcnExUnR2YWo1ekdmem1ybEUzbEtZdXdYa0ZKT1NBbjJaSDVKd1HSAbwBQVVfeXFMTkJRRnBTTDlpQXVkMldRUnlGSE83WFpfZ2d5bm1lNWRkYndBNGwxT2M5YmJRZnFVcmRrZGJReW5lbU04aW9rX1lBVWhUZVgtMUtBcVZIb2xNV25IMXVRUmN0UkxyRHFUR01XT3JCNW92NXlTQTVET2xuTlJKWkp0ZEdoQW1ua1VfSnd0SmYyTEZtVlp5d0hieXpSdlRqUTF1R1RSMzg5N3JsMEFsYjNzLUg3eno1d3VzWVFwUTE?oc=5"
+    },
+    {
+     "name": "KCTV",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS0Fhdm9OT015RXVtTFB4cFFnRVJtWEY1RG1sWWFKTy15WlJBcGhER3N6TFRXUDh0YWZfRlpYTi10TnNDSEpHRHVpUjBhYXFCZGtYUTZueWtFVmkyQWJ4OGlOZG9yTjEwOGU0ZThHTWVlaXZFMWp6cE9RN2V5V3A4ODItS2ZDLXI1WVRBbXR0TXdWb0dVLTVCS04tVzFZRksx0gG0AUFVX3lxTE5temZoM0F4RGhqVTRTZC1hdklVZ3IzbnQwZ043VG9WcG5lS2hITm12WHV5RHA2TnA4Rk1yUDRBaTZpWUhPRDl0cTZOeXpRUDRuLVZNTmRuYTRQZGcta05DOUt2VE8xRWdUQUtRS291M0d5MnJrZFdWNjZGWG44NzVDZF9SNDBlX1hfMG9rcXRvZ1pRR2hSNEM2RE5HMmVpQWFxY014c2hqVGZzT1BZbmxqVHlINA?oc=5"
+    },
+    {
+     "name": "KSHB 41 Kansas City",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX2R0dkZCeEFrdU93Y3R6MENWZ1BxOHotMTZlWEJvQjZqMHotMXZOUTZlUVpOMlBiUkNZclVrUTBUVWQ3ck9zOUhYUU02ampzZ0N0enl2Wm1XNEpRQmJjam9jaUt1Q2J4VzJjV2g1OXR1VVRKNWx4UFhsWnIycFUzM3VoOWhzSElySXFQaEtaSnRBNVhOVkxhM2JDRDVxODVlMzh5S2w0OVo3TlJvRTA2TmdlTk1jZVNs?oc=5"
+    },
+    {
+     "name": "KSN.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNak96ajFSZUZUWWdxUTA0M0NkMHdFMEotdnkwUXh3M0Z6X1dwZFEzeDdocDRZX1M5bW5WMHFQNnRGWVo3c1JnbmV0M2V2Vy1nT0oyWW52emVZQmZWN253UlJoWUFDTl9fWUk5aS1SZENycXlxN0o2U1NIclFncXRmUEZMQk1KbklNUkI1T21UMEJIWE5oVmdWcjRtVmFQb1RPWGk0V0ZFdkNqSTJrRG5peQ?oc=5"
+    },
+    {
+     "name": "WIBW",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVWY2R0t2NVNOMlMwWE1SUFcta0NDREJqV2c3S1RFTHkzeFdTOEwzRW1aeTZjaEV2TmM1ZDhKcnpBOUpJbGxNUHdTNDRDQ3RYMmpUOEpLSnE0RUt5SWR0WTVhSXZtTzhfMjJJQ195TTB1dEtKTmZ6OFpNVjkwVTZFQy1tbE5kNUt2Rklnc0lOcnNoWms1SXh0VGUtYXU2RldPcnItMA?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -5281,7 +5465,7 @@
    "ongoing": false,
    "alleged_cause": "State officials took some government websites offline due to a cyberattack; investigation is ongoing.",
    "attributed_to": null,
-   "severity": 4,
+   "severity": 5,
    "summary": "Wyoming takes state websites offline amid additional cyberattack WyoFile",
    "detail": "",
    "sources": [
@@ -5336,17 +5520,33 @@
     {
      "name": "Yahoo",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUxaVXdUYkc1bUVyVHBvS2ltZm0wZkpzbWpaZHJTTDFDSHZhTDIxd21JSW5WMUc5YlNyemFhSWluS3JoSmNXRjBkT1VGZWxaUnpveTRwRktyZi11TWx0S0pnczZQSG01NkhNSW9ITmFwbEtFS0VNWGVSU2hBRjBpMnp5Mm16bUw5V1hoSHN4M0R4X3ZleUFZOXE3NnNwc1hpSEV3eQ?oc=5"
+    },
+    {
+     "name": "The Sheridan Press",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMTk4NjgydkcwS3poRTYydTVpRFFpZTdBdlN1NEgxbXNoQTJsaHp3SHlWaDJNcWpSME5KS0UyekFWQUx0NkJCVnN4cUdwRHJQdUNXYnNYNEFVeG9vRERmY1pWWlk0dVVYcVhNSG5GSkd0NDQ0WkdwTjZ3RnhRcHFwb3U2QWlGNmxGMWZCSDdhZkpPWDhXX3lDeHlNWjRoT0RyY3NVTDJScU1rSGtnRG13bW5OcW9fTDFTWUhJa2NvbUFOYWRDS095bG10RWh1U2hYNnpMVjVjbTZFX28?oc=5"
+    },
+    {
+     "name": "The Sheridan Press",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQczRFNVRzb0dPd2duaGdqSnR2NEMxUG1fOThyc1ZsMzNJWTBESkhZWmVneXBuaHB6VmQyemRLSHp2dDNPVVo4UUM5eFBhT0lEY3pQWEVPOVBNT09DM3NoaWV3RzlISmpGci1LZGVfb1h6dFNFSmlEeGk4d3RES3llbVVoZmtBZXhvenU3blFIdUJHcHBXaGhLTTRCSWJxY19HWHF2ZG5lSjVKRGQ0VVVCdlBzMVVSWlJwUFZlVUU2ZU1jTW82STlsU2l0NjZLajZfSDhFLWd0bm9MQUFiX1lkLVgwbjZDQQ?oc=5"
+    },
+    {
+     "name": "Torrington Telegram",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUWYtYkVvSDBHc1ZyNldSWUROTVJRRzNvUGpMV3M3NzBSRHFHalpZVGUzaVNwdUdSNi01RFc3cDV2MG9acmtUcEEwTWJRZGlyZDhlYnVpclBrVmhsUXo2NDJIZzN3eGdDcUVKWHNQUHRzRldaNlJzbHZJXzRvNXhWSmQ0cWhNLUFuTzA3czJKSldKQVZpb2stcFZZb001dURwNEs2Um1fdzlqb2xhZ0FjOWtRZktyRU1yd2d5a21JNmp3R2s2dlQzSzlaWQ?oc=5"
+    },
+    {
+     "name": "SweetwaterNOW",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMk8tYUhzTUdaaVkyeWFvNHRKSVpCZ0k0ZEJ6LTdtbnpjbnRNQWpZNDMxWUMxbGYxVXd5RGRGSlNWM1NxS3VDejduSUVpYVBBbDE2Y1lOSUs3bG9jdnFCQVY5U1J4Ykl0MzlOQWJQcFliUDJuUHdfekY0Qjc0RnUwVFdKenBPR1JtMkhaSm1XRXg?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
-    "reach": 1,
+    "reach": 2,
     "criticality": 3,
     "impact": 2,
     "duration": 2,
     "coverage": 3
    },
-   "score_total": 11,
+   "score_total": 12,
    "severity_note": ""
   },
   {
@@ -5676,9 +5876,17 @@
     {
      "name": "Ideastream",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONDdvTnVMZkhxdGxGTG93NEZhbGRQamY3UVNVNzRTTDh5Y1hTYjNzNlRudnF2UGNYU2o2d0k5UDNkT1RvU29mUE5GaWQ2MUxYN1JHSFRRM3pNSTZEOFdhUkZ4QjAtdUFxZXhfTHBtWDJ6bkl3VVkwZlQxMm1iZGZVWEkyQXpPSGhLTllyT2w3SE0yU2MwcTh1cFUtZTlKM0wzbmhodUtJQ0ZWWXFmNFNNd0g1a25OM3RCREp5Ni1abkN5RGF1aEpqNVJ6aWF4NFU?oc=5"
+    },
+    {
+     "name": "Hoodline",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMk9ZeXA1SFNHYU1iYW53MF9pRUQxSGlXNG1NRnFxdVhrSTl6VHlUakFRcXZTM2RGQ29lY0dUaVlmdVJyeVB1OHBnb2ZZRE9Kc1ZtMkFBdzN4TFFXeS11Tzd4OGlfSWZrZDhZbGNNdVVwbE53WWd5cEhPSWY3WkFBMEVJY1VLeXVsV1BDR040LU1fLThDaE5CU0x5cG5BMm0yQU1lS1dWZHdVamhDeXllRmZXTFpBYzFhTi1qcXdCRlRhVEpwTjBTZnlR?oc=5"
+    },
+    {
+     "name": "CASRAI",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVjNkMzhjVWlCcEVSc3A4RVVRX2pSTkhSeWJkTDhySGs5STJhWVNmckVUZ0l5XzV3UDRaVzhDaTZwWWlmbHdpTGN1M3NPTTlVcEFnMzVHdmRVUVRRRk9QS3Z2bjBvd3BMVUMwdWp2V0huRmlPeXNCakJHYmtJU0pYUld4QWd1LUZuZmJLYVN5MGJQUQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -42509,7 +42717,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-29T03:58:46Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
