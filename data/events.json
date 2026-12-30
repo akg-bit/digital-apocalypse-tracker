@@ -1,6 +1,210 @@
 {
- "generated_at": "2026-12-30T08:33:00Z",
+ "generated_at": "2026-12-30T16:28:38Z",
  "events": [
+  {
+   "id": "f3bd93fdb44c7ee6",
+   "key": "news:synlab-france-cyberattack-2026-12-30",
+   "category": "data_breach",
+   "target": "SYNLAB France medical laboratories",
+   "headline": "SYNLAB France hacked; health, banking and SSN data stolen",
+   "started_at": "2026-12-30T14:30:11Z",
+   "reported_at": "2026-12-30T14:30:11Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "SYNLAB France confirms a cyberattack; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "FrenchBreaches reports: Health data, home addresses, Social Security numbers and even banking information… SYNLAB France, which operates nearly 400 medical testing laboratories across the country, confirms it has been the victim of a cyberattack. In an official communication published on December 29, 2026, the laboratory network urges its patients to be vigilant against the risks...",
+   "detail": "",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/"
+    }
+   ],
+   "updated_at": "2026-12-30T16:28:38Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
+  {
+   "id": "899958fe71c2c0aa",
+   "key": "news:highmark-cyberattack-2026-12-30",
+   "category": "cyberattack",
+   "target": "Highmark, western Pennsylvania health insurer",
+   "headline": "Highmark separates cloud intrusion from provider outage",
+   "started_at": "2026-12-30T14:07:33Z",
+   "reported_at": "2026-12-30T14:07:33Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Highmark says a cloud intrusion is separate from a provider outage and has taken several systems offline.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Highmark separates cloud intrusion from provider outage Hacked.com",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoOWt6OHNLelowbDg0M2J5azVXSWhtX29xRlBJSk5DSFJ0cEJ5TFhEODBEdDBFdWxlMFNHb1dodkxrckw4WUd2TDF3R051d3JIVGdlcVAzZVloVnZCbXFkZ3RPX05XUllfQ3FqN1dlNWhDNnhYUzRfX3dmZw?oc=5"
+    },
+    {
+     "name": "The Business Journals",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUEpaMm8wZU9OZnBmUEZmaUsySXFJczBlTnhIN1ZLVmRuWlNWaXh0NWszckJWbEpWSVhtVFV3U1FvYXAwbHgxcGZzVWkyaVIyU0tWRVVlVWtJVmhFRUZxZWF4SjhsaFVWejhNZ3BEb0cwWm8xZ1VPejRveGNFd19LMUYwOFMtVHpLRGdqb0o5U3RUZVdRVkFySVVPZkdrbWZNS056NlhPTWRmeEdpd3c?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T16:28:38Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "85a8ca1133ae530c",
+   "key": "news:empower-fcu-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "Empower Federal Credit Union",
+   "headline": "Empower FCU discloses data breach affecting 345,000 people",
+   "started_at": "2026-12-30T13:06:42Z",
+   "reported_at": "2026-12-30T13:06:42Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The credit union has disclosed a data breach; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Empower FCU Discloses Data Breach; 345,000 Reportedly Affected CU Today",
+   "detail": "",
+   "sources": [
+    {
+     "name": "CU Today",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOanN6VHpmbTJiUGxMT3c2NTN5NndVZm9WNENIQXRkdG5DY1RkSmFILTJVRzRNRVB5VWhvVTloWU9JdzVYMDV5V0wwUlNKVUxLX2xUWTNBNTZVX0NZRWdGbTB2Y29xZnA2SHljZk0tS2FNZ3ZKc2xkajJIRERJa21yWUp0QWFnWGRSRDFDT0E4QWhvOF9PLUxabXAtZVdISWs?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T16:28:38Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "fe45b0decdcddf7a",
+   "key": "news:rs-group-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "RS Group",
+   "headline": "RS Group warns of £100m revenue hit after cyberattack",
+   "started_at": "2026-12-30T12:22:33Z",
+   "reported_at": "2026-12-30T12:22:33Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "RS Group says a cyber incident could cut sales by £100m; details are under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "RS Group warns of £100m revenue hit after cyberattack The Times",
+   "detail": "",
+   "sources": [
+    {
+     "name": "The Times",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LNG9WWGVYMzUyQ3VXRmRPUmVBUUdzOVkxQVQ2YVVXeXpkbDkzVHBWQWRpM3Y3LVlsV2o0ekpoUUVEREN2enVvNl91RkNOWHNnNnVCdDgtLXNDamxBZTRRa0JOUlJ6ZFV5RlFuaFlyR0RmVVUyblQyUzNqZE8xd3c?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SZWxJWi1iVGdjMWVlVXIxcU5qbEFaMGdoTnB4Z2d0X05RTzFGZHAxMGx4QXJTSUxVUTVwLXFVV2hfLTB3RE43NXhzb3NlbTZuclJIVzVrQkdJMmVNY1hDVXctVU5tUGUzMl92RmkyRDFycDA?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T16:28:38Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 2,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "2f386e928ed989d0",
+   "key": "news:malta-largest-bank-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Malta's largest bank",
+   "headline": "Malta's biggest bank partially resumes services after suspected cyber attack",
+   "started_at": "2026-12-30T10:44:05Z",
+   "reported_at": "2026-12-30T10:44:05Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The bank cites a suspected cyber attack; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Malta's biggest bank partially resumes services after suspected cyber attack Reuters",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmc5LS1HejRWeUxTbkF5VXdtMnNUVHJCOFRKbXJseFM3N01JQmVzN2kxTGFKd0lHQUh6U19GcTBsc2F4YmFRWFVMUE9rZHhaUDRNc0lHaHNlUXZMcm11Tmplb1ZhMGxkVE9odDM5NUR4bEFpMERhQ1hHdXM2M0tQaWplc01Xa1hOQ0cwMFVyX1M5TGcyeERMSUdDOWRkNWE1YnNVY1dwS1dLZEZCTURiU2tqNk5ZVGRxRGFldV9kZHdyZ3M?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T16:28:38Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "bbe4316c1ba3b2cd",
+   "key": "news:land-registry-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "French land registry",
+   "headline": "Land registry cyberattack could affect 30 million people",
+   "started_at": "2026-12-30T08:46:53Z",
+   "reported_at": "2026-12-30T08:46:53Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The land registry was hit by a cyberattack; the method is under investigation.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "Land registry cyberattack could affect 30 million people The Connexion",
+   "detail": "",
+   "sources": [
+    {
+     "name": "The Connexion",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbWlBWUJ4YlhKMWRpY2RHbFZuR21HbEdiSVpsckg3eDdjRFFZeVZ5QnA4QUZyMnAzR2gxMEpMRDZMSmhBZ2xrQjRETnBZeGVITmFWSFJod282RWtrQU94SmowV0JpX0Z0X3Z0UDZnZk4wQUlYT0pLQndHZUstWXhMMlREQjRKTjBrVXdtaHBkQVhaTWdIT3pMb2F6c1p6NURxYXNQaVZpdXF5T05iT180cVVSakcwVEZB?oc=5"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXNXNHp0ck5Db0V1ZUpTeHV4OU9vejZybGZjN0NuaHh6b0lpbkFKR0xaaVY5blBpZzRqVGhzYUlnUC1mdk9UQlUzbVhGdUk4aFo5Z29TcUZBTE1vbE9RVXRZZjZjdWlDRXk1eXdNcEtGQ2ZCOUNGaDJFbDNleVZoS29ycllxMHV6VEFTMFBUR2RWME13N0xZRDhtT2tSYUVHZFVMcTVHVnpaQm5Yd1NXa2xsSU9xYVIwUWtJ?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T16:28:38Z",
+   "scores": {
+    "reach": 3,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 10,
+   "severity_note": ""
+  },
   {
    "id": "a12372536956abf6",
    "key": "news:french-national-assembly-website-cyberattack-2026-12",
@@ -11,7 +215,7 @@
    "reported_at": "2026-12-30T07:28:56Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Reported as hacks of French parliament websites days after property owners' data was stolen; the cause is under investigation.",
+   "alleged_cause": "The cause of the overnight cyberattack on the National Assembly and legislative election websites is under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "French National Assembly website hit by overnight cyberattack Riviera Radio",
@@ -32,9 +236,29 @@
     {
      "name": "RFI",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeTVWa3ppeS1DNDA4RHgyRXR2cTBzaUJaaVY0THNMcW9RT0ZkQnhsUjJEMGtsSVBkTWxqUnRUSTAtS2tVcC1XeE1EZk5YNW81RDBEWnFWSFBETS12R0FVTGs2ZkowTDdTUDduU2xTSjlfSDRZbUhDa0Z3R1dNOEVwZUdodl9WZFRxOExwYkkyaTg3dWlibjV4Y211TDZBTDcyb0hoNHpyM19POXN3V2paLVdn?oc=5"
+    },
+    {
+     "name": "TRT World",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzM0dDTTFJX1kxYklDX083djRxajdIamh6eEhHSGt1dG1qM1ZXbEJBNGJ0dGw4MXlJNGJxRV9fSS1WZlBhaFNtR3U3emZsTDNEOE1ldTE4WHY?oc=5"
+    },
+    {
+     "name": "France 24",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcFczaXUzdzlHaVoyT2dGcEk0eFhTQUlwOVRNc3IyUDhTMFpOWUNtSUI2bDFQWHp2T0ZBUjFmeml5bUNpbVh0dlJyOVI1b0VjWlFkSVBLVEpGQURBVjZQclVIU1ZsZzYzZWRJaktfS2p4b2c5elJhQm1TZjJSd3ZYcUEzYms0UVlkZDdVNUJubVZEaE92NmtKRHctcElOY19BVzBR?oc=5"
+    },
+    {
+     "name": "AzerNews",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mWHBOU2VpYkhwaERCdUdyNjd4b0xkanVGSVloYkVtQ0lUbDktaF9nY0pNX0l5WExnSHRIZFUxZjk5cWVWVklpMnVBd2JxMnFSdFlpMQ?oc=5"
+    },
+    {
+     "name": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JeG9vQ3hpNlppWFNzZk1faFpScnQ0STZ0U3dlT3NkOWFuUUJfQldSTXhPNEhFcjhhQUxUa1RMMGR1UnBWRFYxaktwcFJEc3VyRWNrRTVPcTdSN0dTQVJXdzhPYVlSNWhfSVJfd2tUVVVOQQ?oc=5"
+    },
+    {
+     "name": "Xinhua",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10eURIWGtKaFhEUUFNRy1lNURSeTYyTDAtb251QzBxdjRlMmZSakNVeWw0b1hJbWdYNkZhcWxHR1dzYVF6a0RZODhRU1pnZnZrV296eTFSQ0tKeDZJNGhrdkxTUVZTOUNJMGNjOTd3bXc1ekFIOWc4VjQtTUc?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T08:33:00Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -55,7 +279,7 @@
    "reported_at": "2026-12-30T07:23:20Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The breach details are under investigation.",
+   "alleged_cause": "The cause of the ezTaxReturn data breach is under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
@@ -68,9 +292,53 @@
     {
      "name": "SecurityWeek",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXhPZFU3YWVCV3NkQklIdXVvQ2c2SnhwaTNBa2Y4QVdYMGdzRU9MakgtSDRJaTVXT3ZCd1RXM0dXQl9RMXh2MWxHekViYmx2amxoSTdlUXdTX01XLWJ5ZWVTclpoLUFYanFMVjdzR3ZoVWZBSnE5S0FQQXhJQW1GSmgzazJ4eW_SAYwBQVVfeXFMUGRhSFlSMFJZdE5vSnFYdVZlbk4teTVBZmxlc3Rha21NUk1EbW9INnVPdUw4RDdWR2pZcy1DVjFfaG9YMUJDblh1TGxHVEtwd1R3Z3o4bFoxejU1WGhZWUdkVklMc3VOXzBYR3ZLMUczb1hoYmxuVmRLZ0N3RDRqbDE3UkNteWpLXzVyT2s?oc=5"
+    },
+    {
+     "name": "Claim Depot",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvdDVyMmFqdG9NaW54cFo3NGJVVkIxcFE0YlVmSUZ1blFFa2pHaTlPWkVGb2lIZTNNbHUtY2pEc2xlMlBNWXZ2am0xSFM1WlBReEVDWGVBa3BBMWVEcGlTNkJ4cjdzdmtGTEE?oc=5"
+    },
+    {
+     "name": "Claim Depot",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aSnJlbjRqdWlaY2xxOGlfSy13ZWJtRmhNQ0d2LW01dXk0ZjBzbThSRzMtR3dNYzhRV055N0hvMmNONENzb3p4aVVEcDhHQ1JRNkJPSlRJTGtoNDRPM2VVaDBkbDlaQ0s2eVdPY3FtS1c3alVKcW10WUN3?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T08:33:00Z",
+   "updated_at": "2026-12-30T16:28:38Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "398c40ddce04825a",
+   "key": "news:israel-accounting-software-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Israeli businesses using accounting software",
+   "headline": "Cyberattack on Israeli accounting software cripples businesses",
+   "started_at": "2026-12-30T07:11:23Z",
+   "reported_at": "2026-12-30T07:11:23Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A cyberattack on accounting software is still disrupting thousands of Israeli businesses; the method is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Cyberattack on Israeli accounting software cripples businesses as tax year draws to a close Ynetnews",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Ynetnews",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TRjM2dGFvanVLWWppLV9kNHdJVEktWkdjb2hrU2wzN1M3SnFyNW5NLUhFV0FaeUNxeEc2eVIzeUUzdVNTbmpLMk9VVk4xVkhXd0pZaHdPWEFaNnNtZHFEclV3?oc=5"
+    },
+    {
+     "name": "JNS",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU01vNGxacGV5cGFEQVM2amMtdldOaWZaenE2ZGRRenpWOHlvRktxc3V2ZDhjNDlkd1N2Q21tM0EtWmlLREZUWDdBOXdwWFJpT1BEdERxLWp5bmkxMUtqc1B4THkxdTFvV3RmSWdueEt4U2t6MldSMzhXOGlvc2RQM3N1LWxaNlZhLWFnYUtBcGp6Q0tmY09ndjY4V3ViZVg0dzZvWA?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -155,7 +423,7 @@
    "reported_at": "2026-12-29T19:45:38Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "A cyberattack hit a government office; the cause is under investigation.",
+   "alleged_cause": "Authorities confirm a cyberattack on government systems; cause and details are under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Slovak government office hit by cyberattack, basic services unaffected StreetInsider",
@@ -168,18 +436,26 @@
     {
      "name": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFhQdGM0ZW9yajhRNG9wbnpkTUZobjB1M01vOFFmT2ZGTUZWUldHMlFpeGJmdHJGOHFLOTc2Sm5acC1WVXBGdE91TVN1TnNNTjdpeGx4bjg0WDRfZGtxamstNUpHTE0xdV9sVUg3OU1TRU1UeU4xMER1NUZUT1lEMVRoQU93MThkMmZoeEkwRmU4MzRFbndobE5jNGtiZmRvd2UtUmxDS3R5YWlkdk0xYTNwY3FSS00?oc=5"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/slovakia-cyberattack-government-office"
+    },
+    {
+     "name": "The Record from Recorded Future News",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3OE1nMDhFeE5wVnY4SDEtTHRyc3NuaEN1QW9zNUtKMzZqTkxiSTgwRElFYkpiQ01rdTJxeHJNdUpxS3N3eFNrbER6YWNNWGNmQXR2LTZsZVhBcnI0SDJOblprVWh0V0RiYmYwU1FyRQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T01:24:07Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
-    "reach": 0,
+    "reach": 1,
     "criticality": 3,
     "impact": 1,
-    "duration": 0,
-    "coverage": 1
+    "duration": 1,
+    "coverage": 2
    },
-   "score_total": 5,
-   "severity_note": "raised to 3: critical system"
+   "score_total": 8,
+   "severity_note": ""
   },
   {
    "id": "343dc4eeceead221",
@@ -225,7 +501,7 @@
    "ongoing": false,
    "alleged_cause": "Google says a hacker stole code from two Gemini AI models; the method is not detailed.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Google says hacker stole code from 2 Gemini AI models Yahoo Finance",
    "detail": "",
    "sources": [
@@ -416,17 +692,65 @@
     {
      "name": "ABC News & Headlines – Australian Broadcasting Corporation",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1kxYjYxWmlqak42LW1ld2FKNHlQTHNLdkN4VjB5Z3RwUG9hYmVQNGRZT2hxTzdXT2tFRHo3dWdtMUtnUGFMZmNzZm1QYU9wc1BKaWoySDI5bTRxZklsazEzZFRTY19wU21wbGhNTnhjdnFzN2dPV0lQSHYxU2VsRVN1WkdKTVpTdE14OVgtQkRzdUtqcm1xM0VQcDVDQVdDbTB4NQ?oc=5"
+    },
+    {
+     "name": "Homeland Security Today",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNEVHOS1uMHdZdDJmMlJ6TjhSQjJrRWt1VE8tY1RSRi1za1ZsUXJqcTlmRWFfMVdLWUpNRm43TTJOQUZOekg0c1VyNDNOZEhFU1poY3pJUi1QN3RIOU85WHFMZW5kWmVvdHREZU1nakYtNnBTSlRkYVJBRG1POUNFWDEyc3Y5MWpRSDJFT1dUelR4WTNRN2hpMmlpS3ZxOG40eWhMYUd1alUxSTJCWUthaWhmZ3RXUjJ3QUFzbC1pOUNiUURxR2xpRnlQVjZ3eF84bUE?oc=5"
+    },
+    {
+     "name": "Bitdefender",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGIxOHR0WjNxS1ZDUHMzbjM2ZXBqVllBakt5NHJZRy1OS0ZST2Y0U2dSVFRtcXowWk1WVXJ6cnJTaWFndlh0ZjdBSHZHTzBiUlR0djY3RllfbjFtYzRaMXJjaFA4cnlZVzdhS2pRa3RCSFRfRHlxT2RwNEVEVTFreUx3SDhBdWlSc2pSWEpwSkRMaG1wVlY0NHFhYk1RSUxhaWhBZzB3?oc=5"
+    },
+    {
+     "name": "Distilled Post",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZVVkODZBd01nYWh4SFp1VjNwTUc5X2hSd2NhcE5NRkV4eTBpMHExcFF6a0lqbmU0enZ1Um5wcGRnV0d4VVdLTVhWbDZlZWF5elcwWjFVTG81NnQ2a013TTRMUjl4SmttNGdsTVdTMXpSSlhSaFpMbHh0T0Q1UEJ2bHo4UXhBakNwRFZlb2RPRFVhSDlzTVpUeGxpX3RpTENtZW91U0dXejRZc3JveUJkZg?oc=5"
+    },
+    {
+     "name": "Mashable SEA",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT1JaZVF0cXhXdmNBRWJ2VFQ2cE04emlvUkhxTGZERmx0NGZZYTJQSVpOMTZPVU0yYVZDdF9iQjZ0QzF0dWNfQkpXZ0ZMNGhWc0ZhX19vYm9ZLVU4TjZsblBkRnBLT2Q5ZFRfVzA2UGotd0FtdXhyMjFSSVpNUm1KTjBXLUJyWG5BcE8yaQ?oc=5"
+    },
+    {
+     "name": "Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPMzlWaUF4NlphS3JKWnczalRkV3A3X1pKVEpZOG5mQVIzbGVwNTdEaHh6U3hoUGhMLWFPTndRdl9EQjRLZThNVC1xRXRPMEZOUzlRS3B1anhwZ2xkZ0QtUVZMaHJ2UndxckFVMTl1ZHhnTXNRUjkwaU41UjFtUlM0NmJwQm5fTVdOUFBsUHFMWktOWk1XeTdGdWpjT1pVdlEyV29uUXdTN1VZTjNtRjBUNm1ZTVRVd0xHTzMtQ2hSWWRxSlJLYXlxbGdveVNQTEhwazJESldUWHJhZnZBOGFEc0w5eXNpUUpMdHk0OVVaQWl1OTF5VGJ6Z1FGM0J4UEZ0Mi1LaTgzUGtmNXBGVVVBRGVHYkFUQTAzck13MlRMcWYwSlhOZ0pyZlotdGlZU2MwbF84UFQtTkpfeHNLZDlueXpET0N6QVBjakE?oc=5"
+    },
+    {
+     "name": "Cybernews",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xQW05OFdOa1dfdEg0V3k0NjBZX2ExWW15aVl0TUpMSktuS0NqZno2Mm5HTzU1WmVoVS1WVmdxbHRxUkJNMzJIVWxraXJFRG1VbzNTTFlqd0h5ZlJFZW5NSEF2VzFaVXhWc05UZUNpMnhEU1U?oc=5"
+    },
+    {
+     "name": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU2Z3MWJ3LWhqaEtrcmVOSzVsZ3RYZlFZdDNla3BKVmlhTmlZLWdvemFnTFlfdVdQUWtXSUdfMHA1Tnk1aHZ3Q1hNYjFCc2F5XzA5WGVhYXp2aHk5bENMdHFkYkxmX1BJSkNsd00zZGtxN1JLZ0tBekpmaDFId3NYZEpQa1RxZnZkdjh0b182Mmg5dDA?oc=5"
+    },
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec/"
+    },
+    {
+     "name": "Business Insurance",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWRTbVNiQjdhUFhzN19FTzd2LWZkLWx4SEkxTUFWaUkzUEcxRm5kcEZ0cTU3SFZRdkVMeHphM3pVSzdhSWtmQkFJWHY1WW1NUDVjSDNOcmtKS0VDbS1XWkR0STEyZk1adFB2SWk5Zzg0WFIxS0lVc0lMNkM4WGFab3ViRTNETDF5dnVpcWlvNk5tb2M?oc=5"
+    },
+    {
+     "name": "Proactive financial news",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ21SUEY2Q0I4N292bzhIbGU4X2p0ZkxKQ0hMSk5sLU9kR2xMTGVsZHROdUxtcUhpQW4tZ0ZDSl9uTFExRzh1SjVXbUxzUW1wbFhiUlhHR094TGdmRmQwNkFnQlUxbHJLSzE4QnJUUEpwMEZZVWJ0ZXEtMEJmSjU3OXhTbjVfVUZHSDJ4U2p3ZWJMVVFta0ZkaTRjUEhVUERFcUpqQ2ZscWwwc3ZPaVVGMGZRT1BVdm40QzM3a2VyVURHbXJ5ZzhURWYxTTBHZWJVUVF2T0prZ2trZ0Qz?oc=5"
+    },
+    {
+     "name": "Fortune",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb1A5dG05bzVCRDZ5VFdwT0IwRnQxX0w4MFRBWUxmLW1JZk5Tb19Jbm80R183UWRjQW1VTFEwbE54UEZlMnNJYzRFSzdqTXc4Yi0yVXd6T0d5OE1qN2dsZDNQT3ZaajhFN0VOSXpldlpxTFJvQTRBZUllM2pIZTREbEhrWWJWc0EyWk1WLXI1c2x1QzJzenF3SE01TnllOW9KRDc4TDdyZ2s?oc=5"
+    },
+    {
+     "name": "Taipei Times",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zMGppZTRpbFlmX0JsVWlpdUhKcHFhZGRxeU9PSFVZdWphalEydXg1akpSaVJQZDNxcWxnX0ZMYW9oNE1yYl9zN3RWUXZubVFHOTRRMm9xMFd2M1dVUC0yVzZ5VTRFSm9jS3NSZ1dXX0VLOUVvYUE?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T08:33:00Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
-    "impact": 1,
+    "impact": 2,
     "duration": 1,
     "coverage": 3
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -479,7 +803,7 @@
    "reported_at": "2026-12-29T10:30:06Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Under investigation; reports say a cyberattack on ministry websites leaked personal data.",
+   "alleged_cause": "A cyberattack on justice ministry sites exposed personal data of foreign travellers; details are under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Personal data of about 398,000 foreigners leaked in cyberattack on justice ministry websites Yonhap News Agency",
@@ -488,9 +812,13 @@
     {
      "name": "Yonhap News Agency",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtT1dXaERhU3NESU9oNmM1YUJsS293VWc5anRkamNndFY1TnVnbW1ETkhWVzBuU1ZiMGtfMzAxM1E2YWlWS01LaHhsNmd2NUc1eEFvbUJhdVVYdw?oc=5"
+    },
+    {
+     "name": "Euronews.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2xMOGhpTWx6YlhMd3FSY0p2MlRkZ2tLa2NadVJyZ3VwaVlFVjM3MTFXTTZLd1ZUdldlWjVTVEZDYk12QjJpdkFwUDR4cVhweTZ1QjZnX1VUWmM3aFZTdkZ5ZFhfSGNlRjZBT3MwNWdmZzByWGd3Z25BMWpDT3VKaXExZC1RUWZPbjJNTENzb01wa204ZXVNc0lvWk1aMUxsRUZXVEZJU01QejlrTVJhUXVFaGhpSjRhT0tKQUdB?oc=5"
     }
    ],
-   "updated_at": "2026-12-29T12:19:58Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -748,9 +1076,13 @@
     {
      "name": "CyberScoop",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFJmN0NoSWxfM0thTm1VLWp4RDkzOFlRYkc4UXNMRk1GajhTeEdQNlRMWDZNbG5YLWFMa0thT3NkN05PcG5vMlFpX1dUckNfMHE1c09EV3F4SWVyMG51Z3VnVUUwaUZZMER4QzhTa3VmckQzMVA5amVsNUNOWG4wWlZVNXBmNXNaS2NZeGdvWHRoVzJX?oc=5"
+    },
+    {
+     "name": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjVMRUFYcUpLbURNNjFVeFZiWXBzVEJEV01YV0Q0b18zd3J0bC00TlEzMVk4dE1tZmExLXlSTzNtcElVc1dBOEFOSzY5ZXFjSWJaeU55TmluM3hhanN0LXFuRHpUV1I4TmJsZ0ZzWElKRklsM3NKR3V3OFAxaG9sSUdxZER6bnQxcTV0VDl4UnlRbGUwQTJ2c0pwQkp3RkFGaUU4?oc=5"
     }
    ],
-   "updated_at": "2026-12-29T20:13:12Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -1032,9 +1364,13 @@
     {
      "name": "Claim Depot",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GZzZySXJLc1hNblVyVFVXYnVvSHJ1d0w4UDZvanV2TklfV1p3TXdlMTJ5SlpEMWZickR3dnRlcGpscENFUlM0RmxlYlIyVnBRQVNwTjBvNlVUV0UzbjliVVhKOFJwbDVIMnNB?oc=5"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
     }
    ],
-   "updated_at": "2026-12-29T20:13:12Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -1520,9 +1856,13 @@
     {
      "name": "Around Prague",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLWd3THVDM0dDaEQwTnRLRms5YlA0UUJ0bTRMeGNKVjBLRlhPTmVmaEptQUh3VHhvQjF4Mk9DZnYyZmNVWlRHNnZ6RGI3VlZWeDNMWWREM3FLZmU4S2VPd0NlUjRYSzhsQXdRMEJRd3htaHVNbkxfN3UxQVFzZzRwVUJ5MVFNbnJ4TzN4Z0ZYN3hSVkNnck43ekU5SmgwaGlJR2dfaHdfYmRzN29xWk0ybFZQTlN5QkE?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc0VYZENWNjNZRWUtalZIQXFyRHh1VGItZ0lhaDUyY2gxenE2QTJtOEV0UTYzOWVFc0swUGJOZmV2MEVSSDhlQldyVzdEdDRPWVlDRG9iY2dHaEp0OW54bWhmcVhaQm5WYS1SS21xWTlYQXczSTg3Y3BwSlpDZXBMay14dW1JRS1DdzN1S3RvVXo0UldmanE5TWgtZ1EydnZhc29RVVFFb21CSV9NSWdjLTNETkh4U0lIMVBWZ2c4SUl2T2Z2NWhfbmNtTQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T08:33:00Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -2080,9 +2420,13 @@
     {
      "name": "Escudo Digital",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb1N4ZW5DSmVmLXV4aTJraFA3YWZJNi1sbDVFVWdCUWIwTEpZRXFSU2hKRDUtMERMT0ZZa25wa3A4Tl9JRlpqQTh3bmh5X3dGbHZvUHMxUWVqVENwRWw3ZVVldW5lS2cxWTVqdjRKTmZhcFc3NnZRd1B4ZUtFaVU1ZlczTkl0bGpGQjcxOGVjd2NBWGVXZ0c0eG9kdDdYX3lPem1SU0h3d1luVk5tbHh5bGN3R2U0cFFkQ184MVVxWm1jZ3k2RnpOMEZmWFV3ekFWNmZuaHM1bTc2aUk?oc=5"
+    },
+    {
+     "name": "Times Higher Education",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSFBjVHBsN2hvcEExSEV3em5sNGdHOEJzdlJ1bFNrNDMzR1BCZ3d5bnpLdTNXME5xVEpuMEs1WFFZajZBSEpSZ1lySDNJcmV2QllSVVZkREtlTno3eWJSdmlpV3lXdGFrbVBlWFpTVXRzZk5aNWM5aUVsQ28temF0SGdOX2JLbzBTajRCNEZJYjhvZHh5WklWZ3Z4SE0wRGVMaGtYNDNsVQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-29T20:13:12Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -3548,9 +3892,21 @@
     {
      "name": "Cybernews",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52WWw3WnlQeEFwcnlJaU54R3pubThaTGo1TUpfWlBjejFMVjl5VWxTUTllMjdiTHhBd0lDbU9UOGFJZDlULUQ1cnpmYk80MVhSV3d4eFBEc0VyVGdnZ2V3RWtCbjQ4TV9aU0g5N2xXeTkyT1BaVXRJV205MzYwWGs?oc=5"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+    },
+    {
+     "name": "FF News",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZYjdkd2FQU0pISktKX2czZXg2YmRCbDRDQmFRa2h0VHpXSXVNWUdUeHRlZnZYTU91QTczc1k5dVZ5M3c5Q1BlMERpR20xX2p2eWNGajZ1SUpLMF8xelJ0UThDZ1hITUU4cm1WMHRibmV0QQ?oc=5"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX3E4b1BxSTVlSUIxaldFb0tPb3RFV3JDLXo5U1AyZDAwcXgzWjV6enc4X2d5RXV1M2piQTNoa3dHTE5hZlh0VFkxOTh0aS1NNG1jM2lkbW9lcFJRUnc3OFlTUnRsN2pUUGhYTVhiUm56TmgzQmNDNHBfYnlhVnJrQUlqUE01SUt6Z2lJUGZNWGtNVll0Rmx5QnJjQQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-29T20:13:12Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -3868,9 +4224,13 @@
     {
      "name": "Insurance Journal",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uN21kcU9Jbk4xOVh3X2UySTdobXRYenhrSkVwVmFSTFFYTjRFVnk1THdWdFhJME10dzUxVVlzN0Jvd0FVUXJ1dHA0SHhWM0FyV1RCLTF2LTV1Y0haay1wSl9kWVo1cm96MWxuUFgxWFpaajA3b0hkQmVNNjdrQQ?oc=5"
+    },
+    {
+     "name": "NDTV",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObU53R2FEQ0FJXzZsSjBNaUhKSkpVZlp5dHlxVjl5cEdMOHdyZmE3WUtueGhyN2RTd1ZtY29MaTBTNmFlX0ZGdV9sa0hnS2sxVnlLeXpqVW9IUlhuSnJZNmlsUEJWcVBLYURuNnhHM2xQalRCNjctZmowTmZPMDE5THBjZWxqcGJMeE9MeWtyNVZMdGhYZHpuUlBQVC1xWENkQ0RiYWFjMS10TUFEZ01HR3dNdVlqTWpLN0ZR0gHDAUFVX3lxTE91WVNaRi11ejdBMW9QNmhkMFhhUEV0b3RSZFEtYTY0R011a1VRNktxSF80VUVPRk5VR1habk9YSE02dVhlX1lYUmFiVHQ2R3RwSDZFTXh2aHJHZmthYkxGZVVxNkdNeUI0NjVycGs0LVhIZE5LMVRmLXlDakY1MzVvZ3JvMmlPMWJ0WnVvaHhleVA5b1dzQ0lib3dOcmtHb0lCSk5Cb1VRaTVsTUZCTHNEa3FYcDRZLWFWZ3Z3U05HZlhvYw?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -6748,9 +7108,17 @@
     {
      "name": "USA Today",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0FYWENYbk96eEFMZGx6UFBTcGdvVnNvZk5sRlJrZXE3ZkY2VlZYdkpMaU5GYkFmNWZhV2RyUUwwUlNxaFlHUmxJWDhvYXRYdXJuXy1tb0FPY3NSRkV5bmVUeWRBSVdNbEtzcDlSTkYtbkZOWjNvdjBwNlh4RWl3aE9Jc0Z5bnVTbk5qRXlvNDBYRTBWaENtcTJuaU1mOEJIbll0RkV5ODU2Y3NaSGRwZm5NY3lkZkRVM1NzeE4yZDM?oc=5"
+    },
+    {
+     "name": "Latin Times",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYWd4Q1VweWxJTGRlT3RmRmxxa3J3bFJlcDJ4bmpPSFppZTFvdXdMeUJMdVlEQVRhWERlZ1gwNXlETDRaVFE0d0lEdVg4MC1PSWxDaXN1WENoeGlVLVYxck5lYm1HTV9vTjlVTkFyMUhYdTNJeWE1LUNoWGNERVpDWEVnQzRTX2xoY19z?oc=5"
+    },
+    {
+     "name": "Democracy Now!",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLUlWRFdmVGhNZ2FCMXJZWmY4RF9XZWlhLTRWa2J0YnFEZDBsTllqVTYybXE5VFk1VWFCODU2Mk5aNHdmdXJtRXFOUnI1d2dCVDF2UV8wUnRCX0FFbEhabnh3RVdFQUxXdzg0dUIwdHpudGI4eVZTc0dBR0FvaWprSThiUHpxbm5WSldhV2s2aWd0WGpMOVlqSHJCUFZUWVhoU2MtdmtPZEM4Vnl4MU5vbGZGbXFxTE1JQTRpX3dFS1hIN2stN2ZzSUhIbw?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T01:24:07Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -7416,9 +7784,21 @@
     {
      "name": "WKMG",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUm5iakNuQ1ZOQWFjbzVtQkJSUllKTGJ1cG5RdmMxZ0hITWVCTlR0NV96QVdzR0dsTVdWVWlZd0ZsYlRKLXdnMjkzUTNZOGRWVUh4TjRjTkFYb3U3STMyZUc3WUFGN0g1MkllVnlfMTJpbkVScXZQUVJwR2YyV1E3QTNXVjlzRzhWUHlHWDZEcFh4MnJhNWRzOUVsaHFHcXhkOElTY2wxd1lCUkpXMHJCeTFKN28?oc=5"
+    },
+    {
+     "name": "FOX 13 Tampa Bay",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OVFBKX3UydW93SFllZWxQX1ctdFN6SzFGb1hSdklxUHBMeUhOZHlMLU13VTFaOEp6X09HbkZObWlOcGdjQ1BkclNFMnJaSzgwcXlKU2RIam5ZeW14Z0hTOVdB0gFnQVVfeXFMUDcwTy1uZzBvYTY5MVVJOG9Ha0hkSnU0cXdtUlhhczlNRERUQnFTQ0VSd3JNTlFjQmJpWnRMM1VXaVhoU1l0ZmVaLTVzaDRHdE9Ud2FwWUFDbktWckdaTGdkODlQSVpMQQ?oc=5"
+    },
+    {
+     "name": "FOX 13 Tampa Bay",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTXo1UTlSaV8xZzQwQXBNSjVnekZwWWxKMFA2OUlqLThoQWhkZ09MMWNjbmRhb24yVkJkczFZeDBUR1ZXcW5nYjdNVGxQYVdsTGpVWHdrTjMyQ3BHSFU3U2x2Q1hDd2lHM05yeHlEbnRvV01uTDVaU3AyU2VTc0dMbFBJLXh2WXVpTEVOV1JwcVhPM3hyYklSamJLYWdscFJXa1FlU2NtUjBUbi10dHh0UlhVTlF3eS1hMi1rMFBVa9IBxAFBVV95cUxOTHVBOUpsUEVNT1Y2ODhpRTk2Nm1DMjR2X0QtLV9PM2FTcXhpSjRqYWN1ekp0M3ZfVjkxSXF1R1ZWdWxNMnhoSEtreWthQ0VBV3hKWVpUR3lOLVozZVhmOFYzbEpFcEt3eWxWVFBnb0l3Z1FLV3JNY2FMMzJPam8yMUptQnhaXzB3bUhRRDV5Q0FwWFZDMEZVUUNnTzRQRzdyZXF5Mno5d09ldEJ4dHJwYTI4VThLaGF0UWpncFhKR0NTZUlU?oc=5"
+    },
+    {
+     "name": "Central Florida Public Media",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaG15MkJ2YmQ5dUkzVnlRcGdFOW9vbDlWZm82anVKMXhjUDJQbElGZWpvQWVHOXN5bFZjNVdLVDNpS1RDaWxWMnluQnpsdUdxWTRVUlF3cnBob05CWmNGazdEWGlRd0pFUVlmd19EZlVObUU4VnVKOHhTOE12WXFTdFhXQWJIeVU4T21qRk1fd3VvSGJyMVdWNlkyNGZ3SEtMdVBicFJaaXZ2ZDV0dFNWZ3ItZjhqTzMzTnJkREo2UnE?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T01:24:07Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -9364,9 +9744,13 @@
     {
      "name": "Digital Boom",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGdWI3SHBFNVQ5UFc4Y3lVa3pGdUdOWWI0c3k3RXJ6TnJkS2V4elQxM2hLcFpfUjdXSlFBTTNwcjhjOURuTWJXaUJPa2FHbTVLOWZObEJsTU1kWWtrVjB3bnhjQm1fSTV3WEpjTg?oc=5"
+    },
+    {
+     "name": "The Business Journals",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzB6VjZNSU9JVExUSmNuTXc3MGpzbDVmLU9KV2pkY3JhR01XajVocV9MQmR3NWVNQjRyM3hBU0JmVXFtTDJzZG01RUppeWUtUERhUG5RejRVaGpkejVhWEFEYzNzczJkUlZ0bkhZSjhvQi1oQXl5TFZXWF9sTlRldzVzckFuMERmR3Z3MmhkWQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T11:12:18Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -43953,7 +44337,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T08:33:00Z",
+   "updated_at": "2026-12-30T16:28:38Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
