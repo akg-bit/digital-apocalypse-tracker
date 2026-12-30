@@ -1,6 +1,118 @@
 {
- "generated_at": "2026-12-30T01:24:07Z",
+ "generated_at": "2026-12-30T08:33:00Z",
  "events": [
+  {
+   "id": "a12372536956abf6",
+   "key": "news:french-national-assembly-website-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "French National Assembly",
+   "headline": "French National Assembly website hit by overnight cyberattack",
+   "started_at": "2026-12-30T07:28:56Z",
+   "reported_at": "2026-12-30T07:28:56Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Reported as hacks of French parliament websites days after property owners' data was stolen; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "French National Assembly website hit by overnight cyberattack Riviera Radio",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Riviera Radio",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRTVlNE1DSnpmT2xLaDRjMjdjSk1fUEFJRmdfWUU3N0d1RzF4RjVaUFdsLW56SW94b2tmbnB4OFRzTHltaGhnQzByWXFVZG00TW1jY0ptZVh0UnF0QVBSMkt2THJaN0VjU0RQcGZSQ1NPQ3RHdjN5WmlZLVNKR2dlUFJWaXE3V21Oa0xQRGFyOXRIZWxTZFhscTRINlkyWERLTTJHYlJ3dkVJMUJP?oc=5"
+    },
+    {
+     "name": "Euronews.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU1VuR0szOHA5SEVWUnhRWDVvV2RWclpyZV90ZnE0MjFxbG1ZY2pBWDJpZDBpelpfOGNRd20zaHl5ck9CMTZSSEVlcFhPMnF6WG1hc1o3TkxKT21tOGxNUWJJN0xEa3VWQXVXV1c1SFBEdU1JclpUY2tRcTNFXzBkY2NubU1nQnNHZGsxdzBjblZBMjdtRVcwVU05TS1zbTZQS3N6WWcxVEg5VTljZnlyUk9menBzT0x0cW9SZm41aHE?oc=5"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQTRnVnlYdmxxdEI4b0c3V0MweTh4NldxUzk4aThLQjB3SFhISEV4WnRDNmlNdmJwTkxXMktFTXdUaDdjdlV3THJ3empYNTFURHZpZmo3VXRja1pBQTladWx2MWctT0pnUHozUU9iQjlVeml4Yk00YzZQR1ZNVk0yTGNCZF9VMUp1Y19KZnJqTEN2MFpMNzR4dWlmTEdscENIZklERGFNeGhJNExQcmc?oc=5"
+    },
+    {
+     "name": "RFI",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeTVWa3ppeS1DNDA4RHgyRXR2cTBzaUJaaVY0THNMcW9RT0ZkQnhsUjJEMGtsSVBkTWxqUnRUSTAtS2tVcC1XeE1EZk5YNW81RDBEWnFWSFBETS12R0FVTGs2ZkowTDdTUDduU2xTSjlfSDRZbUhDa0Z3R1dNOEVwZUdodl9WZFRxOExwYkkyaTg3dWlibjV4Y211TDZBTDcyb0hoNHpyM19POXN3V2paLVdn?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T08:33:00Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "faab8b7e1ee44bd9",
+   "key": "news:eztaxreturn-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "ezTaxReturn users (US tax filers)",
+   "headline": "ezTaxReturn data breach impacts 2.6 million people",
+   "started_at": "2026-12-30T07:23:20Z",
+   "reported_at": "2026-12-30T07:23:20Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The breach details are under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+   "detail": "",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXhPZFU3YWVCV3NkQklIdXVvQ2c2SnhwaTNBa2Y4QVdYMGdzRU9MakgtSDRJaTVXT3ZCd1RXM0dXQl9RMXh2MWxHekViYmx2amxoSTdlUXdTX01XLWJ5ZWVTclpoLUFYanFMVjdzR3ZoVWZBSnE5S0FQQXhJQW1GSmgzazJ4eW_SAYwBQVVfeXFMUGRhSFlSMFJZdE5vSnFYdVZlbk4teTVBZmxlc3Rha21NUk1EbW9INnVPdUw4RDdWR2pZcy1DVjFfaG9YMUJDblh1TGxHVEtwd1R3Z3o4bFoxejU1WGhZWUdkVklMc3VOXzBYR3ZLMUczb1hoYmxuVmRLZ0N3RDRqbDE3UkNteWpLXzVyT2s?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T08:33:00Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "31e682b270ffcc6a",
+   "key": "news:ecuador-government-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Ecuador national government",
+   "headline": "Ecuador says no citizen data leaked, but ID and passport services suspended",
+   "started_at": "2026-12-30T03:25:07Z",
+   "reported_at": "2026-12-30T03:25:07Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Ecuador says a cyberattack did not leak citizen data, but ID and passport services remain suspended.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "Ecuador says no citizen data was leaked after cyberattack, but ID and passport services remain suspended Latin Times",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Latin Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNckxHeW5ISFNTNERBMTZMM0RIeVJhU2R1VnRmZ1dPMVZ2SmdadTQ2RFhQVU9QMWpjWG81WURNUU5ORWp2MnhONzhpdlFzM29ieENwZXVNUEp1UnBDWGxtLUZ5cmtZRkVSQzFISGw2UmVoRlhYbmNxWXRKaW50STA2dFlYNGc?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T08:33:00Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 2,
+    "coverage": 1
+   },
+   "score_total": 10,
+   "severity_note": ""
+  },
   {
    "id": "151bde5604daa1d6",
    "key": "news:ridgewood-nj-cyberattack-2026-12",
@@ -268,9 +380,45 @@
     {
      "name": "조선일보",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa0EtSWdiTjdaNk9nazBqb01IOVFqX0VqYVFJRlpVU29HSkZOcmxsTmZzVkEwZlVTcEU0eUpNRmdWQ3dKWUdEM3Y0cVpfYVZBVENJckJrODd3ZS16dVBhN25iQXVtSkc3VjdsTVR3eXViRmRLNkwwa2R3WVI0OEZpUndQbTNWZEJY?oc=5"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQYw?oc=5"
+    },
+    {
+     "name": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmdEMEhCWkZhSlBhR1pJNnF5b2VSbTY3ZkxvQ3M0YVM1UEpoaW9fRkhGQTA4UTUtVnVoOVFQa2dYbGM4UklPakJlMUQ3VlRiQnplMjdhSlJVVTRtNWpyT0MzeHp4dGJZSVZYUzNKcW44bktya2FNamwyTWFaTVg5QnpGelU4Zw?oc=5"
+    },
+    {
+     "name": "news8000.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3N3UVl0Y1ZiZjB0WXl4a1V2VVR0OWhneGt1ck1yWmpnZGNKNGpUb0ZBOG9ibVdiVFByM0k3aE9OZGVFMmhrR1NzQUtNSC1pbTlrUzlEN3p1TXVFV0JDbE1LbHFiSEZ5N2FKTGlQV0huUU1DSFhrQjlrOUJnM1ZURmdJR1l1ajB2ZWVDaUhtQ19EbW1wNEVJUG11MHV1Zmc1RUdwYUxUZkRibG5FT2tn?oc=5"
+    },
+    {
+     "name": "Sky News",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV1BzZFp4MFl6NFlsbUZHMTZXM2FSZVNSTEhYOV9sM1IwTW9mdnpRMkZzaml0bWhkanIzSHEzT05VNHNQTUdjWE9PR1RzWjdxOXpJNDZjbXJRMEd5aE5oSkFYOV9TTFRQZHhYT0MxMHBvUl9HR0RENElaUlg0b3prdHpubVpTRWF4MUpHUXJZeFcxUQ?oc=5"
+    },
+    {
+     "name": "Newser",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbFpkeThVVkdkUXZWZnVTVlhCYjBHZXV0SGpHRFBWRmVtUlpULWxqMHhLU2JlVTFKYkZvQk9RaWVCOW8zcDJ6bU9ySDNSdmJQVVR1bmVmZDRIaHY1VWp5OGkwVGhPTWtBbTVHeGFoUnI1NmIxbzdBWGxpaTFNZnl6cUtLM201Q2dCalF0NkVndmtHVGdMUm5ZMlRSU2M?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV1kxbGtxWVZDTm1mMUJGb2lOTmkxTjBHODRRYUlnN0VnUVJZZWMzUUNnQ0MybGZrVXcwWXZHN3NMOXctVE85dmIwNjJCREwyLXNFNkR6bWNBazQzNy1hcXhkSWRFN3VMbUZ1c3pmNjFwbU9DZDVHLWxHU2tZVFNkTG53VjMzdVhlUEdrekxKYmdiZ0tONEN6a2RCaW5EZ9IBowFBVV95cUxNZ1VUSWhoSmdzRkVKLWVVb3QtcjZ4bXdBSnVUNENKdExqZTAyTnA4ai0wM0lYNXVtYmlfUXQxR25LUHIzSERqSURaNnpNdC0yVGlSamJKenNMOE1LSFJwT1g5LXlJX3hONVIwaHFjeUQ2MjF0Y19oM1RoeS13SDA0aXhCTFV4X0VOREp6dTIxU0ZlTXpzejFVanN5WTZibkFjVUZ3?oc=5"
+    },
+    {
+     "name": "Cybersecurity Insiders",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0hQMUN3eW1wMWNZZzZVTFlIRnctR2lRUnVWb2lpbG1MNEhVeEhzRW1KRDB3S3pDUUU2N01IZnBQclk3MUxzR3BXOFVveEhnUWdiMnJwMXN6SGU3SFRpNzYtd2g1QWlCLXN2eEVMT1A1YURfcS0ydzVQNjVJSXQ5djNaZ3Z6SWtzTkhVMVVBQXJtNFdSTVF3WnhuWFFfU05MUVEwaWRWSHhYelZ0WWc?oc=5"
+    },
+    {
+     "name": "CGTN",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdzk5MXJ0RkgzUmdrUzdaSkE3M0pWX2U4cHpUYVR1VlpxZWVGLUEtWUc0MElieVV3NGg3dGhzeC1DNmFkQnIwMEVQS0ZpOGUtX0JZUEJzS1ljQXdvckRIQURjTnVjMzRRZ1JEZmJtQ0huSDlIakw4Mi11TEs2eTJLc1VBYjRkNGExZTFVNVhoRjRwUTQzRDI3M1c5WU5hNDJsZ3ZNRklDQkkwd19PWTdna1otQ1NyNEtoaFp5TVg2ZzhibFk?oc=5"
+    },
+    {
+     "name": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX1kxYjYxWmlqak42LW1ld2FKNHlQTHNLdkN4VjB5Z3RwUG9hYmVQNGRZT2hxTzdXT2tFRHo3dWdtMUtnUGFMZmNzZm1QYU9wc1BKaWoySDI5bTRxZklsazEzZFRTY19wU21wbGhNTnhjdnFzN2dPV0lQSHYxU2VsRVN1WkdKTVpTdE14OVgtQkRzdUtqcm1xM0VQcDVDQVdDbTB4NQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T01:24:07Z",
+   "updated_at": "2026-12-30T08:33:00Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -380,9 +528,13 @@
     {
      "name": "DataBreaches.net",
      "url": "https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/"
+    },
+    {
+     "name": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmtWSS1pME5LQVVrWmRTRklrTlQwZ3pNZmZvLTdMWkZ0UGRqdTZ6S3ZIMkNTV1BROUQ5NElGbG1GWGttOXdDLTFiVFNNRDZRZi0zaW94U0J3b3R6dXFsaXgxNjNGYUlldy1BUV82TWNIYXZKX3F6TUNDOS1zcjN2cmhqSDlUTUY2SkkyVk5ZaFRJVTdmV3JDaF90VVdiTEV5WFUwMjJobHFYMno1TlcydjBpLTBjSGF4d0dCcE9pc2NqUFRYdzEtVjdPQ1FaUjlTeXNrdVVyeDdqaFU?oc=5"
     }
    ],
-   "updated_at": "2026-12-29T20:13:12Z",
+   "updated_at": "2026-12-30T08:33:00Z",
    "scores": {
     "reach": 0,
     "criticality": 3,
@@ -423,6 +575,42 @@
     "coverage": 1
    },
    "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "56028a7e121dff17",
+   "key": "news:datasport-athlete-data-theft-2026-12",
+   "category": "data_breach",
+   "target": "Datasport athletes",
+   "headline": "Datasport hacked: data of a million athletes stolen",
+   "started_at": "2026-12-29T08:49:00Z",
+   "reported_at": "2026-12-29T08:49:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Hackers reportedly stole athlete data from Datasport; the method has not been reported.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Datasport hacked: data of a million athletes stolen FrenchBreaches",
+   "detail": "",
+   "sources": [
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQczVrQ29sVm94S2tHOVpPQjVrWW5EbzU0dDlEck5KZldfLVMyc0tFeG1mbGxiV1lJemdsRlk2SU13dU1vbkFqdHlTZnM5STQ5YURselJER0ItVm5vVndvYlhZTElGeDRoSGVraEUybVpjUlRqOWo5VnN3alJQTm13Q0VTMC16bHVJclRaN1hwOFdVamJxSU5mN2JhTl9GXzRjdFZnN3RPMA?oc=5"
+    },
+    {
+     "name": "Escudo Digital",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdXpwSGVEQkt6WjN6RDVrai1CVUpKUWJyV0x2Y3kzMDZYN1VqTFJSa1A5Nk9ETXRETkV4Sl9VdlBJXzR2VlE4TVBoX21hMnh3RXUwWkJJVGN6N3ljT01BM28xd3JzQjQzNmtVSTV0RkhPZDZxYy1kbUk1amtIVHNzUF9VX3FKYWQ5cmx1TGhZTE9sTWJ0M3NGdUszRUNod3phS0NCTXhNQ25IR1pU?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T08:33:00Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 1,
+    "impact": 3,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
    "severity_note": ""
   },
   {
@@ -678,6 +866,42 @@
    "severity_note": ""
   },
   {
+   "id": "3e69c9cfbb92b434",
+   "key": "news:standard-chartered-outage-2026-12",
+   "category": "outage",
+   "target": "Standard Chartered bank",
+   "headline": "Standard Chartered restores services after widespread disruption",
+   "started_at": "2026-12-29T00:00:00Z",
+   "reported_at": "2026-12-29T01:28:23Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The cause of the widespread outage is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Standard Chartered restores services after widespread disruption Newswav",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Newswav",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUdIcGNiY21LUUZoc0w3X2JXMzRMazN4aWtwdWYyVlAwcnVRN1hpNGZUeDdQMUtvNDg3b3lHNThzYVpzdG94YUdrVnVvczNBTUVMU2VMcWJQZFFUQVNDNkozS3k3cDN0dDdlYk9lQ0s4SEd6U1lkd2NWNmhuY3g2Ml9jRzJIdmVhS1F6c2hIS2dheklMd2NpRWR5b1NMZmwyTG5vWmYwOEY?oc=5"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZjNiYWhXWXJqbGV4SEFaZHhTaUd2dzhwblF6WUJaVWxseTZnLVZ5MldRTGV2SEk1bDdYNy1wNVJZNVlkbExNTV9NV1RtQWdhQkhtUHR2bl9yeUJ5RDJUUzRZUDZCTktJMDNXZWc1QUpPVHlzNEE5N3BNQXZNMWNaaWtuV3hOVkVra0s2NTk4d3ctVnA5d25pSVJLZFNwSXYyNmZhYzRadE5Qdm1RRENEdmNFemFUdnRkQkJmeEpZRXZBQQ?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T08:33:00Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
    "id": "350155993921edc7",
    "key": "news:maine-unemployment-cyberattack-2026-12",
    "category": "cyberattack",
@@ -764,17 +988,21 @@
     {
      "name": "5 EYEWITNESS NEWS",
      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPenRJQUdBTG5UZ0pvUDlrWVNjSXB3a29HcFg0UUpCQUNGWHpVNThxZnZOQVAtdUNBUHM0SzlZZzl1eWxVb195OFZWOXYycmhubVk1emdlZmZZakcxaTVkTDhCSnB3dW12V3g4OXY4WEVqUDU2aEZBYlZfM0lLYzJHdWlJQzlXSGpYdGRmdGhPZ1ZQSHlzeXFWUXZEUXFyYnpWOWhBdkUwVFpGSXFUaGxPNUdiZ2tjNWFqaFpPVjczQ3k0eXVXemVrRzNsMVJEbXNuWUZWMmJpaFJCSWU3NmhEQQ?oc=5"
+    },
+    {
+     "name": "Red Lake Nation News",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdW9fRC1zWE0zamVvOG9VWmFSaHJzeTJ1QzJTMlp2NUE1dDFoaktEOUlwSVJ2c19MSEx2dGpNZk9PU056TlVmSjNMUUtuWkxkMWo3UzgybWp5bnVEeG9SNjFUS1VUaHkweWVFNDF1cHFyWlRzNjJwbE52Mkd1a2JPN0RkMVNZVDJLNmdMeFhEaGtGMnVPSldseGxSQmQxMVBkODQ4d21FNTNzdjE3MTlmSDhMN2R4U3gwUGNsQ2tDWVN0Sk1Dal82czVSeEw4TGFfbENqLXRDRQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T01:24:07Z",
+   "updated_at": "2026-12-30T08:33:00Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 2
+    "coverage": 3
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -1288,9 +1516,13 @@
     {
      "name": "The Next Web",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtMjlzVTM0Vm1fQWRCcFFCVTVSVmFRXzJ0eGZGWFJITjZfRnNfMmhLdmRKZ3A3aER5VHpyMDlUdmc2QTFXOS1sVktTZ0tjbE9jOXl6UThLY2tPS1Y1VnpuVnlsN21vaEgtaEk0a3M0YkdLUHZJV3FMMEFCdnhfQjA?oc=5"
+    },
+    {
+     "name": "Around Prague",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLWd3THVDM0dDaEQwTnRLRms5YlA0UUJ0bTRMeGNKVjBLRlhPTmVmaEptQUh3VHhvQjF4Mk9DZnYyZmNVWlRHNnZ6RGI3VlZWeDNMWWREM3FLZmU4S2VPd0NlUjRYSzhsQXdRMEJRd3htaHVNbkxfN3UxQVFzZzRwVUJ5MVFNbnJ4TzN4Z0ZYN3hSVkNnck43ekU5SmgwaGlJR2dfaHdfYmRzN29xWk0ybFZQTlN5QkE?oc=5"
     }
    ],
-   "updated_at": "2026-12-28T21:35:33Z",
+   "updated_at": "2026-12-30T08:33:00Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -2092,9 +2324,13 @@
     {
      "name": "fox61.com",
      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWFBPRzFkRlYySzd3eDlWbFVwQ3VNZ2dNNFZMMGJtZFRKQjJKcXVOWDFja1VuOEdsWUx4Slp1V1hqR1ZyZ0NocTBSQ0tQSGR4VmxwckNlR0N0RzZjeFVwa01ueXk4NWJKdUxtdWd5R2NkeTItRFo2T3ZON0ZOQjBvYlRQT2dvOTJrS1RmMko0My1helViMEg0cEhFUlRkWm5qZnhwUFdZTDR1QUFtQU1aRWItbmlXc1B6WmFoemNxSjVjaGp3Qm4xV21Ua2ZOR0FNODE0VUpZVWdhRVhfRU53QzNONlM3Z0EzSHJoUHFnVzZfdjA0cXhraWFESTNIbXIzbW9TMGNVYw?oc=5"
+    },
+    {
+     "name": "WTNH.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPakZnN2czZkpoSmkyeGhHNDluUFI0Qm9GRkg4SE9QMkxCLVFKcDhhUW5teldvYnRiVjZHSWU3eFg3NnpsaWd3RTJSLVh1WnBJTllBY1Fhd01Pay1NdlBYWUNTMHZBOTNxanZzSVhOelF1V1dYTjBrU3VZeDV0aHEyZU5TUFJjSnpSQ1hCQ2w5bVB6cXZCWnU3VC1rNmxNS2JJemZvVy0tM3dTWkE4WXQxbFQ0c0haem9sbGJJ0gHAAUFVX3lxTE5yZU02SnlqeWZmbXhVRDBMdTNvMmlOdXhUWFMzbUFrN0ZGenJSQ1FZdEowTFBDS2ZZR2tEQloxVTFRa3Bmd0JlTG1ObGlXY0haLWl0Z2V6TmFvd095dlNZYkdpeXgxcElDRjhZMVBXcGp0SkZGc1plSXYtaUdKaXFiekZjMnpUM180THVGdVVXWUdLaTRiMy01ay1waVMwWjNKOHFob0VFRjE5ak1FdVpyN2VUSThCVE9wWGhwWXlLeQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T01:24:07Z",
+   "updated_at": "2026-12-30T08:33:00Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -43717,7 +43953,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T01:24:07Z",
+   "updated_at": "2026-12-30T08:33:00Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
