@@ -1,17 +1,193 @@
 {
- "generated_at": "2026-12-30T16:28:38Z",
+ "generated_at": "2026-12-30T22:25:18Z",
  "events": [
+  {
+   "id": "8bf8e9030ea9fcbe",
+   "key": "news:maryland-unemployment-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Maryland unemployment insurance system",
+   "headline": "Maryland unemployment system remains down four weeks after cyberattack",
+   "started_at": "2026-12-30T22:13:00Z",
+   "reported_at": "2026-12-30T22:13:00Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The unemployment system has remained down for four weeks after a cyberattack; cause is under investigation.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "Maryland’s unemployment system remains down 4 weeks after cyberattack CBS News",
+   "detail": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbXJHeTRjS291WWNkeFFoWklCckc5SVhUQzNKQ25Xa2p2djI3dDF5RmFLMGsyT2RTLTQ5NTNkYnFxOHlBV0hndXhua2ZBVGJGU1lNa09QRVNXbFdIM1lFMk9DQm1sQUpaM1B2djdRUnNadEVQWXE0OG0yU2FsVWMxcTE0S2VubjgySUJvck9yUXBNRWNqOUpmc2wyd2Nrdzg4aWI1WkFKSUFWcnFUMVE?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T22:25:18Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 3,
+    "coverage": 1
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
+  {
+   "id": "e9b78d161fffc3ee",
+   "key": "news:caselle-utility-payments-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Utility payment providers in multiple US states (Caselle)",
+   "headline": "Caselle cyberattack disrupts utility payments in multiple states",
+   "started_at": "2026-12-30T21:43:59Z",
+   "reported_at": "2026-12-30T21:43:59Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A reported cyberattack on Caselle disrupted utility payments; cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Caselle cyberattack disrupts utility payments in multiple states DysruptionHub",
+   "detail": "",
+   "sources": [
+    {
+     "name": "DysruptionHub",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0a1F6OW9EOGtYTXAtOWFxN0FHcUx4TXB3emc5ZlZsSW96cG1rYTJOUk5PeFRqODkzTS1EdnFaMnhPd29LU3FhMFdKcmgzTDQwTUl2VjY0bmVpaDFfZmsxOHpoR3dSZ3dKVUVrUWU0dkQ?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T22:25:18Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 2,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "2b0c8aac5429941e",
+   "key": "news:third-judicial-circuit-michigan-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Third Judicial Circuit of Michigan",
+   "headline": "Third Judicial Circuit of Michigan targeted by cyberattack",
+   "started_at": "2026-12-30T20:55:19Z",
+   "reported_at": "2026-12-30T20:55:19Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Officials say the court was targeted in a cyberattack; cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Third Judicial Circuit of Michigan targeted by cyberattack ClickOnDetroit | WDIV Local 4",
+   "detail": "",
+   "sources": [
+    {
+     "name": "ClickOnDetroit | WDIV Local 4",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNHM3dGszUUJZSFB0dWZScTVTVy1vTkg3T1VMM1pWbTZlNTEzZ2dsMTFUSmcwckZod3BheFA1Y3R3UXpmdWZZLVZSVy1fSVVyNXJuajNMTWM4aG5nYXgxNUxpaTJzUXBUVy1qMjFUN19JQU1lczhwSzNhVElZN1hGWFdqRzdMaUhOSU52ZDlmTFpKLXB3VEtsT1BXXzd4ZVFkT1VVQXctV2hBN2lNYmZpZFdB?oc=5"
+    },
+    {
+     "name": "Detroit Free Press",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOTVMdEkydnFmeWRBT0ZOcXlzM1Vqb0pxUWt6UkttX3BLaEpOSHFZazBacEpMWTdVQ1VyVHR2c1lSbWg3NVpySU1wRFBrTEpMb2NVN0c5NnlOSW9rY214aUpUUWFTc1dhWVpLTEpzbGo1QWRGTWl5NV9iaVdXNzMyX2lpMWdWZWVsOHJHcDdIdzlPR0RrTGZWVjdZOXF0U1NacFZya0hkZzVLeG9fc1E?oc=5"
+    },
+    {
+     "name": "FOX 2 Detroit",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRGZxaDVUbld6TFBvMjFiODdIT1VSTl83YThwNFRKaVN2aUZNRnJ6VXByak9yYXllN3E0MlpYZmFJQ2ROSHZOZHZRZkpNU2V3QkZ5Tk9YTHgtZDBjd2RWNDc0LWo3RkJ1NnluQmwwcG1JZVJ4Ymd1UXFyWWxEYkVfYVZFcXpkSGN0SGdVN2o4NjRoNXJ1UHfSAZsBQVVfeXFMUDRnWE45RDd3SFA0blh5QU5KcU5MOEdrVlEtS2xOWFFXYVpSMlF1VzVseFpIQ2ZTYUx1WHBOM0dyczY2cEpublY5MTlSMndBQVREbHJraXU1N3c3UldNWUlNQ05Ieno3QXNWQVpSU3Y5Z1JmcXFqYU42dkE0VTBtLW41UE9hNkw5alVEVlpjcGdhbUZrOEJhQ3JaeEk?oc=5"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYy1Ddzg4UzV0VUZRdE5GUUs4QTFraG1BdXNRUDQ5Sy1LTVUybHlzRlZHTzZPcC1ab2NUUHBVaWQza0x1NmQ4eUNkQlR1Z3lPX2tWckZCMUJDM0oyZVRXZkcwV2xpUmh3WkZoYmM3Z1N4ZVN1RW44bmRoZ2dDSW01b2RueDNucXhBTlpRd1hKcnk2SkU?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T22:25:18Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 2
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
+   "id": "46293d5f3e345aea",
+   "key": "news:baylor-scott-white-data-breach-2026-12",
+   "category": "data_breach",
+   "target": "Baylor Scott & White Health, Texas",
+   "headline": "Nearly 8 million Texans exposed in Baylor Scott & White breach",
+   "started_at": "2026-12-30T19:20:03Z",
+   "reported_at": "2026-12-30T19:20:03Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The health system says a breach exposed data of about 7.9 million Texans; cause is under investigation.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "Nearly 8 million Texans' information exposed in Baylor Scott & White data breach CBS News",
+   "detail": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNkI5c3M5ZDFUcjg0S1VUd3JBbUVkQjdlRTdhRGN6MnFYanVCMEJzQThsWDdJeDdzVWlOTEthQTZwRUdEWTdZQjAyR3ktVGpCTklzYnBuRWVXa2dPUEV1alpDcUpBcHdaa3NwS3ViZXUybFVDckVVcWdncl9SNHV5WHR6QQ?oc=5"
+    },
+    {
+     "name": "WFAA",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaFlQczc2WjF4WFVkYWZzeW0xWGJnM2ctNDU1MC0tUE9tODFSVDYtYlh5WHhqS1ZNeTZlY054X1FCMXIyX3QtaGNMOFpVOU5lek5FQkxFVFFsYk16R1c4TXNnWkc5X0hDTnhkLUpzUXpJdFEyM3NpNnZWVVc3NXlLZ0IyT013dFYxVGNhYlpNenI1THBaaUJ5WVI4OUNNMmszQy1sY2ZnQW10VTdweHZ2ZFMya3VUVmZINlBZOVkzd1NWUWZDZktxZXIzVTNtT19GdWFjLXpiQl8wbWZRVEU1QlU4TQ?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T22:25:18Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
+  {
+   "id": "b6c8ed49a5d38e0d",
+   "key": "news:henderson-county-sheriff-ransomware-2026-12",
+   "category": "ransomware",
+   "target": "Henderson County Sheriff's Office",
+   "headline": "Ransomware attack hits Henderson County Sheriff's Office",
+   "started_at": "2026-12-30T17:34:20Z",
+   "reported_at": "2026-12-30T17:34:20Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Reported ransomware attack; cause under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Ransomware Attack Hits Henderson County Sheriff’s Office Lexington Progress",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Lexington Progress",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFJITGRpZjBiM0phMThScnBVRV82LVZDcU9UdmtsXy1HTS1VRGp0WlI3T0hXcjA2MlV3QTBUS2VhMFlFSE1JNXBsQTVHanE4eDlFYkNjdHNiT0tDZEJtcDV0dG9IVDNNQ0MycE5SS1d1TmNUa0Y3TnNLUGpsNHVBWkxHbWVNcFEzR3ZlT3JwYjdETndHSHpaejBBR3VDZGNXVktR?oc=5"
+    }
+   ],
+   "updated_at": "2026-12-30T22:25:18Z",
+   "scores": {
+    "reach": 0,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 6,
+   "severity_note": "raised to 3: critical system"
+  },
   {
    "id": "f3bd93fdb44c7ee6",
    "key": "news:synlab-france-cyberattack-2026-12-30",
    "category": "data_breach",
    "target": "SYNLAB France medical laboratories",
    "headline": "SYNLAB France hacked; health, banking and SSN data stolen",
-   "started_at": "2026-12-30T14:30:11Z",
+   "started_at": "2026-12-30T00:00:00Z",
    "reported_at": "2026-12-30T14:30:11Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "SYNLAB France confirms a cyberattack; the cause is under investigation.",
+   "alleged_cause": "Support ticket theft is linked to a breach at Cegedim, a software vendor used by SYNLAB France.",
    "attributed_to": null,
    "severity": 4,
    "summary": "FrenchBreaches reports: Health data, home addresses, Social Security numbers and even banking information… SYNLAB France, which operates nearly 400 medical testing laboratories across the country, confirms it has been the victim of a cyberattack. In an official communication published on December 29, 2026, the laboratory network urges its patients to be vigilant against the risks...",
@@ -20,9 +196,13 @@
     {
      "name": "DataBreaches.net",
      "url": "https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZdlF1ejUzVjBEbmtIY01jOUVkLVV5NXpaek44emdJb1JtVzNPekJ4OE1oalNyYWZIV1BKVmFsUmFabEpUSDVWdlpyTmpQWm5wd3l1NG0wMjF2bExYcElldHFPSEt4YkJCX2phcDlGYw?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T16:28:38Z",
+   "updated_at": "2026-12-30T22:25:18Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -111,7 +291,7 @@
    "reported_at": "2026-12-30T12:22:33Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "RS Group says a cyber incident could cut sales by £100m; details are under investigation.",
+   "alleged_cause": "The company warns the cyberattack could cut its revenue; cause is under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "RS Group warns of £100m revenue hit after cyberattack The Times",
@@ -124,17 +304,21 @@
     {
      "name": "Hacked.com",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SZWxJWi1iVGdjMWVlVXIxcU5qbEFaMGdoTnB4Z2d0X05RTzFGZHAxMGx4QXJTSUxVUTVwLXFVV2hfLTB3RE43NXhzb3NlbTZuclJIVzVrQkdJMmVNY1hDVXctVU5tUGUzMl92RmkyRDFycDA?oc=5"
+    },
+    {
+     "name": "Barchart.com",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaExTMllFdGpXRjBGTDI4b2hmRUtHaVNzZGgyRHhxbFFvRDd6WC1PVXBUZmhtcTRjYkZRSVhURTQzWlZxSkd1NW9mMjg4cWV4cG5SdkZodEw3MlNuQWxlWHBnY1prNDJhb0NfNkVvWHIxTnNhb3RBdDk4REluWFFQTDVjUmdJeExUdW9rWFhDR1V3R2VWVGM0Y05SdWhQSmktMEVjbHFpOVkzcXpFUVc5U1cxS180bjYyZDlWbjR2X3FiX3JvTGZHQThkSlZvZDBORmFoWXhwSmtoRzRTa0ZnNHd6Ml80aG5WOFFCcQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T16:28:38Z",
+   "updated_at": "2026-12-30T22:25:18Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
     "impact": 2,
     "duration": 2,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -393,24 +577,36 @@
    "ongoing": false,
    "alleged_cause": "The town says threat actors launched a cyberattack that caused a shutdown of its systems.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Ridgewood reveals 'cyberattack' by 'threat actors' caused shutdown Bergen Record",
    "detail": "",
    "sources": [
     {
      "name": "Bergen Record",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObXN6QUpjaEFVWE1Wem9MNlV4WVNpZE85cDViRXBDVlpEakpkQVB3ZXU5NGY2cEU2TkhDTllpZmJWRG9BTlVzMzZ0c3NOdnRNbWpyLTg4VExxU01FaUtRTjJWLWpCRVdBNVhOakt1elY4U09oaVBOZ3Q4ckhjS0xBZ3pOWHM0UUlYZlpzNVhSTF8tYTBZUWd0UldCaDZwSDNIcWptcGZ4QTd0M2JUN1RaWHRlU3JqRlVLRXFxSDRXZUVsUzlTM2JKNTBpQmtDcFNTdGJCVFhKMko?oc=5"
+    },
+    {
+     "name": "Hoodline",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ0g0M2tyMWZMdWtXdVRuaTc3UF93cHJya1RLUWUtTGtLdU1IYkVkSkplY2gtR25rcmR1N2QyRW1rX19OU1dCTFZSVHlXM21YRkV6VHlXM2FVZ1pYd1daYXpDb2gyVWg0WFg0dml3eUpvUE5xTEk1LWJSWDhUeEFBT3I2bGNIY2RQbkJr?oc=5"
+    },
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLWhFSDVxeVBtV2lnYVNXQUFjSXR6eHBSZG94ck5lTHYxamxGYlZiRWNvSmJvSUphVFcyVjBZYm9HbEx2MHIxRjNGNml5ZkJyOGJ1SE5jT1p1WWx1VWVOU0w4MUZ1WWtreHg0ZWtrLVEya1Z6T0RnU1czLVUxV3dmWWVzODk1UU5LWkJQQnMydU43bnVpbklockxsNG1wY3VaME1IRG9yNThoRTZCbFRxbUJkODhGSFR1dkdsUTAtckt5UQ?oc=5"
+    },
+    {
+     "name": "News12 | New Jersey",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSmtGWVlEWV9iVDhBa1ZieW9HR3kyMmV4bjhILVR0YURXV0hNR3VFSV9nYTBNenN1YWpqQTZpMGdxdk5SLTNQbmRfTmhvUTl3M2ptSHRtU05VR2FrQUZCYlMwUWpYd1Vvb21RODVRM3lEanBKLXFiMHR4dEF3SVZZX1ZzOXBPRVJmQzZDalB6eG5tWVllU3g5YllnMDM0b0hHUWVCRUUzWmZCbVdFNld4VG15REFCUEtRZGlWQ0dPbjRSOTlHRjdta0I0NA?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T01:24:07Z",
+   "updated_at": "2026-12-30T22:25:18Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -740,9 +936,49 @@
     {
      "name": "Taipei Times",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zMGppZTRpbFlmX0JsVWlpdUhKcHFhZGRxeU9PSFVZdWphalEydXg1akpSaVJQZDNxcWxnX0ZMYW9oNE1yYl9zN3RWUXZubVFHOTRRMm9xMFd2M1dVUC0yVzZ5VTRFSm9jS3NSZ1dXX0VLOUVvYUE?oc=5"
+    },
+    {
+     "name": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TXVwM3VPLVZpYkVoclRnNWxxMzlTVkIwdDEzRVNVZ2dqaGZfQXlsMzh6bEJHUWNuYU1BdEZ1UDFZZFMwMUcwN1c3TmR0QzhTQXhWa1JDNHdFX1E?oc=5"
+    },
+    {
+     "name": "CBC",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxdHBrd0NXM0xFT3FfS3JGSHNoY194THFxMkU5dENvLWdXYWxoV1lBQnBPM3V0MkZ1Q0dCXzRGV2ppeFFjSXZyWW9TQUxfcGMzRlhqTm90SzB5QTlwVUx6ZkRLbkpzejVHZnJJWFFR?oc=5"
+    },
+    {
+     "name": "The American Bazaar",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTkEyNmtQdXEzY3lIbS05OXNFUnB2a1o0cUIzQWpOdWtWeHVGeFR4WUFWRk1uUXVlOUZCakR1ZkRxdGN5MlJHdWtTVzNzT3JMN0dyWnM3a2lNcXBZTzRvbXBJR3ZKaENZU0loX3ZVQkZWNldZZTBoOXl3d2Yzd1AwNVhwQWlSXy1m?oc=5"
+    },
+    {
+     "name": "WBUR",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QanNvVWFpRUZLSnZFSEJDRHVrZEZrX1dWaFBMNmFYR0c1SDhFZ2Q0b2JKUXBGNjZpQkRVWGtzSElvUldOVlV6YzdaeGo0RFBYQ1BBVUtLSk5tY05ZYW5lSklHcVhZSVFBQVh2TnVKcWM?oc=5"
+    },
+    {
+     "name": "Toronto Sun",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRWFDZUFSZEJIZUJqNXVQUkF2Ym01N1BRY09YeFMzYktaTldQcXhnQjhDNWRFVG5wcDlKc0hKTzUtbGdoRWVRd2FOLWM1TDhlQXpOYU8zcndpT25vU2k1MU1WbnVyWThpemVtd3pfU1hVNFpCNG9nczZYZ25wSDF4NzFUR002RzBUcXJPVGhKTUVRQi01MUE?oc=5"
+    },
+    {
+     "name": "WORLD News Group",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbXZhWHh6aUFfVUtIemlfQ2Rsa2ZVVW1Oc2E2cWtnTy1oZkpYQl9VZXgxM3FPNlFjbnVzNTJsaXRZMkVUZE10VmxRbXF6U05xRUZncHBmZkUybzUxaWtEOVVmbVhEZkItbktUaFJDRUVXcm1valNBSlRMaXBJLVU5ZnozNDE5ZXNqLVRBZQ?oc=5"
+    },
+    {
+     "name": "SDxCentral",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORElVYVlrSmNZdDRCLXlFWGRYdWVPY1pZOEc2Y184SzVDNm4xeEFsZTM2dFU4ODh0ZTJPY0JwbkQ2UThfTkdvZXpNSnRtODZNZnBzdW0wNWo1dWNjbnFNU3RiS2d6YTg3cjF4VHJOam9jbXlZOWFKaHRhNV9ZeHBxcXFpZUZPRmJn?oc=5"
+    },
+    {
+     "name": "NewsNation",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeExLaENmY29iLW5wX0wwTjQ1QTQydC1OZ0pqLUc3UFVYMk1zTHo1LW5MNkxWMFVSOXZ3LWVLZzRGTFNoYkJrVVh4aDMzc1RydVNvZE1mdWs4ZXpRQzU5Tmo2ZWlmWHJQZ3Y5UjJraGV0bDZvU1NBS21GR3VQRnEtVDYxR3lPN2l5QUQwU2NQQTJfb2lqT3Vqejl0VEJyZ3JhbDZFTEZrenVVOHRLWnQ5ckJsTFFiVlE0VW9xRU1VdDNnOTZsa2tuLTZ3?oc=5"
+    },
+    {
+     "name": "Forbes Middle East",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT0Z6eUU0RTFUN05GdDJNaVg0aGtTVTdpeWZEQUVLbWx4MnYzMGVkTWo2dkFtOXRsV0VVZ182Mko0WWtwSl9SSm1CdTUwcndoZUtuc25FRThOdFhxeENiTDFPOGE4YUlnT2tzUXZ4VTdOU0xoTm1QcjVsRG9pcWZPTm5sd01ZSXB0c0wwbGItQVVzdFIxSGRrVl9Eelp6SnI5V3lDcUdUQnJmSmtUbGczSDYtajdtdFRPeE1jaDFpMFBkNGw5czF6QWY3MllyNjJRVmc?oc=5"
+    },
+    {
+     "name": "Mashable",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6dkpWNGtiYjBBaXd4WTJnbjVQU1BfNGw3bUoxbEJZS3FVcVpGUDctRW9kTEJKVnE4Q2NwWldTaU8yRTlwOHVSbDdkUnBWUFNhRkRPNnUxYw?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T16:28:38Z",
+   "updated_at": "2026-12-30T22:25:18Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -1463,13 +1699,13 @@
    "category": "cyberattack",
    "target": "Rhode Island state courts",
    "headline": "Rhode Island courts website and email down after cyberattack",
-   "started_at": "2026-12-28T17:22:54Z",
+   "started_at": "2026-12-27T00:00:00Z",
    "reported_at": "2026-12-28T17:22:54Z",
    "resolved_at": null,
    "ongoing": false,
    "alleged_cause": "A cyberattack led to suspended court calendars while systems are restored.",
    "attributed_to": null,
-   "severity": 4,
+   "severity": 5,
    "summary": "RI courts website, emails down due to cyberattack Rhode Island Current",
    "detail": "",
    "sources": [
@@ -1512,17 +1748,33 @@
     {
      "name": "WJAR",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQblpNOUtrZGx6ejJRQzFQUTkxamVYb3hDNHdUNzdjN0JNTEJCT1JSY1RYOU1ReG1jejZ4V0NBSFYxZDdNcWQwVnlEaTRXdDAxeXpjZUFVMlBITVNyNTdCVHhZT1ZoYU1KdTZ1UUFSOERVU1NkMl9NOWFVeGhzeWdsZXJRTUVyN3pCMld1NWdBTGxtSW1DSk5wM0sxNFlLZ01nOWNCUGFuUUs2UW14MzI0UmQxZ05JN0dGekZsd2NqcjhnUFR0V09YSksyckdxczk3OUhPZnl3QWs2VTdINUZnSHVBczYxVFVMY1pUQ19ndE1iU0k?oc=5"
+    },
+    {
+     "name": "WLNE-TV (ABC6)",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYXNlTEpVOFN4SU1UT2g5c2lsQmZyeG90Qkd3TkxGRU82Z0hQNHdkS0t4OUkzTFQxOElKSjM0TXA1QlZCTHlLbUFlTFR6SDhESHBfZXZoS040VkdnNVR4dUE4Nk5Va1c1bmwxQXJXZ0s2ZUgtZm1HVFgzWUdZZjI4UkgxblFJLV9lQzBlTlA3WkFJcTFTVUtBSnE5WU9yVGRKM1d5V0drbXNkS0NTRmVuLXFBdUlWeEoxbDRfV21HV3JqYjJBdlQ2MG9jeVBla2lXTDJtMzBrQ0hsRHROTllaMGV6MHQ1NC1IN0F2U0hKclE?oc=5"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
+    },
+    {
+     "name": "The Record from Recorded Future News",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16NlRmVXNrNm5ZYlBsS3pHQ0ZIXzRXUTZxTlpBNnRuTFdYR1FiRVNDWTZqM0VRU1NIV0wwZmVoQTdJRkhLYUxsTWdfZFFxdkZVQUNWV3Jkc3d5elpOXy03RnFTQnB4bTZfbzhEUDhFTVZ6WThRM194UDZwcw?oc=5"
+    },
+    {
+     "name": "Go Local Prov",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmVrLXVzYjlmd18yb2FBUFdISmRwaUI2N0Q4Ukwwb3dBSDdneGRRazM0WkE2TWtHdWlweDdtUENheG5lQkEwR0c5Yl96c0xqa3cyYk1KbHN2dHAwcVNwNGlrcVhpZ1NTNGdLZllteDlfcGhLQUV6T0VtTUVtZlBNckExNGZadkpObWp4eTZOT0RjWE04LXppdGgzbTNxZ1c4YnlJ?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T01:24:07Z",
+   "updated_at": "2026-12-30T22:25:18Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 2,
-    "duration": 2,
-    "coverage": 2
+    "duration": 3,
+    "coverage": 3
    },
-   "score_total": 10,
+   "score_total": 12,
    "severity_note": ""
   },
   {
@@ -2447,7 +2699,7 @@
    "reported_at": "2026-12-27T11:11:21Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "BOAD confirms a ransomware attack and a data leak; the cause and full scope are under investigation.",
+   "alleged_cause": "The bank confirms a ransomware attack and data leak; cause under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "BOAD: The Bank Confirms a Ransomware Cyberattack Financial Afrik",
@@ -2460,17 +2712,21 @@
     {
      "name": "Socialnetlink",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtRGVSX1VhMVNDaXRxRG5RR0dkSU9RVkxqUmhPR25yZXVGRk1TWWpkMjluc2dKc3dCQ2hKSUVwNXdhc3BSM21FNUpSV0VaaUF4cEVWbUhkTzNOSm44bjJ3UjlvWGVrX2lybkx4REczTkZSb1BXVUNqUnlMWDV6QmM?oc=5"
+    },
+    {
+     "name": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcHB1ODFMc0N5MjVhV3pOTXZ4UHlIWVNabXFrN3Y0U2xacjBrdzBFRjBzQUNrSXV1VmZRN3d6VEhiU2p1N2FRTlJWcTZTMXZmUzNLUGRrc3NZS19iWTJjVWE2WFFxMXFUbFZRcFhubXBzdG1IUHJXeVpvaWViLWNXZ21KdFQ2QktsV0JIRVI4ZmpMS0stSXQtdldKQmd4dUpndnU4?oc=5"
     }
    ],
-   "updated_at": "2026-12-27T19:38:31Z",
+   "updated_at": "2026-12-30T22:25:18Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -4299,7 +4555,7 @@
    "reported_at": "2026-12-24T23:07:52Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The portal has been offline since a cyberattack two weeks ago; the cause is under investigation.",
+   "alleged_cause": "A cyberattack has knocked several Texas Workforce Commission services offline; cause under investigation.",
    "attributed_to": null,
    "severity": 4,
    "summary": "Texas’ unemployment portal still down 2 weeks after cyberattack kens5.com",
@@ -4308,17 +4564,21 @@
     {
      "name": "kens5.com",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOS3RzNm1lVGlZN2dUQ2hzeU8xWlcycWFuaUFrNjZTelRpWS1yRExjb1kxMHNQMjFsS1lMcEVJOGRiQmZaUGZFVzVPdlQzbHN2cERPcmE1ZU1ocE5PMS1ia3hmeURqcWJ0a1RqV0ZIbVZpNGVOY0hKU3RPVGdUTDJvSm5lem8zN1JncDlrVm12Z2l4VjNJX3FCM2Q1dUs0MUtmdVJ1RFRzVmU1Tkh1VGh6X19vSkY1Y0dJZlJ2blFpLUpzcVM3QThyZkpnM0NJNkZ6ZXNMRkRfblRKMEFfNi1QVmFn?oc=5"
+    },
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeS1PTUV0OVZpT0FtRHJKdHAtcE8tRTY0d1FDUm90M0lvT1UyU3p5RE9qZUFOZ0ZyMUFQTnhkenpmQUxtVm51QnRUWVpZMHJhczVVazItQzJBa3FlaXFyMWQ5UkxoYlpLcFBhX1BHamhMWl9Tb1RZS2JPc1h4c1NiWVktZ0paUGhNeGwzcXZQLV9GS0VNbkgwWA?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T00:42:23Z",
+   "updated_at": "2026-12-30T22:25:18Z",
    "scores": {
-    "reach": 1,
+    "reach": 2,
     "criticality": 2,
     "impact": 2,
     "duration": 3,
     "coverage": 1
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -4388,9 +4648,13 @@
     {
      "name": "WGME",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOG1lMW5yRTJGTGtnZGxkRVVIZGpGV09PLXlfMElnTVFOS1ZmZFlTQjNrZmJPNmc5MU1fclJQUi1iZnpkV0VxS1Q0RDctV0lCU3pOUDRsMWlubHdsc0dIZmNVRHJMVlkxM2ExWFFlTkRpd09kSlZ2V3ZwY1FraGlaZ0lHR3NzTmpHZkJQWVVMTXE5MzdBcVRpNXhXZ2JsZ1hNcVYyWUdhVm5INklHVlpnUWRB?oc=5"
+    },
+    {
+     "name": "SierraSun.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpYSGFMZWVLOWVOa2trR3prd2x2eFJpR1ZaczZXLVRJdUF2aElhM05zdTdRMTd3VkZiQTFNWmtVU0xQNDlkVmwxMmpJYWUyWVd0VDY1SHItempsTUpGRFJMUXVjVW9ZYl9EbS1KUGs5ZktkcGNQZ3NBamJIbVNGS05DSDRzbHZpWElnSHpITF9xeFNEYmxOTG56dm9KajRubWNpRDVGYzVhSkY3bHYtZThrM1pOMmdYTm0w?oc=5"
     }
    ],
-   "updated_at": "2026-12-29T03:58:46Z",
+   "updated_at": "2026-12-30T22:25:18Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -44337,7 +44601,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T16:28:38Z",
+   "updated_at": "2026-12-30T22:25:18Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
