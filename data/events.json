@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:44:33Z",
+ "generated_at": "2027-01-01T04:06:39Z",
  "events": [
   {
    "id": "3534ef1656fd95ac",
@@ -7,11 +7,11 @@
    "category": "cyberattack",
    "target": "TriHealth (Cincinnati health system)",
    "headline": "TriHealth computer systems breached in cyberattack",
-   "started_at": "2026-12-31T23:15:00Z",
+   "started_at": "2026-12-31T00:00:00Z",
    "reported_at": "2026-12-31T23:15:00Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The health system says its computer systems were breached in a cyberattack; the cause is under investigation.",
+   "alleged_cause": "The company reports a cyberattack that exposed its files; the cause is under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "TriHealth's computer systems breached in cyberattack WLWT",
@@ -20,17 +20,21 @@
     {
      "name": "WLWT",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOG5zSV9Pa0FfNmE3aDNKS0paSzRfUk45Ul9ZZlMtLTFxM2VlNG5XVVZ6UnFYZ3phNThvR1Y3NWJLdVhCN3FkZmJ3aGdTNVk5X3ZFS0pIRWt3azNGQnk4MVlBVXJBLWVaNWd4MHYxTjMwLTVZcnVKNWp1M2Z0bkZDLTZfZ3A1dVk?oc=5"
+    },
+    {
+     "name": "Cincinnati Enquirer",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNUp4c25mdkVhbjhPc0pMTXhmQ1ljS2prcjZyTEJPaW9HVzZBMUljb19FY0hhTmRUd3NsZXdXcU1BSS1nT1YtV1VjLVJkeHcxeTYyNS0wX3lpNms3UGExUXVTTTlLVWktb0ltM3dDMERUWUFLMm1KQ0d2MUxrOU80Wi1Xd0Z2Q05EN1MwUXBaRHE4dl9fVHM3YjRZejNNLVBaSzk1WldEUEFHazA0aS1lZHNMMWVlWDYzeUVYb2NCeGxMYy14Y2Z3aWlNclZJa19H?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T23:44:33Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
-    "impact": 1,
+    "impact": 2,
     "duration": 1,
     "coverage": 1
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -43,7 +47,7 @@
    "reported_at": "2026-12-31T21:22:00Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Police records were stolen in a cyberattack; details are under investigation.",
+   "alleged_cause": "Police records were stolen in a cyberattack, and the cause is under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Vermont police records stolen in cyberattack WCAX",
@@ -52,18 +56,26 @@
     {
      "name": "WCAX",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZVVZfeHVVQWRXMHJJd2pWWGJRYTVaTE9CNjFqQ1NOVW92ZkJic0FIcVNDcUliOWNEejAyMlhsRUd5SUZpcWZzZUozc3FUa3A5NDFzYTh4VG5DUVVfV3NZb3dZR0xJOGJ2RkREb3dFTWs0TFFCSEUtQlhzZEttb0U?oc=5"
+    },
+    {
+     "name": "WCAX",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZVVZfeHVVQWRXMHJJd2pWWGJRYTVaTE9CNjFqQ1NOVW92ZkJic0FIcVNDcUliOWNEejAyMlhsRUd5SUZpcWZzZUozc3FUa3A5NDFzYTh4VG5DUVVfV3NZb3dZR0xJOGJ2RkREb3dFTWs0TFFCSEUtQlhzZEttb0XSAZMBQVVfeXFMTjhnU3lvNkZFb01CdGhNajFMekswdF9UNkVLQzVuMEJKdFNPNkNGWUJleEsycWM5cDVQUnRubE0yaS1xR0RvOHNiOTB3ZjR4RmcxTzZpZU9zdFlfMkpFdWpQbGF1MzIydGtWTzdreVNRX182SnpIQl92WnRYR215TVZDWV95NjlVeVZUTnlOQ25XVHpJ?oc=5"
+    },
+    {
+     "name": "WCAX",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdzdTZ3Y2a3A2eDdhTGFiejhGVWhtZERPOUlabEVSZm0xQjhULS1kTERwbVJHX3dtZVMxUTVibEVWMWdhaGxqZl9oQV9ES0dNc05TaVpqdDg5R0hqZmZSbVF2STNCeWZhOHdJNWNWdU1MbU9Ha1luOUZIVURBZUFhTXVGTDFfRGs?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T23:44:33Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
     "reach": 0,
     "criticality": 3,
-    "impact": 1,
+    "impact": 2,
     "duration": 1,
     "coverage": 1
    },
-   "score_total": 6,
-   "severity_note": "raised to 3: critical system"
+   "score_total": 7,
+   "severity_note": ""
   },
   {
    "id": "7b3cf6e43d0bbf85",
@@ -71,13 +83,13 @@
    "category": "cyberattack",
    "target": "French driving licence agency (ANTS) website",
    "headline": "France takes driving licence agency website offline after cyberattack",
-   "started_at": "2026-12-31T20:12:56Z",
+   "started_at": "2026-12-31T17:51:33Z",
    "reported_at": "2026-12-31T20:12:56Z",
    "resolved_at": null,
    "ongoing": false,
    "alleged_cause": "Reports describe an AI-enabled cyberattack; the government has suspended the ID website while it investigates.",
    "attributed_to": null,
-   "severity": 4,
+   "severity": 5,
    "summary": "France takes driving license agency website offline following cyberattack Anadolu Ajansı",
    "detail": "",
    "sources": [
@@ -88,17 +100,25 @@
     {
      "name": "Briefs Finance",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWWRVTlNzVll6bUhHeTNHZ25BSW1qMFVGcTF4clpndTFOMXhZalNqNFdhUXE1ZGZDQlZNc2YzYjYxRTlYOWpIWi1aejlWVTlqczh6REJRY2RSbTRrekxWNnZDQjhkVVVYMHFBVVJNRU40WmVJYmhLWXFwMjV0VFZtUWQ4NTE4YlJXcGRaQ1VlZ1pLQQ?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5"
+    },
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlBtdXdLaV9rSF9rYzRTYW9fMmlSVzFFSUR5Nl9nV185MkVJbWVUV0wteWxjMDBuOXg4a3NkRy1jMmcwUng3bkROZEh0VjZtRTdMQlhNM2hpVG9HTV9DVDhobHdZQnZUa2NQbk52NmJnZzQ0WnZkMHNKM1dBakE4U1lRNnBlRHFEMVNqQ3N2VnE?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T23:44:33Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
     "impact": 2,
-    "duration": 1,
-    "coverage": 1
+    "duration": 2,
+    "coverage": 2
    },
-   "score_total": 10,
+   "score_total": 12,
    "severity_note": ""
   },
   {
@@ -139,7 +159,7 @@
    "category": "data_breach",
    "target": "Datadog",
    "headline": "Hackers breached Datadog system and accessed partner data",
-   "started_at": "2026-12-31T17:30:00Z",
+   "started_at": "2026-12-31T00:00:00Z",
    "reported_at": "2026-12-31T17:30:00Z",
    "resolved_at": null,
    "ongoing": false,
@@ -168,9 +188,17 @@
     {
      "name": "SiliconANGLE",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTA5ZGRRcksxN1dIOG42YU1wUkdKVk1GSktDWGl0UnpLc3NjMG9mSmFBNzJDdF9TNnF0NmdSeVJ2M3Qzd2VYRW1Bd3JXN0ptN1h0R2o4Vm9sUk51UzBtNlJPX2VTVTRpSjMxRnZsNDdVRTdrTDRsQ3ZkbkZuUEhSSk83cDg5aDhIVXd6NGV5X3NGWmQ4SFdoeDlERTV4Q1JROE5QRUhnaS14cmdLS0tlY3cyaU5hdF9ja0V3MW9R?oc=5"
+    },
+    {
+     "name": "SRN News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlRLUDQ5bXFaY19tVEFSTjZEWENSV3pLcW9PNUdpZW04Nk5MTmlBR3U5Vnc3M2NGVHNSaEpLSGVMeURVcTZGQUNfMDByNHlnaGh3VUlfZFRsRGswMVJQLXRQak90dFZNSldNYWJaV2gxVm9hZXA2UGt0ekw1Q1gwUDdVNmx5VXhKY2RzbmVvRzlPbjNzWGExSlJaUl9Xb0pIcENHag?oc=5"
+    },
+    {
+     "name": "FrenchBreaches",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdXRzMGNsc205bUItdE1qZmZLeWhsc2RCdXRDUFdhRi1NTVlmQUszYlJlSEJ4Tjg1ZUltMWx4emJ2eTlLZHphcWtYTS12a1h2WVBlcG43WmVNWjNaZVFRQlNqN2hDa3ROY1BmMVlUM3cxQU8wbHc?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T23:44:33Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -187,11 +215,11 @@
    "category": "cyberattack",
    "target": "Virginia state unemployment system",
    "headline": "Virginia declares state of emergency after unemployment cyberattack",
-   "started_at": "2026-12-31T17:25:00Z",
+   "started_at": "2026-12-31T00:00:00Z",
    "reported_at": "2026-12-31T17:25:00Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Virginia says hackers reached SNAP card data during a cyber incident; the cause is under investigation.",
+   "alleged_cause": "A cyberattack on the state unemployment system led Virginia to declare a state of emergency; the cause is under investigation.",
    "attributed_to": null,
    "severity": 4,
    "summary": "Virginia declares state of emergency following unemployment cyberattack WVVA",
@@ -224,9 +252,17 @@
     {
      "name": "Startup Fortune",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMnNsZUVUWEVrWHZoQ0VWQ3ZDejRCZE1jTVJlckdsOVgtb25oZEVGUFdxUmxMeDV5M01iQTlwaktuN3NlLVMxamdQOXo2RE53YjNIcUtkMjlDZXhNVHZQRG1RRjFHNTZMalRoc2lnYXZpdmtHUVpoaDF0M1lOZzZGcVpiZC1OYWl2N3dJcFJpRDRGQlRxclRneHdLV0w?oc=5"
+    },
+    {
+     "name": "WRIC ABC 8News",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbm5ncVl2TEhPVExuWC00SzVLc040aDRBNGg3bGVrMjM2Tm5SUDNleVA2NnZKSm5tZENWTTRmdTRmOGl4RC03cHdHcG1JYk9oazU2RHc3c3kyenlWRmtOUm8td2lZZ19RZVFDNFhxY3BHSU80cFM0Z2g3am1JQWk1cVl2Z2gzM29DNXhyTnFubHPSAZYBQVVfeXFMTnE5Z0dXRU8zRVpTN3FKT1NTWlhSOUFzZlJRdU43d3JRRXppRWJkYVlUbHAtV21zdmFwRmI2ZXMzRGV6d1JycFhPYUlFT2thMFNIVG50Y0lXc2lCcVZFbWFVMFU0WUZ2OFpYbXQyWVozWGFMVS1kVDJQdm9nanpGWmVJal8xT0tpNm56UHQwZkM5MFEyeWNR?oc=5"
+    },
+    {
+     "name": "Mashable",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11RWx3dlhjandMQTBQQVNtX3Y1Nlo4dkNfVnhhUGhVMGFvYUpaYXFUUm44YjVNS1dOSjNnSXBCTUZQaDBrcnByZkJKYklqa3A2b1lPWGc3QmZlUU9LOG1yOE1VTnAxb0hLMzZTTDBNbzdvZk5uRnc?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T23:44:33Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -822,6 +858,46 @@
    "severity_note": ""
   },
   {
+   "id": "e0a645596d96591d",
+   "key": "news:alberta-government-websites-cyberattack-2026-12",
+   "category": "cyberattack",
+   "target": "Alberta provincial government",
+   "headline": "About half of Alberta government websites restored after cyberattack",
+   "started_at": "2026-12-30T20:11:32Z",
+   "reported_at": "2026-12-30T20:11:32Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A cyberattack hit Alberta government websites, and the province says it is strengthening security.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "About half of Alberta government websites restored after cyberattack CBC",
+   "detail": "",
+   "sources": [
+    {
+     "name": "CBC",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4RU9TaEJKaGp5S3NvUHU5cERESnVFSU5XMHRRVU5NakJoNmk4SU91RFRiRzR6ZDRKVUUtQWpjWG1JdUZlYm45eUlvS3I1T1gwamMwektkaW5IUnUtYjEzNHZ3RXFzOXVCNHNOYjUyeHJ6WVl1?oc=5"
+    },
+    {
+     "name": "CBC",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYVY4YW5SRTdFTVczR2Z2RUFJOG9BQWVNeHBtM1dJTFR2YmpyT2dsRFFZQVVCLXQwUFVSQ3hZcmVzc2k4YzU5M0JVVXlhUE5rSk5kVHlGUkNmWnNaTkoxUGN5N2txek5NTDZHYVkxQlJ3bEtNRGl2NExkUUFDY2RMMjFacUlQNTlLd0xRQU5yTGZxaEM1Uy1ZdThCMnlMZGc?oc=5"
+    },
+    {
+     "name": "CityNews Edmonton",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUmM4MlRuQWJuZmF5T0dlTExQU2U5UlhGVlJOTEJJMUxuTTBnb1RFZFR2NGFrMk0tQXg1dkU5RWVoVWd5amhYUzhtRXdhelIzdDliQ1otOU5sbWdycWppRjlmUW40NTltbkFpNE92MVp6WjE4bWNKa3JMYm5XWGtnZFUzbVhTOXFTcFdPbg?oc=5"
+    }
+   ],
+   "updated_at": "2027-01-01T04:06:39Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 2,
+    "impact": 1,
+    "duration": 2,
+    "coverage": 1
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
    "id": "46293d5f3e345aea",
    "key": "news:baylor-scott-white-data-breach-2026-12",
    "category": "data_breach",
@@ -932,9 +1008,17 @@
     {
      "name": "kcentv.com",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSjNOMml4cTdkcFpVMEJ2OEswZzZ0WDJka1RFb09ORDBSSWZwU1RrcXVVaFBOeDgyMFd3aGpuejBHUFNBVEdkRVI5UmczMXhvSWd0S1hGNW9paElacXlJUmcwZFlsZ2VXY0hoNTBNXzg0NU5YZFkyWEk1X0kxXzBCQVBwN3gyQkZobkd3OTZDZEJuX1d2TGgtY1pQUVFDS2F4SWZ1WmxPZUYtVTNkcGFlaDlYU3FWU2hCLUdMbU0xc1ViV1BCVlB3TFJFMUdrRTF4MnpiTWRQZ2w3cndq?oc=5"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFpjTkpEa3ltNFNXODRLdlkyR2FiX2tFOHlwSjJKLW1LMGpKaU0wNldqbkNwQUhkZ0FxUlR2VncxOGVjTDI5YzNLQUZqcThSR1V4SE9GblpXanhLaEJYV1JPMXA0LWtYekZBWjV0c1hxNFdQQ3dBYm0taWh3SHhHNG5JcnFjdDhBdUh4NA?oc=5"
+    },
+    {
+     "name": "kcentv.com",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNczR4RG5hY284S095RlRmMnhzXzV6MnVVY3Utd3R1Um5WODZUNmFRQ1JIekYyZmlqT1NDMGk4U3NiQVU2TTNQVDVoai1XWUtBT1o5S21lNUw0bFlMVk1nQzlKMEFrOTkySmZhcG5wWVh5N1ZuX0Rqd3Y5NFFMY3hKS2xlaGlzYi1sUTV3Y0tTNG00MmNzOW9rNDZncFBMOFozdTVNSm00NWc1cGdNMUNabE5BYnQxNldoMnI5c2RLZFdqMlZhME1jRHByenpSV2tvQk9PNUZTODE3RzNNd0dDT3JwWUhuUWxVQTBOSU5nNHlkNjZEU19LNzVvR1VyRjQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T23:44:33Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -955,7 +1039,7 @@
    "reported_at": "2026-12-30T18:35:23Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Italian banks face a four-day online service shutdown amid cyberattack fears; the cause is under investigation.",
+   "alleged_cause": "Under investigation; the article reports a cyberattack on the IT provider that affected about 30 firms.",
    "attributed_to": null,
    "severity": 4,
    "summary": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say Reuters",
@@ -976,9 +1060,13 @@
     {
      "name": "Newsweek",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWVpyS295a1o2NGpsQnJQUTZlbTBHY2VqRmEyM0JROWtPaEdSRm44VDNYaDBGa29weFp2eFExUWVFajczbXVvMTFpRnJyMG9lOGRjX0JjcXZfT1ZTUnl6OWFwTTZ6SXFiWmhTcGRBbl8yelhYNWt4ZXY2WTJ1UTZsSE5FSzhtMHVRdnhhbHRkQU9ubmNEQzM1T3dUT1pyU0FyU2JvVGd1WWY1Ympf?oc=5"
+    },
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdjI5Q3JRWENCUE91YTZ6SkI2V3ZuZVpjeUYxUkdnSEdtSTE4YkljMzNKdXNqbTl2VWRjOXZSNDFaSTFmakxJcGN3X2lnTm1UU1E1UXJ1Ym9YM1RjY0NmVzBpNjRUTEt1SGtfNEEwSXVrMkVnOU5rcU1lcmhiWnhocjZyQ0lYdUU2OUs4eFNNQVVQR2dNWVc1XzhwRHI?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T18:09:50Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -2055,7 +2143,7 @@
    "category": "data_breach",
    "target": "Eating Recovery Center patients",
    "headline": "Redwire claims Eating Recovery Center patient data leaked",
-   "started_at": "2026-12-29T09:06:22Z",
+   "started_at": "2026-12-29T00:00:00Z",
    "reported_at": "2026-12-29T09:06:22Z",
    "resolved_at": null,
    "ongoing": false,
@@ -2068,9 +2156,13 @@
     {
      "name": "Hacked.com",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16TlBhN0RLZDBVN0NXR21LX0hDOVFBSzFiSm96YWlpUzY5Z0R4LURrTnlRdlkxSW9MdmNNNWxrcDNrcm1GdExXZ0hrOVl6elVTdGhEOGU4aTlQUlJfaTRJUklBSHhuSWNZb2FjYjVpOFpTUktZYXFJcTRZMA?oc=5"
+    },
+    {
+     "name": "9News",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPaE5ISV9DMmU4bmdqLVRiNHhpdmNwblYtY09KOUZvMVNpbzc2QjNlN2NYLWpMcTNxWllXdEN1R1J0RFBDU3ZNUUllUC1vekVUU3A4eXhTVTBTRy1RN3VfQjlCZHk2eFIwNWtpUERNYXpHQ21mRjNGVUlTTzNyaGYzcmdoOGZxbnFVZzB1Y2JiUG9aY3k2RTdZVWhFSTFGaXowbGhVNXlLV2tRakc5UHJ4RTByR0NzOVVhSERJLVlEMmZacENCVzNiTHFLd19UUTlMTUdNelhabHhOV0hCNHd4eThPX2ZoMUg2Z3J1cm1zX0VUbGlUODNnRA?oc=5"
     }
    ],
-   "updated_at": "2026-12-29T12:19:58Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -2387,7 +2479,7 @@
    "reported_at": "2026-12-29T01:28:23Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The cause of the widespread outage is under investigation.",
+   "alleged_cause": "The cause of the widespread outage is not stated, and the Hong Kong Monetary Authority has demanded a report from the bank.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Standard Chartered restores services after widespread disruption Newswav",
@@ -2400,17 +2492,21 @@
     {
      "name": "Investing.com",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZjNiYWhXWXJqbGV4SEFaZHhTaUd2dzhwblF6WUJaVWxseTZnLVZ5MldRTGV2SEk1bDdYNy1wNVJZNVlkbExNTV9NV1RtQWdhQkhtUHR2bl9yeUJ5RDJUUzRZUDZCTktJMDNXZWc1QUpPVHlzNEE5N3BNQXZNMWNaaWtuV3hOVkVra0s2NTk4d3ctVnA5d25pSVJLZFNwSXYyNmZhYzRadE5Qdm1RRENEdmNFemFUdnRkQkJmeEpZRXZBQQ?oc=5"
+    },
+    {
+     "name": "Investing.com Canada",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTHNJbE9UMHk2cGhIOTJadE40VlNNMHF2WS1URGdkdVByQ28yQnpXQ0pfWnFFSWlRcV9ud2h2NlEteHNVSnVpZ2E3VlBvVWRCYVR6OTZCTTRuRFd3ZzJrLWg5RjExMnZwbi1EU0ljd0x2anBxMDFYUzg3SjJySVd6YWhyZEMwZ3h6WE85Z2JpeVJzVUxEWTNKdGUwR05xNEozNVlpZlp4RW9lR1dRaXFXN21WRDhRSXlIeGVjQ3FCTjc?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T08:33:00Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -2423,7 +2519,7 @@
    "reported_at": "2026-12-28T23:39:20Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The state says a cyberattack has kept the unemployment benefits site offline; the cause is under investigation.",
+   "alleged_cause": "The benefits site has stayed offline following a cyberattack; the cause is under investigation.",
    "attributed_to": null,
    "severity": 4,
    "summary": "Cyberattack keeps Maine unemployment system offline; payments begin reaching claimants WGME",
@@ -2440,9 +2536,13 @@
     {
      "name": "WGME",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRlQ2SWp4MWFjWW45VXdKUlNzTEZDQm1Qencza1d0S0NFQlNWMEwxekNwN2VLQ29Ma2x0Y3NCbVZLUFZ0Qi1vMnpGem5lTVdwQU9BbG52cHMybWhSM1hla3JkUmZtWk00QzUtODFhTlJrSzBxSTk1elJ6MFl6VTJISm9BT3NvM2lGS1FnVG13VW9ieUlObG9SVDhhaUp4Z3Btb0ZsMk9wcVJfRG1yczdZYl9B?oc=5"
+    },
+    {
+     "name": "WGME",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNckpDOVlXdVFaaDBlM1FWMjBsZ29mcGh0dW8yWktlTjhibUpkeXRfVGk3S19LQldsSy1ISUlQeXZlbkI3R1lGa2xqRlI2dWQyQWNrV18zQkNfMV9BbGR3cjkzVWs2MEJtQmJQMlFIQ2ItRUVYaWxNcTg5d2VZOUhsRFg4LVdPZWIxRlI2VVd2X01TZ1ZRaVBELVJKbTE3eUhqV3Zrb3ZlblR6OWVJZC1RTnBGLTg3cHQzcHpYVg?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T23:44:33Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -2985,7 +3085,7 @@
    "ongoing": false,
    "alleged_cause": "L3Harris attributes the nationwide ground stop to router incompatibility.",
    "attributed_to": null,
-   "severity": 4,
+   "severity": 5,
    "summary": "L3Harris Attributes November 13 Nationwide FAA Ground Stop to Router Incompatibility Avi-Go",
    "detail": "",
    "sources": [
@@ -2996,17 +3096,21 @@
     {
      "name": "WKRN News 2",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2RSTzU1MmZ4bWIxRWM5Y19mVlpPYS1hbWtycXhGUFE3WHBadWZ5VmQ4aEdzOFBrcnlIcTg0UjVBM1lOODBxUHhlQ2ZUR1JtVXR5dlkyN2pFaHJFb2FtR3dEQk5PRVBLZm1TNXBYMnA5QnBrdElHUVpCWkhtRjBWSkZfdU9aa1Bz?oc=5"
+    },
+    {
+     "name": "ABC7 Los Angeles",
+     "url": "https://news.google.com/rss/articles/CBMitghBVV95cUxPakxXZ2Y1c3BmZkphZzBxU3hKTXhUQklUbmRFMWxTUXVWUWo3MEt4dHNrZk14aG5iVVc3bXRPaDNWYl92ZnRBSzRMY1E5MW1RUkVLdlIxaXBJWUJpVmNUN2JucVU5QWc0N0dCeHFCWXgxTFNWX3VydjdCd0o1OVNuTnpqUHNRSjZtZEpBY3l2WG9veDJJRU8ya193UlRwYlpqci1UUml5YUl0WWxxdEI5SU1uQ0ZwMHl5U0NXSkt5cVMxNXZVVDFGdll0VEVNUEV4SFl1OExJWFlaNnBHcnRvS09VUkpIV3BZVUJWNk9UZndqaldqUmxPZEZXRmhsSXhoTTV0UGZ4MEZEMTFpWFNHaWNHWkp1YXRRZmtBWl93NHduQWl0c2JBWU1sWTZmNDIyRVhYR2Q5RWcwYTJEc25TNVpoLTR6SFlEWVhtVUw0MjFxZ3lINlFwUjM1cVBkYU1kR1BXSThWa2dLcDRWc2lPSHJJUTBIdUJzalc0aTJzUF9GekJ4Wjk4VWkzUGpYZjdGR3FvMlRZbnJYVU5zLXBCSFBlUUVRWTJqZEJxb0xsWThWenk3ZFk1eTNFeDJPbzc1N0FOdXRDSmk5dGJmOXBIZ0hUYlVUbkUzMkY2TktmYkVpeDVhSkFnMHExNWNqaGczX2sxb29Pdmw2NHFaQmx0ZzR0NHdqWF9KV1IxSnktTlRYMDRwY0h1NHpsamt1NkZJTzNWY2xENGVpUUlOVno3S3V1aWJpeVZhQ09VVVJzLXVKbGY2UG00RFBPR1lHNEpuNnVxSERNclFXaEhTS1ZyZDUxVDU5UXVOdlhzLTJWS3NjQTd0U0tMRjBzM0htTVJyRWk0S0tNRTVXekpuRVJ2V2g1TXRfQ3dKbFc2T1kyR1pWUVNwNXJYTjdYdm1uSUc2cE9ILWlSRWxTSkk5TG1wZTk5bFViZVp6Z3ZXeS1LRm1acWJycXBxeHZaNUVTZk15R240VGhmdFAxa2xYakFkbERIcWJOaGlFZWtqZDFYamY2V3RzcHNDV1U4em5CT2d0TW00cnVydVJtUXB2Y3I5U2xkOFBLTTRubUlJZm80czE1b3MteGZrNmFsSDhXTjRfRk9DUWZBaFctYlNuV2VVT1VoUTJUSlFKMllhekw1UXQtczVLZUJFazZ2dXRMQ0hXbkl4eHVFM0Vaal9XTU5vSERxTzE2cTZDX2x4Y0Q3MUhmd3RMVWVkNWQtMkVoVHExUVhsYlVDNTNRSC1OaFBKc3Q0NjZHQ094dGF6cXFoQTZJWlZUQUw1Tlc3bjA1bWpwQkhxODNlWk1YMHZra0VKY1hlQlBEQS1BdzdDUkF2ZlRDa04yTllOdi1YaTBDQ3h6eDI3SG9ZaEVISGtGaXFERFY2aUE3WkZDNzdsMF91N09hTU1aU25HXzRiS21fQmNfQ2E0SnpR?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T18:09:50Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
-    "reach": 2,
+    "reach": 3,
     "criticality": 3,
     "impact": 3,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 10,
+   "score_total": 12,
    "severity_note": ""
   },
   {
@@ -3164,9 +3268,13 @@
     {
      "name": "azcentral.com and The Arizona Republic",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaVE5VVd0ZjhDVXltcjZMbEgwNFFBa2JSSldrc0t3cENER1ZjNllnbFBPcHhKajBlS1Z2ejRPZEtJN095bGxQYTFHYUNjaVVyc01HaUJLVW8zc1Vxb3hrWnQ0ZjZuTGpxcGdTQWR3LTRKTlVSc2RMSllvMEpLSVYxUTdJMTgyWTRmLUFFVk1nTk1QM1c4eEVNR0I0emZIS3FqaGsyNm1JWmY3dFBSRWptYVF5N0F4R2ZpMU9kRTdUWWlIS1lMRDRLUFdkNklsODlTLXItak5lbw?oc=5"
+    },
+    {
+     "name": "KVOA",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTHBIX1BaVG9DR2o3NTlXU29uSGkyOFo0dXJqSDNuRWtqUnFOaGRmLXZlTFBzeDhBTExualNyQ2pSM0NwbkNoc1J5UTFfVklUcVktZlF5aUxrNGJKeWJSSlNRMXY2MjRCdGNpXzdNRDA2dHRzb2pmTXZiNzdVWTlaWUZVanhfUzRtdTd3RmI0RFl4QnBXbVRBSV9ZdGJ4VjZ2QUF1YUZMbV8yZ01wbElSWi1zUl90SHd5aWpLVjdHUG5VSW1nZElndHFFMGx6RGNrcnJTSFg1dXo1QmRLSFVsejZUNA?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T18:09:50Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -4636,9 +4744,13 @@
     {
      "name": "1019por.com",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmduZm9YUXExUXdFMVhNalplVVc2UURucGcxdkFJNTZwMVlQVjJNeHpPWktpcEZCeDY3OFVqZGE5ZWxBbXBnc216Y3AzMDVUY2dwZTJRcHN4eE04bHRSUlZhWnUwUXNwclhzemtZMUt2TDhiR0pFRlRNZGRNbnBYZmxmSVBtMENLMHNDOEkzaUo0Z2FURVVTaUxncEhtTXBzSVhPWg?oc=5"
+    },
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSk9KQ3dqNXpnb3pSWl92bU9QUkFGeTFwQzRzV19mY3c4TzJ6Y25XSHJVc040SDNkcGNJMURzRFUxSnhzcW1SV3AtNm8xXzBiMnZEQnhmcEg1endZY1hvMmNnUlhTYUw4bmFabXpDb2pDODJqYXBNSGdsdVppcXVuUjl2RWNHNDc2bGFLUE5SUkl2RG5RZV84dUFUamN1ZkdVRFdlUVBEd19SbHpiMERwWk4tR0Z4eTJ2ZXpWcUdn0gHDAUFVX3lxTFA5Q1pQWV9nZU9CcmhNTFNhaGhNQ2oyVFBybTcxZlhLSnlUeVMyckMxUlJuNW5lb3oxZDhfal9NVVJKS3VWZ0k5aC1rSG5PdGpHc0Y3N21pSGhtRnVOeDd6STlvWGZPRDVVUElNT05jczVpMFlaaGJrNDQ5RWhjbnlta1g5UllPYmdzU0tYYXFUazZuUm5KYWJKdnhuTXF0SmJTdzk0V0J0ZE5GUzlqLVljbXZZUnk0V2I0cFNaS1JrOUx2SQ?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T18:09:50Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -45845,7 +45957,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T23:44:33Z",
+   "updated_at": "2027-01-01T04:06:39Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
