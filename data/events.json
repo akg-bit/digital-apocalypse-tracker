@@ -1,6 +1,106 @@
 {
- "generated_at": "2027-01-01T04:06:39Z",
+ "generated_at": "2027-01-01T12:42:38Z",
  "events": [
+  {
+   "id": "0cbe995fc0091066",
+   "key": "news:american-airlines-it-outage-2027-01",
+   "category": "outage",
+   "target": "American Airlines",
+   "headline": "American Airlines IT outage triggers nationwide ground stop, flights resume",
+   "started_at": "2027-01-01T09:10:02Z",
+   "reported_at": "2027-01-01T09:10:02Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "The article attributes the brief IT outage to an unspecified internal IT failure; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "American Airlines flights resume after brief IT outage led to nationwide ground stop ABC News - Breaking News, Latest News and Videos",
+   "detail": "",
+   "sources": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVBualA4LWNuZkc4eTZybC1GdlJFbHo5QV9EWDY5MEFUYTVncjFQdElhYVVYNktKdERYeXY5WWxWeWwxS0Y2ZXd0cVFsZnUxYi1QeU50Sm8zbHZVek5URXRHckpEQUhIXzNJUDhZdzN2NkQ5cm84X0t1ZnZWYk81b0d5MUIzM3lhSWdGdGFrSV9RYjdaOS0yeUdzNm1yMEdSRzBDb9IBqgFBVV95cUxOc2JMNVZ2TXN0RVNJcXRMVXgwMWw0bTdGQnFLcDF3eEJtSndBYTRoSjM2RWwxeUJIdXhNX3ZJWlpFUVB3MjZQcWRoZVBPOXMxYUVaVjk4QmRlZDA4Znl3c1lyOV9RdWQ1QW55bUw1dGVDdHJCYzRabk0xc2VxdU1jSktQX2hyQWhkTHdvYzBPcTJXaUdUclVpTHN0ZTFGbUZhblFENEtlSDBwQQ?oc=5"
+    }
+   ],
+   "updated_at": "2027-01-01T12:42:38Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 0,
+    "coverage": 1
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "a8b72890481a34e1",
+   "key": "news:hopkinsville-water-payment-cyberattack-2027-01",
+   "category": "cyberattack",
+   "target": "Hopkinsville Water Environment Authority, Kentucky",
+   "headline": "Hopkinsville Water Environment Authority payment systems hit by cyber attack",
+   "started_at": "2027-01-01T06:13:07Z",
+   "reported_at": "2027-01-01T06:13:07Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Under investigation; the cyber attack is affecting payment systems.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Cyber attack affecting Hopkinsville Water Environment Authority payment systems Hoptown Chronicle",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Hoptown Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSjV0LVVxM3RXTDdEMy15Z2dUMmdKbXVfNjVpaFJGeXJCWkx1eHlYQ2RmUVdueDMtTzNQT19KSDFsQjkxbnhBNEVFZkpUeWMxUjNBQVBUYTZMSmVRbVNleHdCWkxvb1JqX3liMWlvN01tRlJhbXRJYzM5QnVKWE1aaXBxcFdfWkdnSUFoTG9IUjNYOEV2bkg1LW5qakpwa3Z0ZEk1bGlnSHQ5Yld4ZHc?oc=5"
+    }
+   ],
+   "updated_at": "2027-01-01T12:42:38Z",
+   "scores": {
+    "reach": 0,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 6,
+   "severity_note": "raised to 3: critical system"
+  },
+  {
+   "id": "e92c7f415f65bd09",
+   "key": "news:zapier-data-breach-2026-12-31",
+   "category": "data_breach",
+   "target": "Zapier",
+   "headline": "Zapier confirms data breach affecting customer records and configurations",
+   "started_at": "2026-03-30T00:00:00Z",
+   "reported_at": "2027-01-01T03:36:57Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Zapier says an unauthorized third party used a team member's account to access its Looker analytics tool and query customer records and Zap configuration data.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations CyberSecurityNews",
+   "detail": "",
+   "sources": [
+    {
+     "name": "CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04N3hrTGoxb2VYZ0t0RFhDS2QweWNvamlmWnJsUnNvdjNBU19hNWxHOVh1OEhxcUpmX2FRa1ZiWXFOVjFXQWpGVmNKMjlvNFJVODhYSEJtc3hjbFFzWlHSAWNBVV95cUxQYjNid1BNdUZSdENuYlB4SGQtUGxSXzlYRTM5WmtQMEJUQU9ScFpWNWppZVVMNUpxYmhubGxXcHp3RTJGbWExUWNKUFVZZXNZVmE2SVNWUlBnTWFpRi1SV1NHaUE?oc=5"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+    }
+   ],
+   "updated_at": "2027-01-01T12:42:38Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 1,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
   {
    "id": "3534ef1656fd95ac",
    "key": "news:trihealth-cyberattack-2026-12-31",
@@ -108,9 +208,13 @@
     {
      "name": "FrenchBreaches",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlBtdXdLaV9rSF9rYzRTYW9fMmlSVzFFSUR5Nl9nV185MkVJbWVUV0wteWxjMDBuOXg4a3NkRy1jMmcwUng3bkROZEh0VjZtRTdMQlhNM2hpVG9HTV9DVDhobHdZQnZUa2NQbk52NmJnZzQ0WnZkMHNKM1dBakE4U1lRNnBlRHFEMVNqQ3N2VnE?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vR1BNaV9ZbmF3dnBScExNRGNoY3pDQzRDWjNsTkJPTU5nbzNjVnZsWWp1UF82bTlVcjFnc1MwekZ4QUxaY24tenNZUmdMcWFmS3RlV2RoM2VHcmtkZ20wRTktSHEzUV9QOUtQdm4tNE5aTkRu?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T04:06:39Z",
+   "updated_at": "2027-01-01T12:42:38Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
@@ -196,9 +300,13 @@
     {
      "name": "FrenchBreaches",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hdXRzMGNsc205bUItdE1qZmZLeWhsc2RCdXRDUFdhRi1NTVlmQUszYlJlSEJ4Tjg1ZUltMWx4emJ2eTlLZHphcWtYTS12a1h2WVBlcG43WmVNWjNaZVFRQlNqN2hDa3ROY1BmMVlUM3cxQU8wbHc?oc=5"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTDZSdHJNVVFoaGVBTHBvUkd0ZnI1MGN1VEE0aUZvbjBMc2lZUWo2OG1IejFEV0szTk92Rk5tSDhrTUtJRVBMWDFRcE1GbUpHWDlCYmFTX2RVc280cjFCZXA3RTRXLVl0aFpWM3hiNWVaNXU5czU1NU9taTVaQTg1YW9hUmhpTnJqcGhncmJDTFpzRHpJd0pOUk9Ob2FLNHE4YkZYWXpxUEJJTjRITnlENHFLb2huZlpwdnRPWndBVVpjeU9GOXEtQXFCNlhVWXpIV0lnZA?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T04:06:39Z",
+   "updated_at": "2027-01-01T12:42:38Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -219,9 +327,9 @@
    "reported_at": "2026-12-31T17:25:00Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "A cyberattack on the state unemployment system led Virginia to declare a state of emergency; the cause is under investigation.",
+   "alleged_cause": "A cyberattack on state unemployment systems led to an emergency; the state is now joining others in a tougher response.",
    "attributed_to": null,
-   "severity": 4,
+   "severity": 5,
    "summary": "Virginia declares state of emergency following unemployment cyberattack WVVA",
    "detail": "",
    "sources": [
@@ -260,17 +368,25 @@
     {
      "name": "Mashable",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11RWx3dlhjandMQTBQQVNtX3Y1Nlo4dkNfVnhhUGhVMGFvYUpaYXFUUm44YjVNS1dOSjNnSXBCTUZQaDBrcnByZkJKYklqa3A2b1lPWGc3QmZlUU9LOG1yOE1VTnAxb0hLMzZTTDBNbzdvZk5uRnc?oc=5"
+    },
+    {
+     "name": "The Straits Times",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVXpCanNtZzlWX0pzMEZ0NGpDTTBSdnJ5VnNKNzUyekhSek5tTGhFN0FQNUxYOXlNTEVwWmhrNXpaZGE5eGxlTmpBV180dDZYM3FfUkxPamNSVjBBc254YkY3VmZYel9odExuY1QzXzhYemdXLU83aEZfSVJVSVlNTXNSNDNRQlA0Y0s1NHQ0NS1nV2pFT0p0UXBsWDdtaUlxeXNZUVpn?oc=5"
+    },
+    {
+     "name": "Axios",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPckMwdlc1U2lSYm9tdi0ybmRjX3lPUW5OMWt5bVNMbndqaVMwdnJwZFpVU3lpc0liZnFDMWlQb1N3T01BUjhxQ0E3bXgtdGNGeFh5SlhmdnZKclZlUVlOeS1vSndrbk9oVjNvRXVuLUVTMElWVTV0MURpS3BBMk9MYg?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T04:06:39Z",
+   "updated_at": "2027-01-01T12:42:38Z",
    "scores": {
     "reach": 2,
-    "criticality": 2,
+    "criticality": 3,
     "impact": 2,
-    "duration": 2,
-    "coverage": 2
+    "duration": 3,
+    "coverage": 3
    },
-   "score_total": 10,
+   "score_total": 13,
    "severity_note": ""
   },
   {
@@ -410,6 +526,38 @@
    "severity_note": ""
   },
   {
+   "id": "c34cdaeb4a654e39",
+   "key": "news:delta-atlanta-equipment-outage-2026-12-31",
+   "category": "outage",
+   "target": "Delta Air Lines, Atlanta",
+   "headline": "Equipment outage in Atlanta causes over 1,600 Delta flight delays",
+   "started_at": "2026-12-31T04:12:40Z",
+   "reported_at": "2026-12-31T04:12:40Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Delta reports an equipment outage in Atlanta; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Equipment outage in Atlanta causes over 1,600 Delta flight delays ABC News - Breaking News, Latest News and Videos",
+   "detail": "",
+   "sources": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWRfMUlqa2NON3pHbWVBT3NuRDBNajZQYklJRlBlNTdrT2J6cGpxWU5FODBmU29sSnJ5QlhpaVRJY3dpSFN6dEVCcVlVWTVkcWVfSU5XS1l2MWNfUXl0ckZObS11ckVhV0Rsb0ZGcXBHN0NmZ2MxbUxRNmlZRHNfbW9XYkJUZFpmaXMxbDBadWRFRnJHajNCc2hSSDZkaVnSAaQBQVVfeXFMTXVUSGQ5N2Q1MWRVdGRyLTdITHVfWlNtdzhWSWwzZ1dYVzJiTnJuRzlTOEY4MDNTM2p5MUlMcGZvZnVTU3FOV0RMTEpDcUFqbnVrbms5UXlwb2IzUEE4SXZJU0RQZEtjYUtnbGRUZjBjUkF5aS1yUXRBenZsR215WEJZWWZHRUI3NWdXZ1RqYmxEZEhGS3ZaZHQtTGdZUUtjSDdNczM?oc=5"
+    }
+   ],
+   "updated_at": "2027-01-01T12:42:38Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
    "id": "feff12f1c10be614",
    "key": "news:basecamp-hey-data-breach-2026-12",
    "category": "data_breach",
@@ -512,9 +660,17 @@
     {
      "name": "AFP.com",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43VWN3Z2FleWdrWDFvVXZBQmk5bHF1XzRKaFJ6dVJ3dVFqaVhpSFdXazNKZ3Z5RUgtTDNFUS04dDBNam5URWQ5QkJKWQ?oc=5"
+    },
+    {
+     "name": "AFP.com",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WaFFiS0JHak5BTFJhV2JpdTRCVWoyT19FX2c3c2VjSWp3M2FzT3ZuVU1RMHV1akdrbElCd0kyZTh2SHBLY083UFBuQQ?oc=5"
+    },
+    {
+     "name": "اسلام تايمز",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTzhxaTI0QjljckVsWEVHa1lNM1ZNbVR6M0lzYTM3cFh1NjlscDRCZDRURGo3VnRwYktMdFZiLTRtRUVkRXZTcVRiUHgtTTU2M3RXWkdSUElEMjJ3UFVSVTVmNHAyZ2Jwa1psTXBxUUYxcWtrcHBJRVFxYTY4VjlEWkxYVzNMN1ZtbHZSUmpUNjR0dUkxcHZ1WHZDdFlfYUJyV3puTDBXQi1EcjFBdlEw?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T23:44:33Z",
+   "updated_at": "2027-01-01T12:42:38Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -1016,9 +1172,13 @@
     {
      "name": "kcentv.com",
      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNczR4RG5hY284S095RlRmMnhzXzV6MnVVY3Utd3R1Um5WODZUNmFRQ1JIekYyZmlqT1NDMGk4U3NiQVU2TTNQVDVoai1XWUtBT1o5S21lNUw0bFlMVk1nQzlKMEFrOTkySmZhcG5wWVh5N1ZuX0Rqd3Y5NFFMY3hKS2xlaGlzYi1sUTV3Y0tTNG00MmNzOW9rNDZncFBMOFozdTVNSm00NWc1cGdNMUNabE5BYnQxNldoMnI5c2RLZFdqMlZhME1jRHByenpSV2tvQk9PNUZTODE3RzNNd0dDT3JwWUhuUWxVQTBOSU5nNHlkNjZEU19LNzVvR1VyRjQ?oc=5"
+    },
+    {
+     "name": "cbs19.tv",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWThVc1JYUVdPaW5ZVkdidGlmTWVTanBtbzl3ODRqQXRZZE4tYVRCdUFlWWgwY2VMQndka0NvYnFQSjhERXpDOXRoeEN2OVVleTQ0VWJFNVlzY0s3LS0tODZCX1dVUUhrY00yY3dWRmJteWxyWUdmYmlrRk9rYTdyMWVtd2pIYzV4NjhGbUtYbm4wd0hyMnRGNjRoSFh1YzNuZmdsRw?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T04:06:39Z",
+   "updated_at": "2027-01-01T12:42:38Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -2947,9 +3107,9 @@
    "reported_at": "2026-12-28T12:56:44Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The insurer says a cyberattack may have exposed customer data; details are under investigation.",
+   "alleged_cause": "The university reports a cyberattack that exposed personal information of students and staff; the method is under investigation.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "US News reports: On December 28, the National Anti-Corruption Bureau of Ukraine (NABU) announced a leak of personal data belonging to its employees and their family members, including those residing in temporarily occupied territories. Detectives began receiving phone calls from unknown individuals who possess confidential information and are exerting psychological pressure. The Bureau has asked..",
    "detail": "",
    "sources": [
@@ -2960,17 +3120,25 @@
     {
      "name": "Yahoo Finance UK",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGdwVlc3TjJ6REV2VkZXNV9ndUxQTU80M2ZETTBSVExiUGVZUUVQeWIzb2lZU1Z1OW1vTW80UVdLYU1vRWJHYk1UbUxOc3ZFc21hRHcwbi1FYTVOOXpYWXZFTUd1S2NwTm1BbUpkUHBrQ2NReEllNGhyU184NlV5aHhxb1Z5anlPSnRrSjV3?oc=5"
+    },
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUEVRdTdFS0JJNlJUaFRkV0ZXZGZtNDNvaE9faVlMSzRJZHBHcUFUcVdrNVQ1d2VncEd1MngwWDR3eVhGTmtsUnRrT0lGT0gxRUR2OEVxY0g2aXhLVEJKd2l5aUFRQmpFel9ZTHhKNzN3cnliV0pBTU4wamhvclhkM2RsNHdIRlpKampjRXJ1aVpTWlVTbUF3bm9fbmFJRk5ydnV3R0xXaUNFOXRIeks1aEtfWHppbUhhSGN0bA?oc=5"
+    },
+    {
+     "name": "Korea JoongAng Daily",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMFNFdGJpNUg3WUJMX1RHRjhFcTdiMkhJZC1KZXhFV3JYVU5hVXlCdGVnRGpWd1FYSTdSUFA2YUNqc2FFc3BVWGQxZ1dPVjZFQ0NpdGl1UGQ3OF84Q0hObFZwdWNLWUZfdVl5MnBYN1p2eGxuVFJiUXJ3WGlRZUJ6RTJrMkVLMWpNOVdSU0VNTjVPUUxrYUFpMXEySEdHWWJQZ1ZWblZaSzA3OFVldmlHXw?oc=5"
     }
    ],
-   "updated_at": "2026-12-29T12:19:58Z",
+   "updated_at": "2027-01-01T12:42:38Z",
    "scores": {
-    "reach": 0,
+    "reach": 1,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -9336,9 +9504,13 @@
     {
      "name": "WBMA",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcndFRjFCbksybC1IWFhuam1GZWc5UlFrVXp6cTUwUEl6Q3RGd01VN3dlSUNwZlVlS1FLUHExWTdZYVdGX2VTcGh3N0QwQktIbnQ3aTBSeTE1UXFDU3p4VDhGR08xQ2hYdzJjazJJWnc3M3ZIVzNzbjAxV2d2aTNROElxSXhxTF9JZk4xU3pUM3o1a05KeUlxa0ZvQzZYcUVvMU9nVlRsTnRXUQ?oc=5"
+    },
+    {
+     "name": "remio",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkF0bHMxQzN1TWRRc2xSUE9QY19WcUdmaFZ6MFBLMzRCZWhGZVFaN1dkUjVKUzI3VXhPSlhSaVpaUWV6NWlRR3A2QUhyNFNkWjVUR0JKMGNjeWFtRjJtSHM4OVVpd2NjLTh2bFIzVE01UGtmNy1fZm1SWG5Ecjl1elZ3?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T23:44:33Z",
+   "updated_at": "2027-01-01T12:42:38Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -45957,7 +46129,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T04:06:39Z",
+   "updated_at": "2027-01-01T12:42:38Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
