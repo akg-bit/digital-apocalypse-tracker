@@ -1,6 +1,38 @@
 {
- "generated_at": "2027-01-02T08:29:24Z",
+ "generated_at": "2027-01-02T15:46:09Z",
  "events": [
+  {
+   "id": "0160236b8fe04ec8",
+   "key": "news:madhya-pradesh-dial-112-malware-attack-2026-12",
+   "category": "cyberattack",
+   "target": "Madhya Pradesh Dial-112 emergency service (India)",
+   "headline": "Malware attack disrupts Madhya Pradesh Dial-112 emergency dispatch system",
+   "started_at": "2027-01-02T14:51:19Z",
+   "reported_at": "2027-01-02T14:51:19Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Reported as a malware attack that disrupted the automated dispatch system, forcing operators to relay information manually to control rooms and police vehicles.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Express News Service reports: Emergency response to distress calls in Madhya Pradesh could take longer after a malware attack disrupted the automated dispatch system of the state’s Dial-112 service, forcing operators to relay information manually to district control rooms and police response vehicles. The breach reportedly came to light around 5 pm on Thursday, December...",
+   "detail": "",
+   "sources": [
+    {
+     "name": "DataBreaches.net",
+     "url": "https://databreaches.net/2027/01/02/in-malware-attack-disrupts-mps-dial-112-system-delays-emergency-response-by-up-to-40-seconds/"
+    }
+   ],
+   "updated_at": "2027-01-02T15:46:09Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 1,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
   {
    "id": "87cfc500778bea30",
    "key": "news:taiwan-mydata-breach-2027-01",
@@ -46669,7 +46701,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2027-01-02T08:29:24Z",
+   "updated_at": "2027-01-02T15:46:09Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
