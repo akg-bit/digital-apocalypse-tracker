@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:34:27Z",
+ "generated_at": "2027-01-02T01:36:54Z",
  "events": [
   {
    "id": "b9e2a84e614a202e",
@@ -7,11 +7,11 @@
    "category": "data_breach",
    "target": "Lithuania e-government gateway (national government)",
    "headline": "Lithuania says hackers stole data of 2.9 million e-government users",
-   "started_at": "2027-01-01T19:59:01Z",
+   "started_at": "2027-01-01T16:34:04Z",
    "reported_at": "2027-01-01T19:59:01Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Lithuanian authorities say hackers stole data on 2.9 million e-government gateway users; cause under investigation.",
+   "alleged_cause": "Hackers breached the electronic gateway on New Year's Eve; they were reportedly targeting foreigners' data.",
    "attributed_to": null,
    "severity": 4,
    "summary": "Lithuania says hackers stole data on 2.9 million e-government gateway users Startup Fortune",
@@ -20,17 +20,29 @@
     {
      "name": "Startup Fortune",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXQ2Ym1PamxwMEVjNzdNRmlYdlFvNEZITzQ3Wk4ydzcxUTRuOVZYTld3akpDWGo2TUhic2g3eHJJWHFjMnlCdmxhOTRRM3VVb1JJZTh6NWZQTXZqM2pDRzd6dDdFd2pkbnJtWEI1NDl2YW1KSUpZNklBUDdJblFPUUdGS0ZaQldtUkdjaGgzYk1iMVBhM2xOS19Zd0tvRmpQbnNkXw?oc=5"
+    },
+    {
+     "name": "Наша Ніва",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1POU1xcFBCWXpDckRQUzhzcVBPQ2p3UnRRbGtsT3J5MnktdjRSMzhScEZ4VnhlM3RFcTkxMUM2WUhrcGxyZUHSAUtBVV95cUxNQmN0cEFBempHMjc4QUhxUXU3VVFPQ2xSRkpCT1YtUmdnYVUzdWhuOTRmTGI0Uk9xaHpDZDhEek9Pc2U1T1lNTUpNV1U?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iN2dHMEVoMENyUmlEOUZuSERDd2p2X3lMVXV3VDlPcFdkb0xBREZUZkN0R2xpN0d6UmE1ODBiUWdtYllQV0xJVjNnT3hvZHlrN2ZXcU9zXzhnT0pQSE9QYWRNWXE5TEpIeW1uQTY5YlU?oc=5"
+    },
+    {
+     "name": "Gridinsoft",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13akwyMERIUTVBd2NXMTJUNExiR3FVcEh0TkFaeWpRblQxT3ZMMG9oY0ZOTldyZjI2aFhSaFpyOEx1STFNTXQ1eXZWUWJIUDhXSUhVRjJtQko3T0FaZkpZbkt4ZEFHbjA?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T20:34:27Z",
+   "updated_at": "2027-01-02T01:36:54Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -71,11 +83,11 @@
    "category": "data_breach",
    "target": "Dutch police",
    "headline": "Dutch police among victims of cyberattack exposing job applicants' data",
-   "started_at": "2027-01-01T14:59:39Z",
+   "started_at": "2027-01-01T14:45:41Z",
    "reported_at": "2027-01-01T14:59:39Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Under investigation; a cyberattack reportedly exposed job applicants' personal data.",
+   "alleged_cause": "Cause under investigation; a cyberattack reportedly exposed job applicants' data at several victims, including Dutch police.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Dutch police among victims of cyberattack potentially exposing thousands of job applicants' data Anadolu Ajansı",
@@ -84,9 +96,13 @@
     {
      "name": "Anadolu Ajansı",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY0xkUnJsU2RaYnpGbTJpWDBOY3htcDBWLVVqOWVGUy1idDhYaVZvTmZOWkZGRHRyamhmRllqbTZpMkxYQzZQR2FGenYxdVMzWnRwcEl5NUt6dTVvc3hxODJRZzRPeFluRVhuZl83TGkwbmxFN0VlWV9VRVl1SzhQUHVyRmZyWXd2dG40VkJvQjNBLTlEdkkzX3hhMnBfNGdfZzM1V2xDdlJmeFQxRjRoX1Q1Z1dkRUVIYlU3c3lDTDhtME8ycm1kRWxodw?oc=5"
+    },
+    {
+     "name": "US Muslims",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRll6ejIyRTdNdy04djRiNjhwV083dmVtMF85b2RINHVTVW5xSDF2YUx4V0xtUnpfRXdIVmliekFKeDEwdEpOb2w5Xy1wXzVtQUczWHhqa2VaWVM1WmplUXhKN1RFdGlzRlp0TVdkVllvdFA3S0hpVFBpSVhNZGxVeWc0ZHdOLXdLWkFXTVpJM2VsY291c3VZbkgyNXRNT0VEcFI3R0dqMVRYR3dlclpoMmh3NWxoZHdO0gHIAUFVX3lxTE9qNnR0ZHZEN3hxZkVaYTNwVUVWRmc2bUprTlRJSG5kWGpRNXFhWUtzWktrN043bUhvZlpfWndycGQ4bkdGb0c0RXd6Q0N0QlNLekZkV1lfd2ZQYlJEaUc0alByemJ1R3U0WjJ6NnJ4RVdUc0lnRFRPc2hrX2Vjc1V4a3lIc0NqZzFfN3RGWkI4X3A5R2phUVotRW44S3lMcW4zWTJITmNYZnFIRC00QXlXOXctNXJWcVk1b0JQRHhTM1g0NDFHM2ZS?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T20:34:27Z",
+   "updated_at": "2027-01-02T01:36:54Z",
    "scores": {
     "reach": 0,
     "criticality": 3,
@@ -109,7 +125,7 @@
    "ongoing": false,
    "alleged_cause": "The company says customer data was stolen in an AI-assisted cyberattack.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Italian utility A2A says customer data stolen in AI-assisted cyberattack CNA",
    "detail": "",
    "sources": [
@@ -120,17 +136,21 @@
     {
      "name": "The Straits Times",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcjl4Vl8yMW50RWRCS2JQUzRmR3JlTXpLSmxkcmZyYTlSeHdmVlNlWml5WGZKY1h1bmdUOWR3X2ZYUFBlU2R4U2Fxb0tqTzFyWEFfcVZVQlNlR3RBaFRZQ0ZHVzlFcGhaNExmNkZKT1BITFZYVHd4bzNMWGRISHZBYTU5dFhDTVRXMmhpRnJ4bE5DUTNyZHJpa3VtaUZoWGZnNzdKWGFBRGpkVmpLUS01UmxXdDRKcFhsa0hOWlg3dw?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T20:34:27Z",
+   "updated_at": "2027-01-02T01:36:54Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -143,7 +163,7 @@
    "reported_at": "2027-01-01T09:10:02Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The airline's IT outage prompted a nationwide ground stop; the cause is under investigation.",
+   "alleged_cause": "The airline's IT outage triggered an FAA ground stop; the cause is under investigation.",
    "attributed_to": null,
    "severity": 4,
    "summary": "American Airlines flights resume after brief IT outage led to nationwide ground stop ABC News - Breaking News, Latest News and Videos",
@@ -156,17 +176,21 @@
     {
      "name": "WFMZ.com",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMkxxd3FvMlJaT2Z5d2k5aG9xSmUtT3UyZ0o4TXFrZEl3ZmNZM0VjMExoVVFNWFdMUTB1c19IMldsMXR4TWctT1BrbVhnUWZZbTVTSkhjUWNMUFNnNUF4VmVKYkJBVjZta3htOVkwbTVESlFvTlBnSmtEOE5wMkJiVXJWMVhLOG1NcUcxazNzaXNySzRfSFhVNXZUbkRuN2xNWFJBTzNyandROWZEYzZCSGFhVHhLNF9uek1BS2xXOHdqeEE0ZDcyLURmaDNkR3F3cDdQNUFKazFEZTg?oc=5"
+    },
+    {
+     "name": "findarticles.com",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVXJXVDFZbFJ5WHpjSUtyMGxhT1RKeTNSakp4V1ZxUlAxZDg2NUc3eGxMQUtTdllxSnNkV2xBZE9UdmVIR0FBRVg5RTBad3JRTlEtekE4TTdwWXFvNXh5RnR2NWxJRlVWUE5HVHBHUmd1T3ZOWXJseGpGVDE3WksyYTVocWVpMi1RSVFramdTRW1Vajg?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T20:34:27Z",
+   "updated_at": "2027-01-02T01:36:54Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 9,
+   "score_total": 10,
    "severity_note": ""
   },
   {
@@ -207,7 +231,7 @@
    "category": "data_breach",
    "target": "Chemist Warehouse, Australia",
    "headline": "Chemist Warehouse says customer data stolen in cyberattack",
-   "started_at": "2027-01-01T04:54:00Z",
+   "started_at": "2027-01-01T00:00:00Z",
    "reported_at": "2027-01-01T04:54:00Z",
    "resolved_at": null,
    "ongoing": false,
@@ -232,9 +256,17 @@
     {
      "name": "Beinsure",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZLWQxNmYyUE44UFRTWE9ReE1MZWNEaERXZTdsbkljTUpibUkzQTFmclJBbHlJdVNQOU4wRml3TnFCUTdjMkdyTjJ1b2JXenAxU0pqVXpCZlRGR2lTMWZDOHdjMWEtaWFVT2FtMA?oc=5"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPclprWE5tYUtyYXM3UU00c0FSMWZiTjlLUllWTUtfQ3k2c1NYTE5QVVBVMzFzZkNLOE1GNTFRRXllZVktWVNxaUxHZEt0VnJ3LTFhYS11NVRFT0lhNllQeWtBQzZRV3dNRTFkWEUxdW9tTTRCaFF5THlUNVdIM25wZDNNZ2piMWE1YnVjTWVQajF1Zw?oc=5"
+    },
+    {
+     "name": "News.com.au",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSVU4RXItMmo0Z2VSZ042dlByRmlyNWRGRFUtX3pOQ3VnM1BqX0VvYlFRbFFSZWFTVnpSeWtEQkJaVWFBbEk5eno1ekpjNkE3OFNHWEVVRXBoVlNSSUFELTZmVnJpVHZqa3FfekNaaGhMY3hGSmxYM1BXS3FBWDFnZDZqNnhIT2FBWi0tZGFwbFNDWWNnTndPUFUzLU8wbUszU0kySk5PUlV2eG5lZHVDQWlBS1NCdlkwTHU5NzQtMDFCcG1yYW1HLVZmVy1TNzVxdEFrbjFMYk5qN3F1WlhFNEdVaUFpdl9oUVMwWTBDYWlwdklrZ1JQLWZZWWNkSjk2cnBrQ3JTdTJ2VG9xY1ZZedIBlgJBVV95cUxPVVBfeXNLZVQ3dGtDZm1JR3k0TlpJNm9pVkl4WElmdHVSWkI2SkM5emw4S0V6WTdVQTlJN21Zd2M1eWY2eFNEa2U5QW5IeXZFTmRpZXRuNWhSS09Ud2ZpVUxqTUk1VWIwS1B5WUdnV01RNldYVzdyc2E2dWZQTFZxaW80RU4tTHpOTkFCajM3dnFLd3JtWC1lTkhvUy1HaXJEZUxweFI4bjFwZnJaNnlFc1BvNGNyNjBzb3dYWjRQSk5CWHVoOVdHR1Yyb05OX1BUUTZVSk1ZZndQUmY4TWNheVBGdHBlUmpNR0E4eF91VlBMTlRjZ29JOHd3TlJNNUJQY080UE9US0FWcHczUHo5WXNpN3NKZw?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T20:34:27Z",
+   "updated_at": "2027-01-02T01:36:54Z",
    "scores": {
     "reach": 1,
     "criticality": 1,
@@ -422,6 +454,46 @@
    "severity_note": ""
   },
   {
+   "id": "0f2529c8a9121025",
+   "key": "news:roanoke-snap-tanf-cyberattack-2026-12-31",
+   "category": "cyberattack",
+   "target": "Roanoke, Virginia benefits programs",
+   "headline": "Roanoke SNAP and TANF benefits delayed by cyberattack",
+   "started_at": "2026-12-31T00:00:00Z",
+   "reported_at": "2026-12-31T19:00:08Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A cyberattack reportedly delayed SNAP and TANF benefit payments; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Roanoke SNAP and TANF benefits delayed by cyberattack WFXRtv",
+   "detail": "",
+   "sources": [
+    {
+     "name": "WFXRtv",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVWM2ejBoYTcteW9yTXRack5lMk1WYXFXOUJfZXRRbjZzSGtLcmVaSERPX01xOF9ITG1fZ3BhdDBIbmwyRFluWFdiQlBhRlJ4M1BVYzRadklDTjFkSGFabUFjSUVsSy0ycFlzbDZLWHhHTW1weXltc1N4NlZ3UUFWX2UyQ25nNUFfU2JXMzhJMVc1bmp0Rkk1QdIBngFBVV95cUxPbXZIODZKVjhUbWNOcldQMWg2S1A0eGZOMFJlV05jc2djTXhQTmZOMzMzOHRURnhHMEFoXzZXZmtKVkN6bW1Lc0xzNkJrcGV1QzNLMGF4SUtmd2duNnNrYmU5d2lLZTlHaGZIQlRXMThoY3NKVmlkeFliZTJ4Ym5DSE4tUEc2TTJmNWw2a2hqYXBNZl90WXJ4TUU3RFk1QQ?oc=5"
+    },
+    {
+     "name": "WFXRtv",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEJzUFRVT04wZklleWc2MXQ3dUZvN1ZUalpWWnNQRlhFLU9semxUNkZ0OVNKT2MzWFlycVpaSVZ4c21TdVpCa1FGM21sd2FvYlhyaWFESFVoZEtfMWE5TzQxZVU1a19jQVkzazIwdnQwbWx0VXdmVFVINnRLR0xfWG5yTUlZdm1pMmxZMmtVUklsVFhRalhR?oc=5"
+    },
+    {
+     "name": "WFXRtv",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ2ltVHpEbWU0d1RKZHJvY09TdnNxendQcWZTcHRLb2VYT3FlVnNXUTcwOTdwNnNfNXdoRk5BOXpXcjkya01uaEU1X1hTVmhoOHd3Q1h6QjFmRkJ3allhZ08tZkN6MzgzQ0V5UGZiNmxpNWZCTWNZUmdYRXpvb2ZoRzVpRUE0WlZ5RGg4b0JFdnRaWFhwYklnMVJ30gGfAUFVX3lxTE1ST01xcjZWWVdHWW1zVTNpSnhESTdNbkV3T0lmQnVGb2dCUE5kYmJJRmhtaDRlTEt5bXllTy0yYVhCQTJpbm03SjliMHFWMkh3NEdOLWltaWhYOGZJQ3RFUEFvdmgzbGxFQ2h2S0Z5VFVfWjB2aE5uTktvYUtqS1hVU1N0VWpUY2hBTGhtQjAxYUEwM2RTaURtR0NwSDJHcw?oc=5"
+    }
+   ],
+   "updated_at": "2027-01-02T01:36:54Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 7,
+   "severity_note": ""
+  },
+  {
    "id": "f535f467d081865c",
    "key": "news:uk-private-hospital-group-cyberattack-2026-12-31",
    "category": "cyberattack",
@@ -584,9 +656,25 @@
     {
      "name": "Eastern Shore Undercover",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdFJfaXNZWUstQmw0Nzl0NEszMm55YWxIb1RacTd3ZHk5dGVMTTNoV0FNR1B1TjU5RWs3Znh4clM5M3VUbUJDWnhma0JMLWtWTVlRQXRMMEZZSW82R002WEdzeHhmWWw5UGUyY2FiRlNBWFBfckEyTERjVE8xcVNfVk5GMDRFU2J2Wks1REI0V2Nobmo5WGR6STN1Qzc4YmdCLTl1dA?oc=5"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSmFfaFVHbWtxRFQ5MzU4RjVIWDR6X1p4WEhoNHA2REJPMjFMblNiSko3RkdnUjUySEFEUTdrY0xScXFxdVBYRUdXTnhOZmEtbnRub1ozYWQyX041a0hFOGVUck8wbktQcGJkOXUwUi1CaHdWYkxuZzJma1lPQlhGZTFEMWxSd2FSNlhfUmc5aw?oc=5"
+    },
+    {
+     "name": "NewsNation",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRktKR2ZmNDlPblphOUFDZjkxVjhCeDF0Y2JqTGN6T3oxUDRnUndkdFZweUtPUVVSX2ZlRkVLMkYxN1JnS3BXTjF3ZTlKV2NUR1NWbm9FeUcyYlVfR2EwdDNhSE4xX3UxelJlbzE4Ml8tdm12Z24yMjNmRzc0RW9qZng3UGdmSktkbi0wUVllZWFINVRuRkJ6MFNtSlZsQklxRmJHNmVIc3RPY0hGcjUxTmRUaXNJcVFtTzRuQjgzb1hRMXFWTGRPSzlQLWxlcHl1?oc=5"
+    },
+    {
+     "name": "13newsnow.com",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVmxSbWxmX2E2MFQ0UDFFOG1HcVVMS09NQzY4MjR0Nm1XVENXWmJtS2VLMnBkZHlINDIwbkZfbXYxVmZscUhmeTJiRy1qbnM1UTFKc09jdmwzLU5SOXlpRDZNOUJVb2JoWWdMWHRHVWxsdkFnSEx1bXRLT3BTaFhWUHFKVmVCZS1HU1VWYlVsM1gxbTNSMjh0MFBER2J0eHZJd0d2RXVpOFhNam5OazduRkJBcmFMbUdBNkVEQ3JnNkRLaHBEQUhJSHZWc2dZbi1CRDZwTDdGU0dkS25MTnJz?oc=5"
+    },
+    {
+     "name": "13newsnow.com",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVlotOXVaLXpuRFlVcXV4YTJCRUJ0QlM1cWRaTVBGSVUwTGZBQ09EV2F4NEdySkJYSVF0NTViQXRLU3lNQ2tSRk1LTWdIaktzdzhlQ1pwTnl3blhsSnU5Znl3THBHVTd3d3hjRWFvN3N4SEhyUHd0XzlaRFJOd3FCRFlBWGtreXBjMnI5U2hCb2VOWmxaN29hRFpUWXd4X3lBZHFwVVRQV0RXZHdQS0FHU0ttUjJ4RWhCeEwzU1B0ZkJ3WTV3Z3RKSkNIUDBtNU9vMG9NQnNXMWVWVzVaNnNGZk1pZHdaMWhrQmExNEpB?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T20:34:27Z",
+   "updated_at": "2027-01-02T01:36:54Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -1260,9 +1348,13 @@
     {
      "name": "LinkedIn",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMkczMHpQQUw2eDhKTEVDZHJ0Z3V3cTdBX3FGam50bjBsZG5fS0tGRi0waDVEd3ZJUUkwUFlodkJPOGhyZDJNdHlRNWN2QnVmSU1RTm8xMy1iOThmdGFlQ2lMTTdWalFiWm1LZVNRSlpRQnJoUXJQYTdCanRyRlJ4R1lpVHJPNEI5RmQzbkttbzA?oc=5"
+    },
+    {
+     "name": "Security Affairs",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2JTR3NDR0hQYjN1emVUWEUweXBOSXJrOE5zU3ZOZXlVQUZsdHdxcXdBN0xfX0dJNG1iR2VIaTVjMko1cWNBaTJQMVRqQk81WkE4RGJxU0NjeWtXc2lfWmkwT3hVNC10aVktOHI4WkJiak9ONnRqb0JOczg4MXNVMC1JU3NPS0hHaDQ2STNaaXdTbFUwck1oVlpSemIxRjJuRU1ZWmhHX3lXMUVGS184Y1BiamxCWVd3V0hjdy1vSdIBxAFBVV95cUxPd0YzVHVLc3hLV2tmSnU1X3FZS001SUt1dGFtT0JJdXhtSjVYREV5RjBjblZYakVaUThuSzJkRFdudEU1aElYcDlFV0hvNVhZbTdybGJrd1dfTWFJcTZNSjZoN19nS1ExUzBqd04zUXZWZWJOTzlRUGJCd29zLUhNdFRQVDBFbkQ5N1ltME9jTVdWc25NemEtaHpzOEg1UkRqTTRqaWdwWWpMQVlmYlh0VjVHbFVyRGJpSElMRTI2WC1BR2dt?oc=5"
     }
    ],
-   "updated_at": "2026-12-31T23:44:33Z",
+   "updated_at": "2027-01-02T01:36:54Z",
    "scores": {
     "reach": 2,
     "criticality": 1,
@@ -1436,9 +1528,13 @@
     {
      "name": "cbs19.tv",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWThVc1JYUVdPaW5ZVkdidGlmTWVTanBtbzl3ODRqQXRZZE4tYVRCdUFlWWgwY2VMQndka0NvYnFQSjhERXpDOXRoeEN2OVVleTQ0VWJFNVlzY0s3LS0tODZCX1dVUUhrY00yY3dWRmJteWxyWUdmYmlrRk9rYTdyMWVtd2pIYzV4NjhGbUtYbm4wd0hyMnRGNjRoSFh1YzNuZmdsRw?oc=5"
+    },
+    {
+     "name": "HPPR",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQjVFcWFHSUNmNmY2UHVBakJmbG9WQkRCTFdWN21qcEtMQlZ4UnQ5empWVERnb2xfWnhCcnA0R0ZsaklKSjFmWDRjRENONkViOThiNGpzd0gzVGhwdmlxMlNscDBaVWRIcUFHSVFVcWpkVHFhejlDOHRJd2xxSVV5djcyY19RX1BSOXd0Yzd5UF9Nc1Z4dTVIUFVBeE1zM0V3SXVFQ2UzR3F1OE9DdGMyVDhSTkdKQQ?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T12:42:38Z",
+   "updated_at": "2027-01-02T01:36:54Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -1459,7 +1555,7 @@
    "reported_at": "2026-12-30T18:35:23Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Sources say a cyberattack on an IT provider affected dozens of Italian financial firms; cause under investigation.",
+   "alleged_cause": "Sources say a cyberattack on an IT provider affected dozens of Italian financial firms; the cause is under investigation.",
    "attributed_to": null,
    "severity": 4,
    "summary": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say Reuters",
@@ -1488,9 +1584,13 @@
     {
      "name": "Jamaica Gleaner",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUmlLbm9LMjRWd1lMTTRUN1R3ZnYzMnhpMmxLRHhJNGNTMVRrdmV6X1RYSUx3TkZDSUJBUXNneWlqNmROM1BLUWgwOGRIOVROS3FKNTVndFJ1dHl5aG50RGxXX3ZDUXZrb1RJanpiXzg4YlNwQzM4b1dfVmxZRlY3bDZNNnFFZG1BUHpsaXkzTlRSZ3gtd3k3QzJjX1prUTluUzk1d0Jta1EwREJQaDZ1aHJBYi1RcW45eEhPWlNFaHhsQQ?oc=5"
+    },
+    {
+     "name": "Jamaica Gleaner",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcW5VSzNndmxWdFpfWGctbGozbUFHeW5ma08zM05hS1lYY0w0dUhiSDNfb3lkUlBfYml0OUd5Q2liMk9TcFBjaUo3a2dDWUNzZ0Z6TTFFQzdaNVdaMG1NYzV5TXFMRkNFa3RyTEhtUnJ0cWtVWlZTd0JVVW1YXzZkZjlzZTM0NG0tN3pJcTBKWmxnemFkeFdVZTZkNl9Dc196MHkyd3NPMFNmbENiN1ZqWXUzejRqa0FveGdFMGppWjQ?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T20:34:27Z",
+   "updated_at": "2027-01-02T01:36:54Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
@@ -2081,6 +2181,42 @@
     "impact": 1,
     "duration": 1,
     "coverage": 2
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "0cf58ffb841cdd6f",
+   "key": "news:shogakukan-id-breach-2026-12",
+   "category": "data_breach",
+   "target": "Shogakukan customers (Japan)",
+   "headline": "Shogakukan ID breach may affect 2.28 million customers",
+   "started_at": "2026-12-29T17:05:26Z",
+   "reported_at": "2026-12-29T17:05:26Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A breach at a third-party verification provider exposed ID photos and selfies; the cause is under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Shogakukan ID breach may affect 2.28 million customers Hacked.com",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PaURRdHBGaU56R3dDUjhycVpRLVJEUUhmdjNhYVBBLUtBTWJHZEN6WlFLYThLR2tjTHUzLXl1dVowdFVITlJXWjhsZGo2VlhDMVVmUEZPR0VhQTZZSElmUEh3QzU1Vk9lLVYw?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzZ1FJQjZ0ZEJwXy1Pajl6eVNXV0V0cTJDU1N1c0RObFZhSTRRckQyNmg4bl9kVWJXX2ZyTkVKNk5Nc040NnBka3VkMUU1akxsS0dkNGpEdTh4X1NfVjZrTFhWVmlkcFh3VExzM2Y0dUtrLTlmX1E?oc=5"
+    }
+   ],
+   "updated_at": "2027-01-02T01:36:54Z",
+   "scores": {
+    "reach": 2,
+    "criticality": 2,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
    },
    "score_total": 8,
    "severity_note": ""
@@ -2951,7 +3087,7 @@
    "reported_at": "2026-12-28T23:39:20Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "The state has not publicly detailed the cause; the cyberattack is under investigation.",
+   "alleged_cause": "The state reports a cyberattack has kept the unemployment website down; cause details are not given.",
    "attributed_to": null,
    "severity": 4,
    "summary": "Cyberattack keeps Maine unemployment system offline; payments begin reaching claimants WGME",
@@ -2976,9 +3112,13 @@
     {
      "name": "newscentermaine.com",
      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOUJNTU9tRGp6cnJjUGlscVo4dTRZMi1CX3Z3T3JUQjBBZllFRUNiLWRCaHBxMHZSejkzaDltSDV0VEk1clQ3MS0yaENBRXZubm9NYVhIVnJLeFJ1YlBKVTRHZTdRQ0pFdFBvQjJFejdMVVdYdGw0c1ZtR3JHYl9WWW1iUjc5VVRoWDAyd25KRHQydG45X0tRWjBscGZySi1mb19UMURtV2lTOUpnUzhTUlN5eHg0RkFBcDcwTzkwdFlFMHdhVi1DVVZXWFJtekZPZzJURXVSa1l4QkduMnRDUG9PVWN4TjQ3WmcxdmYyZURJU3lfdHBhbDROYzEwem1tcWFJZ0lJVVEyQQ?oc=5"
+    },
+    {
+     "name": "newscentermaine.com",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWU5oWllJZ3ZxdFVZbW00STVqc2ZHY0xuYTFHRVJCcFlmMWxINjViNFA3RVgzejU4c2hkU3ZPeGdJVzYtZjJDRVhSWDdIU2NaUW03c3Qyb2FabXJoeWtYektLNHkzOFpKTF9UM3ctRGdPT0JleWg5Wi00czQtWERkQ2N6SHNKdkxaNkxmVWprNkpKYmRWZm1yaFB4UTRkUEVvRmlqSmJuWW5FYnFnSVB0VUxTSzFtQjBETzNqaVVKQXViREhLell3WUNUVkhiMzAwN1ZtaGY2Y0kzbHdxMEhXUTBzdGdUa1lhUzZSNWVfQWk4S3lVV1EwMlZPc1U0WWJPRmc?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T20:34:27Z",
+   "updated_at": "2027-01-02T01:36:54Z",
    "scores": {
     "reach": 1,
     "criticality": 2,
@@ -46417,7 +46557,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T20:34:27Z",
+   "updated_at": "2027-01-02T01:36:54Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
