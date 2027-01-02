@@ -1,6 +1,70 @@
 {
- "generated_at": "2027-01-02T01:36:54Z",
+ "generated_at": "2027-01-02T08:29:24Z",
  "events": [
+  {
+   "id": "87cfc500778bea30",
+   "key": "news:taiwan-mydata-breach-2027-01",
+   "category": "data_breach",
+   "target": "Taiwan MyData households",
+   "headline": "Taiwan opens MyData breach check for 458,986 households at risk",
+   "started_at": "2027-01-02T04:45:36Z",
+   "reported_at": "2027-01-02T04:45:36Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "A breach of the MyData system put records of 458,986 households at risk; cause under investigation.",
+   "attributed_to": null,
+   "severity": 3,
+   "summary": "Taiwan opens MyData breach check for 458,986 households at risk Hacked.com",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwVGNUOS1yNFRVNzU5UEUzTXRTLTBWenVxUHFJdTIyWXpHVjNMU0szTHljYTBVaDRfU1Z0YS1FdUp3LXR3bHdjRjd0WFpRV3dHNFExUWZYM3J6bVJId29QWS03Y2ZnQzlXQ09PS2IwaDBwVklVcW1Ieg?oc=5"
+    }
+   ],
+   "updated_at": "2027-01-02T08:29:24Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 1,
+    "coverage": 1
+   },
+   "score_total": 8,
+   "severity_note": ""
+  },
+  {
+   "id": "5d768a23de23de2d",
+   "key": "news:spain-car-registrations-cyberattack-2027-01",
+   "category": "cyberattack",
+   "target": "Spain car registration system",
+   "headline": "Spain sees signs of AI use in cyberattack stalling car registrations",
+   "started_at": "2027-01-02T04:17:39Z",
+   "reported_at": "2027-01-02T04:17:39Z",
+   "resolved_at": null,
+   "ongoing": false,
+   "alleged_cause": "Investigators see signs of AI use in the cyberattack that stalled car registrations; details are under investigation.",
+   "attributed_to": null,
+   "severity": 4,
+   "summary": "Spain sees signs of AI use in cyberattack that stalled car registrations Hacked.com",
+   "detail": "",
+   "sources": [
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80UWpDM3M0dThSZVVMTmhiWEpXMDBORERoWHRWQW9ENFdRUlpZZUd4S2dlbnJfLWlqUFMtUGNiQklCeGMxM1lMSWRuY0hEbk9JZEZsXzhtNGhvaU5LSThoemNqTEhfdkNyVjhLRGpYT1JrejVVaVE?oc=5"
+    }
+   ],
+   "updated_at": "2027-01-02T08:29:24Z",
+   "scores": {
+    "reach": 1,
+    "criticality": 3,
+    "impact": 2,
+    "duration": 2,
+    "coverage": 1
+   },
+   "score_total": 9,
+   "severity_note": ""
+  },
   {
    "id": "b9e2a84e614a202e",
    "key": "news:lithuania-egov-gateway-data-theft-2027-01",
@@ -55,7 +119,7 @@
    "reported_at": "2027-01-01T16:23:42Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Under investigation; a data breach exposed information of about 8,000 employees.",
+   "alleged_cause": "A breach may have exposed contact details of about 8,000 employees; the cause is under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Kela data breach compromises information of 8,000 employees Helsinki Times",
@@ -64,9 +128,13 @@
     {
      "name": "Helsinki Times",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOY0NfeFo4eFlVdHpFYVZLNlZxVGRwRW1IUmlnWS1GTWVlZHZjR2dQZ3k1TFRPbDE4eE5rR0IwZEFFUDVWQUJVWVRmQ2pucDhpaU5YeXdFOWJLU0lHWHF0eGQ0bF9VcHNBLTFKb0VVTTJLVE9Ma3dTSGFOc3hvaFd1V3pVTkQwUkt2WVV6TUVPbEtiTWtWT0xuSXNpTDNncjc2cDM4MWEwRkVVcnUwMmJzeEhqWkY5a05qMDU4QTI4bXlEWFZma1A0bzN3?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtNk5LNV9SRU9sMVdQV1RkeEdUeHpUMGxLMXNMeHI4QXdiRkl3RmE1bmxGOWQ3V0s5ZU5yT2NGNXRiT1ozQURPNW9MR1Q5QldrUklEMC1BZjlzUEg1ekR2NUFoRllvb0U?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T20:34:27Z",
+   "updated_at": "2027-01-02T08:29:24Z",
    "scores": {
     "reach": 0,
     "criticality": 3,
@@ -87,7 +155,7 @@
    "reported_at": "2027-01-01T14:59:39Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "Cause under investigation; a cyberattack reportedly exposed job applicants' data at several victims, including Dutch police.",
+   "alleged_cause": "Data theft at software provider Ubeeo exposed job applicants' data; police halted applications. The cause is under investigation.",
    "attributed_to": null,
    "severity": 3,
    "summary": "Dutch police among victims of cyberattack potentially exposing thousands of job applicants' data Anadolu Ajansı",
@@ -100,17 +168,21 @@
     {
      "name": "US Muslims",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRll6ejIyRTdNdy04djRiNjhwV083dmVtMF85b2RINHVTVW5xSDF2YUx4V0xtUnpfRXdIVmliekFKeDEwdEpOb2w5Xy1wXzVtQUczWHhqa2VaWVM1WmplUXhKN1RFdGlzRlp0TVdkVllvdFA3S0hpVFBpSVhNZGxVeWc0ZHdOLXdLWkFXTVpJM2VsY291c3VZbkgyNXRNT0VEcFI3R0dqMVRYR3dlclpoMmh3NWxoZHdO0gHIAUFVX3lxTE9qNnR0ZHZEN3hxZkVaYTNwVUVWRmc2bUprTlRJSG5kWGpRNXFhWUtzWktrN043bUhvZlpfWndycGQ4bkdGb0c0RXd6Q0N0QlNLekZkV1lfd2ZQYlJEaUc0alByemJ1R3U0WjJ6NnJ4RVdUc0lnRFRPc2hrX2Vjc1V4a3lIc0NqZzFfN3RGWkI4X3A5R2phUVotRW44S3lMcW4zWTJITmNYZnFIRC00QXlXOXctNXJWcVk1b0JQRHhTM1g0NDFHM2ZS?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BbjRIM1BSeWR2YVduNDBIVDRHNThWSHNCMGUyN1hrdHhweGUyTGcyQkdLWEhMd2U5RUN1YTlMa2FaQldNR1ZCM1F6dmthMnE3SFVpVGFxTmZ6QVMyR0RuTGdST3M1bFlqUUE0NlJGUQ?oc=5"
     }
    ],
-   "updated_at": "2027-01-02T01:36:54Z",
+   "updated_at": "2027-01-02T08:29:24Z",
    "scores": {
     "reach": 0,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 7,
+   "score_total": 8,
    "severity_note": ""
   },
   {
@@ -344,9 +416,13 @@
     {
      "name": "Yahoo",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYXVxUXkyTTEyQzR0SUlROUtaU1JrUWFmUnpNS3RCX0ZRalBvSHd2QkNGVkMxZGFXUDFrcHU5TWF4Wk9DdkJvTUNJTGJmSEctbzFseWtnVVduN1dzcFMyVVQyUFZpa0FsUlZLNEF2NzJWLU5GMHRVU3VFV0o5RVJ1NlozSnJqOElEc09qNTZB?oc=5"
+    },
+    {
+     "name": "WHIO TV",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlg1NWVkRm5VZ0FVMUJHbHJpeTF0M0l5SkRBMnd5RlFxZmdKRHFPQnNZZHBRQ0FHYzVwSFdEUm9taVptQUNOdVNHUDc0ZmRSM3UxNE94MDladWF2SFdaSkdPODhRRHRoWGZJZnZnMmppYTBNTnI0bEQzNGh6Yy1MVl81amVIOG9IR2FuVTBaVTI2NWRvWWZzV0pGUl93VWk2b19CNTdBTUVHV0NER0HSAcIBQVVfeXFMTS1oN0RxN0lsaWhRMTdMTEM5Yk16dm81VW9DZmJTN2lZRjlMcXhyclplVFhKMzFuT3NJcjh1cy1ZUDV4aWpVUlpIYlZjdEpKaVpKSUpTN0g2a3dKOVZIMTI1ZzFGbjBuX0xSY25WNzZoenVwUjQtT1c1aHA1cUFWN3ZQUU96SUxYVmt1anlTc0hpaHVzZUZoLXZBT2J1VWpBMXVHbmJOc1J1QS1TNWR4MFl3WWpEZld5Qld5QVF4UUZHemc?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T20:34:27Z",
+   "updated_at": "2027-01-02T08:29:24Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
@@ -751,13 +827,13 @@
    "category": "outage",
    "target": "Microsoft 365",
    "headline": "Microsoft 365 hit by network outage, multiple services inaccessible",
-   "started_at": "2026-12-31T08:37:43Z",
+   "started_at": "2026-12-31T00:00:00Z",
    "reported_at": "2026-12-31T08:37:43Z",
    "resolved_at": null,
    "ongoing": false,
    "alleged_cause": "Microsoft says a cause was identified for the global outage affecting key services.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Microsoft 365 Hit by Network Outage, Users Unable to Access Multiple Services UG Diplomat",
    "detail": "",
    "sources": [
@@ -768,17 +844,21 @@
     {
      "name": "Dailyhunt",
      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOQi1GeS1qUzlVT28wdGZSMTNPV3g0bjR3Q2dQdXlXNVZWcUE1UEJjN19xRUk3Q01JSG10VmJNc2pJeVVaeXRiWjY4R245eXozUFNDZGdqemwxd0M2aThFWU5oLU9QN1prVXdQNXdaU3JEX3BpdGdMZUNtS2d5X0RrbXFpNURLLVlYd1phX0RzR08xWDBtT0VORHpJWHdVY2I5ZkhnU0ZsczMyVVFMd19WWExMVXdoa0J6ZmIzOFFqbEFnR1M3OWNBZ1ZDaDhNOWRjc1FtdUhYZW9IRktLZFdhVXVRRDJhQVZsbXFXVTlVVmFiNmlQbTJncTVhRVNPX1FQSlVkQWxHSUhFQ0Q5dnZXbGdWZDRQRG4wckE?oc=5"
+    },
+    {
+     "name": "Manila Standard",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcFp1a19yNlhVVmpkaGtNM0NJc0VoQVhFOXB6UGF6V1RPWjZObXJfajQ4dTdtcU9DWENjaXc1cUJHNnVvR045NnlkWmt2c2gzRXVqZkFsUUN1X2YzT2t3RlZmTjBCdXc4ejM3dk1EUklncGp1NXNjMlI5Vk1LUDBLaTYxWDlualVpR3pxcExxck54YWgzbkp4NzliSmY?oc=5"
     }
    ],
-   "updated_at": "2027-01-01T20:34:27Z",
+   "updated_at": "2027-01-02T08:29:24Z",
    "scores": {
     "reach": 2,
     "criticality": 2,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -2195,9 +2275,9 @@
    "reported_at": "2026-12-29T17:05:26Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "A breach at a third-party verification provider exposed ID photos and selfies; the cause is under investigation.",
+   "alleged_cause": "780,667 email addresses were leaked; Belc has moved to text messages for contact.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Shogakukan ID breach may affect 2.28 million customers Hacked.com",
    "detail": "",
    "sources": [
@@ -2208,17 +2288,29 @@
     {
      "name": "Hacked.com",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzZ1FJQjZ0ZEJwXy1Pajl6eVNXV0V0cTJDU1N1c0RObFZhSTRRckQyNmg4bl9kVWJXX2ZyTkVKNk5Nc040NnBka3VkMUU1akxsS0dkNGpEdTh4X1NfVjZrTFhWVmlkcFh3VExzM2Y0dUtrLTlmX1E?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xbXk0Q1FVcjUtSHhIaDkxTGdITDJubzNPXzZqOVRwdTZ5QzFfX3l6ZjJLUUNqRWpXVzlubW5qZ1dkaUJyczhoSjE3eV9iY1l5WUhTWDdiNFQ2bUxPNzNSZi1DRUhGaldfOG1HSGxvcVY3N196N2NV?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZSkJldWVrUV9xSFp6VWRmSUxCaDFpSnI5T1dsbXhUV2tjUGpxcDY2QWxPVDJxMXViV1o2Zkwyc0FWdXBnTWMxSzdiaEFVb05XLWd1cUVIU3o0SE9sZDJWdEJScjJ4RXFab3lWQ2NVTjE1LXhadHNDUE9n?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56emZPMU5FNEs0RGRveTZNTVVaZHFFMVZRUVI0RXJvNnVRZnE1Qlk1RTBYWnZLd3RWYVJfUzBNVU1QeWZXRnFCYVp4SnlBR3c2cWRVS1p2dGN5a0p1X2xULUM3cE9aLTZTcFVYOGhMZUE3dDNHZ05tbkZMVTNyZw?oc=5"
     }
    ],
-   "updated_at": "2027-01-02T01:36:54Z",
+   "updated_at": "2027-01-02T08:29:24Z",
    "scores": {
     "reach": 2,
-    "criticality": 2,
+    "criticality": 3,
     "impact": 2,
     "duration": 1,
     "coverage": 1
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -2635,9 +2727,9 @@
    "reported_at": "2026-12-29T10:30:06Z",
    "resolved_at": null,
    "ongoing": false,
-   "alleged_cause": "A cyberattack on justice ministry sites exposed personal data of foreign travellers; details are under investigation.",
+   "alleged_cause": "A breach exposed bank and health data of 15,888 people; cause under investigation.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Personal data of about 398,000 foreigners leaked in cyberattack on justice ministry websites Yonhap News Agency",
    "detail": "",
    "sources": [
@@ -2648,17 +2740,21 @@
     {
      "name": "Euronews.com",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2xMOGhpTWx6YlhMd3FSY0p2MlRkZ2tLa2NadVJyZ3VwaVlFVjM3MTFXTTZLd1ZUdldlWjVTVEZDYk12QjJpdkFwUDR4cVhweTZ1QjZnX1VUWmM3aFZTdkZ5ZFhfSGNlRjZBT3MwNWdmZzByWGd3Z25BMWpDT3VKaXExZC1RUWZPbjJNTENzb01wa204ZXVNc0lvWk1aMUxsRUZXVEZJU01QejlrTVJhUXVFaGhpSjRhT0tKQUdB?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeWZwYXR4dUkwY2kyM2t5Q2pobkFwWDY2YWprYzVVM1liQzVuc0U3STlINUJaTXN2SHRaVk9fOFlrSmdyU0l4Ujh6eThxODYxem9yUXBOS0VLcDB5bWd1UVlFOG90cmlPazMtSW5Eal96U2ZoM0tsNmIxMFdkUVFJcEd0dEUwUG8?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T16:28:38Z",
+   "updated_at": "2027-01-02T08:29:24Z",
    "scores": {
     "reach": 1,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
-    "coverage": 1
+    "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -2673,7 +2769,7 @@
    "ongoing": false,
    "alleged_cause": "Hong Kong's health department is investigating a data breach at Matilda Hospital; cause not yet reported.",
    "attributed_to": null,
-   "severity": 3,
+   "severity": 4,
    "summary": "Hong Kong health department probes Matilda Hospital data breach China Labour Bulletin",
    "detail": "",
    "sources": [
@@ -2692,17 +2788,25 @@
     {
      "name": "NewsCord",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmtWSS1pME5LQVVrWmRTRklrTlQwZ3pNZmZvLTdMWkZ0UGRqdTZ6S3ZIMkNTV1BROUQ5NElGbG1GWGttOXdDLTFiVFNNRDZRZi0zaW94U0J3b3R6dXFsaXgxNjNGYUlldy1BUV82TWNIYXZKX3F6TUNDOS1zcjN2cmhqSDlUTUY2SkkyVk5ZaFRJVTdmV3JDaF90VVdiTEV5WFUwMjJobHFYMno1TlcydjBpLTBjSGF4d0dCcE9pc2NqUFRYdzEtVjdPQ1FaUjlTeXNrdVVyeDdqaFU?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1iVkNiNXVQWDhYVkEzY0c4VHkzb1U5RFVZWUFlZmRTRkdDU1h1NE9IQWdnWFJUVW4wNlNkVF9vaklUb1Fmd2lLc3laUWhFNHlvdTVBb2JwR1VQMDh0cEVyVmhRYUtuWm9VdTlLUlZLcjlLTFVkS3ptdmJ6UQ?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0eFhiWl9SYy04LVVmWjlJaURtcEJfUkwwMWNqMTdYamlySUxqU0VyREdvbmo5QzJtS1JaU0JNaUVHNmxONUlRaWFSWkp6blRhdmJMSHV6WHhxcEhwMWstN2FwaHJVd3EydGwwOWlFRGFFVUZyakxGblFndHdPclU?oc=5"
     }
    ],
-   "updated_at": "2026-12-30T08:33:00Z",
+   "updated_at": "2027-01-02T08:29:24Z",
    "scores": {
-    "reach": 0,
+    "reach": 1,
     "criticality": 3,
     "impact": 2,
     "duration": 1,
     "coverage": 2
    },
-   "score_total": 8,
+   "score_total": 9,
    "severity_note": ""
   },
   {
@@ -5292,9 +5396,13 @@
     {
      "name": "Bitdefender",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnp1bTRsb0VCWVcwMnV4S0RSdEp5M1c5ZlExOUJFelhMWXNOZmJCNzhCV21zNkpoenB1R0pGbFQ5djFadzhBS2xvVUdMRXBVcWhqNVVrVHNCbWRuaXY5MEp1OEwzNEE0bGNPYXRLZXI0V2ctV21sQk1zUWZFaTN2ZDFyYUwwWFdiaFFQdEIyUV9IWXltdlhzNl84OFFDWXlYY1NlYUtR?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSHFSSl95b0ViOXVMRnpqekVYdk04MFBiSkJuMHlzenpzV2ZBVmpoTC1Va2owN1FjdEhLU3hMOUo0SWIteVozcE9mWHItcUdaLU1wYkRESnNwT1B0YXU5em83WFhKRHVzTzFvdEVCbFFGY2FXTXI5NGhPQVlBV3RUSg?oc=5"
     }
    ],
-   "updated_at": "2026-12-29T20:13:12Z",
+   "updated_at": "2027-01-02T08:29:24Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -7180,9 +7288,13 @@
     {
      "name": "French Breaches",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsMW5jaW5xb2lrdUVkN1RIRG0xWnBqelFVc0wydU53bFRQT1FWeHFJTzJJb3BsbmJSbVBXUjR4QVAxRzBxVFBNTkFRdzREanVNcG5xbVFQWFlpektEekppR19USHNBUldKSnQzNkFELXB3MmpuY0NnanZZMHZBZw?oc=5"
+    },
+    {
+     "name": "Hacked.com",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Nd3Z4U2otUDFGYzhVbVZMak8zcWhvbVEtQWR4bVZoWVowUDlNMUx1OWlkV0dWVzZ2TDMzLU42SWtpNjlsUFU4eFFScVM3YzNPN3FuUFNJb2dTcHhhd3VOalM3NzhaekM5WW43RTgzWGFWYUdOTTJxNTFn?oc=5"
     }
    ],
-   "updated_at": "2026-12-25T14:44:15Z",
+   "updated_at": "2027-01-02T08:29:24Z",
    "scores": {
     "reach": 2,
     "criticality": 3,
@@ -46557,7 +46669,7 @@
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcHlvMV9nZ2JzN0l1d2hadlNhUHZLNkZGQXFjcTZGcFZMZk1GU1hvNjJmNVBpQl84VDJCTUhRa3FsX1poVjAtNHppVlhnYS1rbENzQ2puZW55N21iMGpIZWIzU0ZFbVZFUDlMd3RtVUNBemdJVGlRbjNtTC01ekF4MHJiNWx0MFk4Q2JhRWMzd2ZLR3BJNXFyNjYxQ19EME9rbmZteXBULV9RMTlnRzAzWlAzdw?oc=5"
     }
    ],
-   "updated_at": "2027-01-02T01:36:54Z",
+   "updated_at": "2027-01-02T08:29:24Z",
    "scores": {
     "reach": 3,
     "criticality": 3,
